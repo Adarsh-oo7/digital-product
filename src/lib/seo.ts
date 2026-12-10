@@ -6,20 +6,6 @@ export function absUrl(path = "/") {
   return `${SITE_URL}${path === "/" ? "/" : path}`;
 }
 
-export const INTERNATIONAL_HREFLANGS: Record<string, string> = {
-  "en-AU": absUrl("/au"),
-  "en-AE": absUrl("/uae"),
-  "en-SA": absUrl("/gcc"),
-  "en-QA": absUrl("/gcc"),
-  "en-KW": absUrl("/gcc"),
-  "en-OM": absUrl("/gcc"),
-  "en-BH": absUrl("/gcc"),
-  "en-GB": absUrl("/uk"),
-  "de-DE": absUrl("/de"),
-  "en-IN": absUrl("/"),
-  "x-default": absUrl("/international-business-digital-solutions"),
-};
-
 export function pageMetadata({
   title,
   description,

@@ -2,14 +2,14 @@ import LandingPage from "@/components/seo/LandingPage";
 import InternationalCompetitorMatrix from "@/components/seo/InternationalCompetitorMatrix";
 import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesShowcase";
 import { germanyLanding } from "@/content/landings";
-import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: germanyLanding.metaTitle,
   description: germanyLanding.metaDescription,
   path: germanyLanding.path,
   absoluteTitle: true,
-  languages: INTERNATIONAL_HREFLANGS,
+  languages: {},
   locale: "de_DE",
   keywords: [
     "Softwareentwicklung Outsourcing Indien",

@@ -1,14 +1,14 @@
 import LandingPage from "@/components/seo/LandingPage";
 import GulfProjectBrief from "@/components/seo/GulfProjectBrief";
 import { uaeLanding } from "@/content/landings";
-import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: uaeLanding.metaTitle,
   description: uaeLanding.metaDescription,
   path: uaeLanding.path,
   absoluteTitle: true,
-  languages: INTERNATIONAL_HREFLANGS,
+  languages: {},
   locale: "en_AE",
   keywords: [
     "custom software development company Dubai",

@@ -1,5 +1,5 @@
 import HomeClient from "@/components/HomeClient";
-import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Digital Product Solutions | Software, Web & AI Agency Kerala",
@@ -7,7 +7,7 @@ export const metadata = pageMetadata({
     "Digital Product Solutions is a software, web & AI development agency in Kerala. Custom apps, Next.js, CRM, ERP & automation with direct developer access.",
   path: "/",
   absoluteTitle: true,
-  languages: INTERNATIONAL_HREFLANGS,
+  languages: {},
   keywords: [
     "digital product solutions",
     "software development agency kerala",

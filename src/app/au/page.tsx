@@ -2,14 +2,14 @@ import LandingPage from "@/components/seo/LandingPage";
 import InternationalCompetitorMatrix from "@/components/seo/InternationalCompetitorMatrix";
 import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesShowcase";
 import { australiaLanding } from "@/content/landings";
-import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: australiaLanding.metaTitle,
   description: australiaLanding.metaDescription,
   path: australiaLanding.path,
   absoluteTitle: true,
-  languages: INTERNATIONAL_HREFLANGS,
+  languages: {},
   locale: "en_AU",
   keywords: [
     "outsource software development Australia",

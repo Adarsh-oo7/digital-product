@@ -2,14 +2,14 @@ import LandingPage from "@/components/seo/LandingPage";
 import InternationalCompetitorMatrix from "@/components/seo/InternationalCompetitorMatrix";
 import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesShowcase";
 import { ukLanding } from "@/content/landings";
-import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: ukLanding.metaTitle,
   description: ukLanding.metaDescription,
   path: ukLanding.path,
   absoluteTitle: true,
-  languages: INTERNATIONAL_HREFLANGS,
+  languages: {},
   locale: "en_GB",
   keywords: [
     "outsource software development to India UK",
