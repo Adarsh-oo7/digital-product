@@ -31,6 +31,7 @@ export type DiasporaContent = {
   event: AnalyticsEvent;
   sections: DiasporaSection[];
   showPackages?: boolean;
+  gulf?: { countries: string[]; service: "website" | "crm"; hubHref: string; hubLabel: string };
   faqs: { q: string; a: string }[];
   related: { href: string; label: string }[];
   whatsappText: string;
@@ -83,7 +84,7 @@ export default function DiasporaPage({ content }: { content: DiasporaContent }) 
             "@type": "Service",
             name: content.serviceName,
             provider: { "@type": "Organization", name: business.legalName, url: SITE_URL },
-            areaServed: "Worldwide, delivered from Kerala",
+            areaServed: content.gulf?.countries ?? "Worldwide, delivered from Kerala",
             url: absUrl(content.path),
           },
           {
@@ -189,7 +190,7 @@ export default function DiasporaPage({ content }: { content: DiasporaContent }) 
           </ul>
         </section>
         <FaqList items={content.faqs} />
-        <DiasporaEnquiryForm path={content.path} pageTitle={content.h1} />
+        <DiasporaEnquiryForm path={content.path} pageTitle={content.h1} countries={content.gulf?.countries} service={content.gulf?.service} />
         <CtaBand whatsappText={content.whatsappText} />
       </div>
     </article>

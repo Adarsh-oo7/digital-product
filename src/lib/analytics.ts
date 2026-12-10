@@ -16,7 +16,8 @@ export type AnalyticsEvent =
   | "view_service_page"
   | "click_whatsapp"
   | "click_phone"
-  | "submit_consultation_form";
+  | "submit_consultation_form"
+  | "consultation_form_attempt";
 
 declare global {
   interface Window {

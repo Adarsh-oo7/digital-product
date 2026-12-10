@@ -18,9 +18,13 @@ const budgets = [
 export default function DiasporaEnquiryForm({
   path,
   pageTitle,
+  countries,
+  service = "website",
 }: {
   path: string;
   pageTitle: string;
+  countries?: string[];
+  service?: "website" | "crm";
 }) {
   const [started, setStarted] = useState(false);
   const [sent, setSent] = useState(false);
@@ -72,7 +76,7 @@ export default function DiasporaEnquiryForm({
             track("form_start", { page: path });
           }
         }}
-        onSubmit={() => track("submit_consultation_form", { page: path })}
+        onSubmit={() => track(countries ? "consultation_form_attempt" : "submit_consultation_form", { page: path })}
       >
         <input type="hidden" name="_captcha" value="false" />
         <input type="hidden" name="_template" value="table" />
@@ -81,7 +85,16 @@ export default function DiasporaEnquiryForm({
         <input type="hidden" name="landing_page" value={path} />
         <Field label="Name" name="name" required />
         <Field label="Business name" name="business_name" required />
-        <Field label="Country" name="country" required />
+        {countries ? (
+          <label className="block text-sm font-medium text-gray-800">
+            Country
+            <select name="country" required defaultValue={countries.length === 1 ? countries[0] : ""} className="mt-1 w-full rounded-xl border border-gray-200 px-3 py-2">
+              {countries.length > 1 && <option value="" disabled>Select a Gulf country</option>}
+              {countries.map((country) => <option key={country} value={country}>{country}</option>)}
+              <option value="Other">Other</option>
+            </select>
+          </label>
+        ) : <Field label="Country" name="country" required />}
         <Field label="City or region" name="city" />
         <Field label="Business type" name="business_type" required />
         <label className="block text-sm font-medium text-gray-800">
@@ -93,7 +106,7 @@ export default function DiasporaEnquiryForm({
         </label>
         <label className="block text-sm font-medium text-gray-800">
           Required service
-          <select name="service" required className="mt-1 w-full rounded-xl border border-gray-200 px-3 py-2" defaultValue="website">
+          <select name="service" required className="mt-1 w-full rounded-xl border border-gray-200 px-3 py-2" defaultValue={service}>
             <option value="website">Business website</option>
             <option value="ecommerce">E-commerce website</option>
             <option value="software">Custom software</option>

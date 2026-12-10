@@ -200,6 +200,7 @@ function country(input: {
   lede: string;
   planning: { heading: string; steps: string[] };
   example: { href: string; label: string };
+  gulf?: NonNullable<DiasporaContent["gulf"]>;
   clock: string;
   money: string;
   privacy: string;
@@ -216,7 +217,10 @@ function country(input: {
     imageAlt: input.imageAlt,
     event: "view_country_page",
     serviceName: `Websites for Malayali businesses in ${input.country}`,
-    whatsappText: `Hi, I need a website for a Malayali business in ${input.country}`,
+    whatsappText: input.gulf
+      ? `Hi Digital Product Solutions, I need an estimate for a Malayali business in ${input.country}. ${input.gulf.countries.length === 1 ? "Emirate" : "Country and city"}: __. Project: __. Languages: __. Target date: __.`
+      : `Hi, I need a website for a Malayali business in ${input.country}`,
+    gulf: input.gulf,
     showPackages: true,
     sections: [
       { h2: `Who in ${input.country} this is for`, paragraphs: [input.examples, "Kerala businesses that sell into this market can use the same page. The work is still done from Thiruvananthapuram."] },
@@ -231,6 +235,10 @@ function country(input: {
     ],
     related: [
       input.example,
+      ...(input.gulf ? [
+        { href: input.gulf.hubHref, label: input.gulf.hubLabel },
+        ...(input.gulf.countries.length > 1 ? [{ href: "/uae-malayali-business-website-development", label: "Website planning for a UAE-only business" }] : []),
+      ] : []),
       { href: hub, label: "Malayali business solutions" },
       { href: "/international-business-pricing", label: "Starting prices" },
       { href: "/start-business-website-software", label: "Start a business site" },
@@ -286,7 +294,8 @@ diasporaPages.push(
     image: "/img/pages/office-website.jpg",
     imageAlt: "Office laptop used to plan remote website projects",
     planning: { heading: "Plan WhatsApp enquiries for UAE customers", steps: ["List service coverage by emirate and use the UAE number that actually answers enquiries. Agree who handles messages.", "Decide whether to display AED. If you need English and Arabic pages, supply or approve the translations before launch."] },
-    example: { href: "/whatsapp-automation-kerala", label: "See how we scope WhatsApp enquiry routing" },
+    example: { href: "/work/mangrove-moments", label: "See a Kerala hospitality website with a direct enquiry path" },
+    gulf: { countries: ["United Arab Emirates"], service: "website", hubHref: "/uae", hubLabel: "See website and software services for UAE businesses" },
   }),
   country({
     path: "/gcc-malayali-business-digital-solutions",
@@ -301,8 +310,9 @@ diasporaPages.push(
     privacy: "Rules differ by country. The estimate states which customer fields are stored. DPS does not claim a GCC licence.",
     image: "/img/pages/logistics-website.jpg",
     imageAlt: "Delivery van and a shipment screen for GCC trade enquiries",
+    gulf: { countries: ["Saudi Arabia", "Qatar", "Kuwait", "Oman", "Bahrain", "United Arab Emirates"], service: "crm", hubHref: "/gcc", hubLabel: "See custom software and web development for Gulf businesses" },
     planning: { heading: "Route enquiries across Gulf markets", steps: ["Decide when a country needs a separate contact page rather than a separate site. Show only the markets you support.", "Route enquiries by country and product line, then report where each genuine enquiry came from."] },
-    example: { href: "/uae-malayali-business-website-development", label: "UAE website planning for a single market" },
+    example: { href: "/work/novora-global-health", label: "See how NOVORA uses separate sites for multiple markets" },
   }),
 );
 

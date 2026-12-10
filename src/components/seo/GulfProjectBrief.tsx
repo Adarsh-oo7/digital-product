@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { track } from "@/lib/analytics";
 import { whatsappUrl } from "@/lib/business";
 
 const examples = [
@@ -32,10 +35,10 @@ export default function GulfProjectBrief({ region }: { region: "uae" | "gcc" }) 
           Share your {uae ? "emirate" : "country"}, what you want to build, the languages you need and your target date. We&apos;ll use that to scope the first release.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <a href={whatsappUrl(message)} className="rounded-lg bg-blue-700 px-4 py-3 font-semibold !text-white hover:bg-blue-800">
+          <a href={whatsappUrl(message)} onClick={() => track("whatsapp_click", { page: `/${region}`, location: "gulf_project_brief" })} className="rounded-lg bg-blue-700 px-4 py-3 font-semibold !text-white hover:bg-blue-800">
             Open a WhatsApp project brief
           </a>
-          <Link href="/contact" className="rounded-lg border border-blue-300 bg-white px-4 py-3 font-semibold text-blue-800 hover:bg-blue-100">
+          <Link href="/contact" onClick={() => track("estimate_start", { page: `/${region}`, location: "gulf_project_brief" })} className="rounded-lg border border-blue-300 bg-white px-4 py-3 font-semibold text-blue-800 hover:bg-blue-100">
             Use the enquiry form
           </Link>
         </div>
