@@ -84,7 +84,7 @@ export const workStories: WorkStory[] = [
     supplements: [
       { href: "/au", label: "Australia Software, AI & Web Outsourcing (/au)" },
       { href: "/website-development-for-hospitals-clinics-kerala", label: "Healthcare & Clinic Web Development" },
-      { href: "/seo-services", label: "Best SEO Company in Kerala & International SEO" },
+      { href: "/seo-services", label: "SEO services in Kerala" },
     ],
   },
   {
@@ -140,6 +140,7 @@ export const workStories: WorkStory[] = [
     },
     supplements: [
       { href: "/construction-website-development-kerala", label: "Construction websites in Kerala" },
+      { href: "/website-developer-trivandrum", label: "Speak with our Trivandrum website development team" },
       { href: "/real-estate-builder-website-development-kerala", label: "Builder websites" },
       { href: "/portfolio", label: "All work" },
     ],
@@ -223,6 +224,7 @@ export const workStories: WorkStory[] = [
     },
     supplements: [
       { href: "/website-development-for-hotels-resorts-kerala", label: "Hotel and resort websites" },
+      { href: "/website-developer-trivandrum", label: "Talk to our local website developers" },
       { href: "/portfolio", label: "All work" },
     ],
   },

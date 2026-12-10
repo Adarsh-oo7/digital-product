@@ -718,17 +718,18 @@ export const dedicatedTeam: LandingContent = {
 
 export const outsourceWeb: LandingContent = {
   path: "/outsource-web-development-kerala",
-  metaTitle: "Outsource Web Development in Kerala",
+  metaTitle: "Outsource Web Development to Kerala | Agency Delivery Partner",
   metaDescription:
-    "Overflow web development from a Kerala team for agencies and founders who need delivery capacity with direct developer access.",
+    "Kerala-based web development for agencies with overflow work. Get a scoped build, staging previews, and clear handover for your website or client project.",
   h1: "Outsource web development in Kerala",
-  lede: "Agencies and busy founders sometimes need extra hands without hiring. Digital Product Solutions can take scoped website and software work. This is not a 24/7 enterprise outsourcing campus.",
+  lede: "Outsource a specific website build, redesign or frontend backlog to our Kerala team. We agree who works with your client, what you review on staging, and how we hand over the site before development begins.",
   audience: "Agencies, consultants and product owners who already talk to their end client and need a build partner.",
   problem: "You sold a website you cannot staff this month. Or you are a designer who does not ship production code.",
   deliverables: [
-    "Fixed-scope builds",
-    "NDA on request (not a public download)",
-    "Handover to you or your client as you instruct",
+    "Implement a scoped website or frontend from approved layouts, content and functional requirements",
+    "Share a staging preview for your team to review desktop, mobile and enquiry flows",
+    "Agree whether the engagement is white-label and who handles client communication",
+    "Document launch requirements, source files and post-launch support in the handover",
   ],
   costs: [
     { title: "Same public ranges unless quoted otherwise", text: "Website and software starting prices on this site still apply as a floor, not as agency wholesale. Ask for a partner rate in the estimate — none is published." },
@@ -739,14 +740,17 @@ export const outsourceWeb: LandingContent = {
     { title: "Handover", text: "Repo and hosting as agreed." },
   ],
   ownership: "Be explicit who the contract is with. We will not pretend to be your employees on the client's Google listing.",
-  proof: "Delivery examples remain the public portfolio. We will not list undisclosed white-label clients.",
+  proof: "NOVORA Global Health shows how we organized a multi-market recruitment website. Mangrove Moments shows a smaller hospitality website with a gallery, pricing and direct enquiries.",
   related: [
+    { href: "/work/novora-global-health", label: "See the NOVORA recruitment websites" },
+    { href: "/work/mangrove-moments", label: "See the Mangrove Moments hospitality website" },
     { href: "/dedicated-developer-team-kerala", label: "Dedicated team" },
     { href: "/website-development", label: "Website development" },
     { href: "/contact", label: "Get a project estimate" },
   ],
   faqs: [
-    { q: "Do you work on Upwork as DPS?", a: "Not described on this website. Use the contact form for direct engagement." },
+    { q: "What do you need to price a white-label website build?", a: "Send the page list, design or reference links, content status, required integrations and target launch date. Tell us who will approve the work and manage hosting." },
+    { q: "Can you work with the existing site and repository?", a: "Yes, after reviewing the stack and access. We agree the branch, staging environment, scope and handover before making changes." },
   ],
   serviceName: "Outsourced Web Development Kerala",
   whatsappText: "Hi, I want to outsource a web project to your Kerala team",

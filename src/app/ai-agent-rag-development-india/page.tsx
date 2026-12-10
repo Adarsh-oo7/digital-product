@@ -2,8 +2,8 @@ import { pageMetadata } from "@/lib/seo";
 ﻿import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "AI Agent & RAG/LLM Integration Services India",
-  description: "Custom AI agent development, RAG (Retrieval Augmented Generation) chatbots & LLM integration for businesses in India. GPT-4, Claude, Gemini integrations. Starting ₹1,00,000.",
+  title: "Custom AI Agent and RAG Development in India",
+  description: "Build and test an AI assistant that answers from approved business documents. Scope access, references and human handoff with our Kerala development team.",
   path: "/ai-agent-rag-development-india",
   keywords: "AI agent development India, RAG chatbot development, LLM integration India, GPT-4 integration, custom AI agent Kerala, retrieval augmented generation India",
 });
@@ -37,7 +37,7 @@ export default function Page() {
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
             <span className="text-violet-600">AI Agent & RAG/LLM Integration Services</span>
           </h1>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">We build custom AI agents, RAG-powered chatbots and LLM integrations for businesses in India. GPT-4, Claude, Gemini and open-source LLM implementations for enterprise and startup use cases. Based in Trivandrum, Kerala.</p>
+          <p className="text-lg text-gray-600 max-w-3xl mx-auto">We build AI assistants that use your approved documents to answer questions about policies, product catalogues or support procedures. Start with one workflow and agree what the assistant can answer, when it should ask for help, and who can see each source.</p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link href="/contact" className="bg-violet-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-violet-700 transition shadow-lg">
               Get Free Consultation
@@ -72,7 +72,7 @@ export default function Page() {
           <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
             <h2 className="text-2xl font-bold mb-6 text-gray-800">Why Digital Product Solutions?</h2>
             <ul className="space-y-4 text-gray-600">
-              {["Based in Trivandrum, Kerala", "20+ Kerala Businesses Served", "Fast 7-Day Delivery Average", "Direct Communication — No Middlemen", "Transparent Pricing, No Hidden Fees", "Post-Launch Support Included"].map((item, i) => (
+              {["Based in Trivandrum, Kerala", "20+ Kerala Businesses Served", "Scope and delivery timeline agreed in writing", "Direct Communication — No Middlemen", "Transparent Pricing, No Hidden Fees", "Post-Launch Support Included"].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-green-500 font-bold">&#10004;</span>
                   {item}
@@ -81,6 +81,17 @@ export default function Page() {
             </ul>
           </div>
         </div>
+
+        <section className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100 mb-20">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">What We Test Before an AI Assistant Goes Live</h2>
+          <ul className="list-disc pl-6 space-y-3 text-gray-600">
+            <li>Agree the approved sources, who owns them, and how updates replace old versions.</li>
+            <li>Use representative questions to check whether answers cite the correct policy or document.</li>
+            <li>Test what happens when the source is missing or conflicting. The assistant should say it cannot confirm the answer and hand off when appropriate.</li>
+            <li>Agree which users should see which sources and how the team reviews errors after launch.</li>
+          </ul>
+          <p className="mt-6 text-gray-600">If the main need is answering customer enquiries on WhatsApp, <Link href="/whatsapp-automation-kerala" className="font-semibold text-violet-700 underline underline-offset-4">start with WhatsApp automation</Link>.</p>
+        </section>
 
         <div className="mb-20">
           <h2 className="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
