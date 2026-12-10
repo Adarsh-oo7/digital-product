@@ -3,9 +3,9 @@ import Link from "next/link";
 
 export const metadata = pageMetadata({
   title:
-    "Digital Marketing & AI SEO Agency in Kollam | From ₹3,000",
+    "Digital Marketing Agency in Kollam | SEO & Ads",
   description:
-    "Digital marketing company, AI SEO agency & strategist in Kollam, Kerala. Transparent pricing from ₹3,000/mo — Local SEO, Google Ads, WhatsApp bots & Next.js sites.",
+    "SEO, Google Ads and Meta Ads for Kollam businesses. Get a campaign plan that separates search visibility from enquiries and explains what is included.",
   path: "/digital-marketing-kollam",
   absoluteTitle: true,
   keywords: [
@@ -115,7 +115,7 @@ export default function DigitalMarketingKollamPage() {
             Digital Marketing Company &amp; AI SEO Agency — Kollam, Kerala
           </span>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Best Digital Marketing &amp;{" "}
+            Digital Marketing &amp;{" "}
             <span className="text-emerald-600">AI SEO Agency in Kollam</span>
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">

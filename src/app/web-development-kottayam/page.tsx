@@ -2,8 +2,8 @@ import { pageMetadata } from "@/lib/seo";
 ﻿import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Web Development in Kottayam",
-  description: "Professional web development services in Kottayam, Kerala. Expert digital solutions for local businesses — SEO, web development, WhatsApp automation & AI. Based in Trivandrum. Starting from ₹15,000.",
+  title: "Business Websites in Kottayam",
+  description: "A Kerala team builds Kottayam business websites for clinics, guesthouses and local services. Ask about service pages, direct booking and handover.",
   path: "/web-development-kottayam",
   keywords: "web development Kottayam, website development Kottayam Kerala, software development Kottayam, web design Kottayam",
 });
@@ -33,7 +33,7 @@ export default function Page() {
             <br />Digital Growth for Kottayam Businesses
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            We provide professional <strong>web development services in Kottayam, Kerala</strong>. From SEO and web development to WhatsApp automation and AI chatbots — we help Kottayam businesses grow online. Based in Trivandrum, serving all of Kerala.
+            Talk to our Kerala team about a Kottayam website that shows services, visiting hours and a clear way to contact you. A clinic can start with appointment enquiries; a guesthouse can show room details and direct booking requests. The team works from Korani in Thiruvananthapuram.
           </p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link href="/contact" className="bg-purple-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-purple-700 transition shadow-lg">
@@ -47,17 +47,13 @@ export default function Page() {
 
         <div className="grid md:grid-cols-2 gap-10 mb-20">
           <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
-            <h2 className="text-2xl font-bold mb-6 text-gray-800">Services We Offer in Kottayam</h2>
+            <h2 className="text-2xl font-bold mb-6 text-gray-800">What your website can include</h2>
             <ul className="space-y-4 text-gray-600">
               {[
-                "SEO & Google Rankings",
-                "Website Design & Development",
-                "Mobile App Development",
-                "WhatsApp Automation",
-                "AI Chatbots",
-                "Social Media Management",
-                "Google & Meta Ads",
-                "Business Automation"
+                "Accessible service pages for local customers",
+                "Appointment or booking enquiries when scoped",
+                "Opening hours and map details you approve",
+                "A handover checklist and support scope"
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-purple-600 font-bold">&#10004;</span>
@@ -67,15 +63,13 @@ export default function Page() {
             </ul>
           </div>
           <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
-            <h2 className="text-2xl font-bold mb-6 text-gray-800">Why Kottayam Businesses Choose Us</h2>
+            <h2 className="text-2xl font-bold mb-6 text-gray-800">What to agree before the build</h2>
             <ul className="space-y-4 text-gray-600">
               {[
-                "Kerala-based team that understands local markets",
-                "Low competition in Kottayam — rank faster",
-                "Fast delivery — 7 days average",
-                "Talk directly to the developer",
-                "Transparent pricing from ₹15,000",
-                "Proven results for 20+ Kerala businesses"
+                "Decide whether the team needs a message, form or booking request",
+                "Choose who handles incoming enquiries",
+                "Test the contact flows on a phone",
+                "Confirm hosting ownership and update access"
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-green-500 font-bold">&#10004;</span>
@@ -105,9 +99,10 @@ export default function Page() {
         </div>
 
         <div className="mb-16">
-          <h2 className="text-2xl font-bold mb-6 text-gray-800">All Our Services</h2>
+          <h2 className="text-2xl font-bold mb-6 text-gray-800">Related services and project examples</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
+              { href: "/work/mangrove-moments", icon: "↗", title: "See the Mangrove Moments hospitality case study" },
               { href: "/seo-services", icon: "🔍", title: "SEO Services Kerala" },
               { href: "/local-seo-kerala", icon: "📍", title: "Local SEO Kerala" },
               { href: "/software-development", icon: "💻", title: "Software Development" },
@@ -128,7 +123,7 @@ export default function Page() {
           <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-purple-400 rounded-full opacity-20"></div>
           <h2 className="text-4xl font-bold mb-4">Starting at &#8377;15,000</h2>
           <p className="mb-8 text-purple-100 text-lg">
-            📍 Serving Kottayam &amp; All of Kerala &middot; Reply within 2 hours
+            Serving Kottayam from our Kerala office. Ask for a written estimate.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-purple-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">

@@ -4,9 +4,9 @@ import { business, SITE_URL } from "@/lib/business";
 import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesShowcase";
 
 export const metadata = pageMetadata({
-  title: "Shopify Development Company in Kerala | Store Setup & Custom Themes",
+  title: "Shopify Development in Kerala | Store Setup & Integrations",
   description:
-    "Best Shopify development company in Kerala & India. Custom Shopify & headless Next.js stores with Razorpay, Shiprocket, Tabby/Tamara & WhatsApp from ₹15,000 ($299).",
+    "Set up or improve your Shopify store with a Kerala team. Scope catalogue migration, payment and shipping integrations, and checkout before launch.",
   path: "/shopify-development-company-kerala",
   absoluteTitle: true,
   // This offer has no equivalent country-specific versions.

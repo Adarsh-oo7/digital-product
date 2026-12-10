@@ -3,9 +3,9 @@ import { pageMetadata } from "@/lib/seo";
 import { business, SITE_URL } from "@/lib/business";
 
 export const metadata = pageMetadata({
-  title: "Supermarket & Pharmacy Billing Software Kerala | GST POS",
+  title: "Supermarket and Pharmacy Billing Software in Kerala",
   description:
-    "Best supermarket, hypermarket & pharmacy billing software in Kerala. Fast barcode POS, medicine batch/expiry alerts, GST filing & multi-branch stock from ₹12,000.",
+    "Plan barcode billing, inventory and batch or expiry tracking for your Kerala supermarket or pharmacy. Discuss migration and requirements before getting a quote.",
   path: "/supermarket-pharmacy-billing-software-kerala",
   absoluteTitle: true,
   keywords: [

@@ -3,9 +3,9 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title:
-    "Mobile App Development Company Kerala | Android, iOS & Kochi",
+    "Mobile App Development in Kerala | Android & iOS",
   description:
-    "Best mobile app & Android app development company in Kerala (Trivandrum & Kochi). Custom Android, iOS & Flutter apps from ₹25,000 with 100% source-code ownership.",
+    "Plan a custom Android, iOS or Flutter app with a Kerala team. See what goes into scope, launch and source-code handover. Quotes from ₹25,000.",
   path: "/app-development-kerala",
   absoluteTitle: true,
   keywords: [

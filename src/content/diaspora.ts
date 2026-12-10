@@ -197,6 +197,9 @@ function country(input: {
   h1: string;
   country: string;
   examples: string;
+  lede: string;
+  planning: { heading: string; steps: string[] };
+  example: { href: string; label: string };
   clock: string;
   money: string;
   privacy: string;
@@ -208,7 +211,7 @@ function country(input: {
     metaTitle: input.metaTitle,
     metaDescription: input.metaDescription,
     h1: input.h1,
-    lede: `Websites, software and follow-up systems for Malayali businesses in ${input.country}, built by a Kerala team. DPS has no office in ${input.country}.`,
+    lede: input.lede,
     image: input.image,
     imageAlt: input.imageAlt,
     event: "view_country_page",
@@ -220,13 +223,14 @@ function country(input: {
       { h2: "Time zone and process", paragraphs: [input.clock, remote, "Typical path: scope on WhatsApp, a written estimate in INR, build, your review, then launch on a domain you own."] },
       { h2: "Payment and currency", paragraphs: [input.money, priceNote] },
       { h2: "Privacy", paragraphs: [input.privacy, "Customer lists, enquiry forms and any CRM fields are described in the estimate. The privacy policy explains how DPS handles an enquiry sent from this site."] },
-      { h2: "Proof", paragraphs: [proof] },
+      { h2: input.planning.heading, paragraphs: input.planning.steps },
     ],
     faqs: [
       { q: `Do you visit ${input.country}?`, a: "Not as a local office. Delivery is remote from Kerala unless a visit is separately agreed." },
       { q: "Can the site be in English and Malayalam?", a: "English is published now. A Malayalam page is added only after a person reviews the wording. We do not publish an unchecked translation." },
     ],
     related: [
+      input.example,
       { href: hub, label: "Malayali business solutions" },
       { href: "/international-business-pricing", label: "Starting prices" },
       { href: "/start-business-website-software", label: "Start a business site" },
@@ -238,9 +242,10 @@ function country(input: {
 diasporaPages.push(
   country({
     path: "/uk-malayali-business-website-development",
-    metaTitle: "Malayali Business Websites for the UK",
-    metaDescription: "Websites and software for Malayali businesses in the UK, delivered from Kerala. INR pricing. No UK office.",
+    metaTitle: "Websites for Malayali Businesses in the UK",
+    metaDescription: "A Kerala web team for Malayali businesses in Britain. Plan UK service-area pages, enquiry forms and GBP display, and see the NOVORA recruitment project.",
     h1: "Websites for Malayali businesses in the UK",
+    lede: "Build a UK business website from Kerala, with pages for the areas you actually serve and contact options that work for buyers in Britain.",
     country: "the UK",
     examples: "Restaurants, grocery and catering, recruitment, accountants, property agents and clinics run by Malayali owners in Britain.",
     clock: "The UK is on GMT or BST, about 4.5 or 5.5 hours behind India. A message sent after your workday is read on the next India morning.",
@@ -248,12 +253,15 @@ diasporaPages.push(
     privacy: "If the site stores UK customer enquiries, say so in the form. DPS does not claim a UK legal registration.",
     image: "/img/blog/blog-team-desk.jpg",
     imageAlt: "Kerala team desk that handles remote UK projects",
+    planning: { heading: "Plan a UK website buyers can use", steps: ["Show the towns you serve, the UK contact number and local opening hours. Keep the Kerala development address separate.", "Choose whether to display GBP prices and agree UK-time project reviews."] },
+    example: { href: "/work/novora-global-health", label: "See NOVORA’s UK recruitment website project" },
   }),
   country({
     path: "/australia-malayali-business-website-development",
-    metaTitle: "Malayali Business Websites for Australia",
-    metaDescription: "Websites, CRM and software for Malayali businesses in Australia, delivered from Kerala. INR pricing. No Australia office.",
+    metaTitle: "Websites for Malayali Businesses in Australia",
+    metaDescription: "Websites built from Kerala for Malayali businesses in Australia. Plan suburb pages, local enquiry hours and callbacks, with a real Perth project to review.",
     h1: "Websites for Malayali businesses in Australia",
+    lede: "Our Kerala team builds your Australian business website while your local team handles enquiries. Start by planning service areas, local hours and callback preferences.",
     country: "Australia",
     examples: "Cafes, trades, education, recruitment and professional firms run by Malayali owners in Australian cities.",
     clock: "Eastern Australia is several hours ahead of India. Western Australia is closer. We still reply inside India working hours, Monday to Saturday.",
@@ -261,32 +269,40 @@ diasporaPages.push(
     privacy: "If you store Australian customer details, name that in the estimate. DPS does not claim an Australian business registration.",
     image: "/img/pages/travel-website.jpg",
     imageAlt: "Travel desk with a laptop, used here for remote Australia projects",
+    planning: { heading: "Plan for Australian service areas and hours", steps: ["List the suburbs you genuinely cover rather than publishing pages for places you don’t serve.", "Choose local callback windows for customers and a separate overlap window for reviews with the Kerala team."] },
+    example: { href: "/work/care-n-cure-australia", label: "See the Care N Cure website and search project in Perth" },
   }),
   country({
     path: "/uae-malayali-business-website-development",
-    metaTitle: "Malayali Business Websites for the UAE",
-    metaDescription: "Websites, WhatsApp follow-up and software for Malayali businesses in the UAE, delivered from Kerala.",
+    metaTitle: "Websites for Malayali Businesses in the UAE",
+    metaDescription: "Build a UAE business website from Kerala. Plan emirate-specific services, AED display and WhatsApp enquiries for the areas you really serve.",
     h1: "Websites for Malayali businesses in the UAE",
+    lede: "Build around the phone numbers, service areas and languages your UAE customers use. The development team works remotely from Kerala.",
     country: "the UAE",
     examples: "Restaurants, salons, recruitment, trading and professional services run by Malayali owners in Dubai, Abu Dhabi and other emirates.",
     clock: "UAE time is 1.5 hours behind India. Overlap with the Kerala workday is wide, so a same-day reply is often possible on Monday to Saturday.",
     money: "Plan in INR. A basic site starts from ₹5,000. That is the starting price only, not a dirham quote.",
     privacy: "WhatsApp is a common enquiry channel. Say whether the CRM should store UAE phone numbers. DPS has no UAE trade licence.",
     image: "/img/pages/office-website.jpg",
-    imageAlt: "Office laptop showing a services page for a UAE client project",
+    imageAlt: "Office laptop used to plan remote website projects",
+    planning: { heading: "Plan WhatsApp enquiries for UAE customers", steps: ["List service coverage by emirate and use the UAE number that actually answers enquiries. Agree who handles messages.", "Decide whether to display AED. If you need English and Arabic pages, supply or approve the translations before launch."] },
+    example: { href: "/whatsapp-automation-kerala", label: "See how we scope WhatsApp enquiry routing" },
   }),
   country({
     path: "/gcc-malayali-business-digital-solutions",
-    metaTitle: "Digital Solutions for Malayali Businesses in the GCC",
-    metaDescription: "Websites, WhatsApp CRM and software for Malayali businesses across the GCC, delivered from Kerala.",
+    metaTitle: "Websites and CRM for Malayali Businesses in the GCC",
+    metaDescription: "Website and CRM planning for Malayali businesses serving several Gulf countries. Separate enquiry routing, country coverage and reporting.",
     h1: "Digital systems for Malayali businesses in the GCC",
+    lede: "If your business serves more than one Gulf country, plan country-specific contacts, pricing and enquiry ownership before building. Delivery is from Kerala.",
     country: "the GCC",
     examples: "This page covers Qatar, Kuwait, Bahrain, Oman and Saudi Arabia as well as the UAE. Use the UAE page if the business is only in the Emirates.",
-    clock: "GCC clocks sit close to India. Kuwait is 2.5 hours behind. The rest are about 1.5 hours behind. Replies follow the Kerala Monday to Saturday hours.",
+    clock: "Agree overlap by country. UAE and Oman are 1.5 hours behind India; Bahrain, Kuwait, Qatar and Saudi Arabia are 2.5 hours behind.",
     money: "INR remains the invoice currency. Dirham, riyal or dinar amounts are planning notes only.",
     privacy: "Rules differ by country. The estimate states which customer fields are stored. DPS does not claim a GCC licence.",
     image: "/img/pages/logistics-website.jpg",
     imageAlt: "Delivery van and a shipment screen for GCC trade enquiries",
+    planning: { heading: "Route enquiries across Gulf markets", steps: ["Decide when a country needs a separate contact page rather than a separate site. Show only the markets you support.", "Route enquiries by country and product line, then report where each genuine enquiry came from."] },
+    example: { href: "/uae-malayali-business-website-development", label: "UAE website planning for a single market" },
   }),
 );
 
@@ -299,6 +315,8 @@ function industry(input: {
   image: string;
   imageAlt: string;
   focus: string[];
+  planning: { heading: string; steps: string[] };
+  example: { href: string; label: string };
   extra: string;
   serviceName: string;
   whatsappText: string;
@@ -319,21 +337,21 @@ function industry(input: {
     sections: [
       { h2: "What this build focuses on", paragraphs: [input.extra], bullets: input.focus },
       { h2: "Remote delivery", paragraphs: [remote] },
-      { h2: "Proof", paragraphs: [proof] },
+      { h2: input.planning.heading, paragraphs: input.planning.steps },
     ],
     faqs: [
       { q: "Is this only for businesses outside India?", a: "No. A Kerala business that serves NRIs or international customers can use the same scope." },
       { q: "Do you guarantee enquiries?", a: "No. The site or CRM collects the enquiries you actually receive. Volume is not promised." },
     ],
-    related: [{ href: hub, label: "Malayali business solutions" }, ...input.related, { href: "/contact", label: "Contact" }],
+    related: [{ href: hub, label: "Malayali business solutions" }, input.example, ...input.related, { href: "/contact", label: "Contact" }],
   };
 }
 
 diasporaPages.push(
   industry({
     path: "/restaurant-website-software-for-malayali-businesses",
-    metaTitle: "Restaurant Websites for Malayali Businesses",
-    metaDescription: "Menu, ordering, catering enquiries and WhatsApp follow-up for Malayali restaurants, built from Kerala.",
+    metaTitle: "Restaurant Websites with Menus and Ordering",
+    metaDescription: "Restaurant websites for Malayali owners: menus, opening hours, takeaway or delivery, and online ordering designed around what your kitchen can support.",
     h1: "Restaurant websites and ordering for Malayali businesses",
     lede: "A restaurant or caterer needs a menu people can read, a way to order or ask for a function, and a WhatsApp trail the kitchen can see.",
     image: "/img/pages/restaurant-malayali.jpg",
@@ -343,11 +361,13 @@ diasporaPages.push(
     serviceName: "Restaurant websites for Malayali businesses",
     whatsappText: "Hi, I need a restaurant website for a Malayali business",
     related: [{ href: "/restaurant-website-online-ordering-kerala", label: "Restaurant ordering in Kerala" }, { href: "/whatsapp-automation-kerala", label: "WhatsApp automation" }],
+    planning: { heading: "Choose a menu and ordering flow", steps: ["Decide whether diners need to read a menu, place an order or request a table, and keep those actions separate.", "Test a pickup order and a closed-hours enquiry before launch."] },
+    example: { href: "/work/lemon-caters", label: "See the Lemon Caters website project" },
   }),
   industry({
     path: "/recruitment-consultancy-website-crm-malayali-businesses",
-    metaTitle: "Recruitment Websites and CRM for Malayali Firms",
-    metaDescription: "Candidate and employer enquiries, a CRM pipeline and WhatsApp alerts for Malayali recruitment firms.",
+    metaTitle: "Recruitment Websites with Candidate and Employer Forms",
+    metaDescription: "Plan a recruitment consultancy website and CRM with separate employer and candidate forms and clear application follow-up.",
     h1: "Recruitment and consultancy websites with a lead pipeline",
     lede: "Candidates and employers should land on a page that says what you place, then the enquiry should get an owner and a status.",
     image: "/img/pages/office-website.jpg",
@@ -357,11 +377,13 @@ diasporaPages.push(
     serviceName: "Recruitment website and CRM",
     whatsappText: "Hi, I need a recruitment website and CRM",
     related: [{ href: "/crm-software-kerala", label: "CRM software" }, { href: "/professional-service-website-kerala", label: "Professional service websites" }],
+    planning: { heading: "Design the candidate and employer paths", steps: ["Send candidates to roles and applications, and employers to a vacancy brief. Don’t require both groups to fill in the same form.", "Agree who owns each enquiry, which fields are necessary and what your team tracks after submission."] },
+    example: { href: "/work/novora-global-health", label: "See NOVORA’s multi-market recruitment website" },
   }),
   industry({
     path: "/property-real-estate-website-crm-malayali-businesses",
-    metaTitle: "Property Websites and CRM for Malayali Agents",
-    metaDescription: "Listing sites, viewing requests and lead follow-up for Malayali property businesses. Built from Kerala.",
+    metaTitle: "Property Listing Websites and Viewing Enquiry CRM",
+    metaDescription: "Property websites for Malayali agents and Kerala developers serving NRIs. Keep listing availability, viewing requests and lead follow-up connected.",
     h1: "Property listings and lead follow-up for Malayali agents",
     lede: "Buyers need the listing. Your team needs to know which viewing was requested and who replies.",
     image: "/img/pages/property-website.jpg",
@@ -371,11 +393,13 @@ diasporaPages.push(
     serviceName: "Property website and CRM",
     whatsappText: "Hi, I need a property website and CRM",
     related: [{ href: "/real-estate-website-kerala", label: "Real estate websites in Kerala" }, { href: "/real-estate-crm-lead-management-kerala", label: "Real estate CRM" }],
+    planning: { heading: "Keep listings and viewing requests in sync", steps: ["Show current availability, locality and price details. Send the listing reference with every enquiry.", "Decide whether to offer a callback or a virtual viewing window to buyers in another time zone."] },
+    example: { href: "/work/buildwellz", label: "See the BuilDwellz construction portfolio" },
   }),
   industry({
     path: "/kerala-tourism-travel-website-booking-system",
-    metaTitle: "Kerala Tourism Websites for International Guests",
-    metaDescription: "Tour package sites, enquiries and booking handoff for Kerala travel businesses serving visitors abroad.",
+    metaTitle: "Kerala Tour Websites for International Bookings",
+    metaDescription: "Build a Kerala travel website for guests abroad with itinerary pages, date enquiries and booking or payment handoff as scoped.",
     h1: "Kerala tour websites for guests booking from abroad",
     lede: "International visitors need packages, dates and a way to ask. The page is in English first. A second language is added only when the text is reviewed.",
     image: "/img/pages/travel-website.jpg",
@@ -385,11 +409,13 @@ diasporaPages.push(
     serviceName: "Kerala tourism website for international guests",
     whatsappText: "Hi, I need a Kerala tour website for international guests",
     related: [{ href: "/travel-agency-website-kerala", label: "Travel agency websites" }, { href: "/hotel-booking-website-kerala", label: "Hotel booking websites" }],
+    planning: { heading: "Turn a tour enquiry into a reservation", steps: ["Show route, inclusions, pickup points and how dates are confirmed. Distinguish an enquiry from a confirmed booking.", "Send the package name with each enquiry and explain who confirms price, availability and payment."] },
+    example: { href: "/work/mangrove-moments", label: "See the Mangrove Moments tourism and activities website" },
   }),
   industry({
     path: "/kerala-products-ecommerce-website-development",
-    metaTitle: "E-commerce Sites for Kerala Products",
-    metaDescription: "Catalogue, payment and shipping pages for Kerala products sold in India or abroad. Inventory only if scoped.",
+    metaTitle: "Online Stores for Kerala Products",
+    metaDescription: "Sell Kerala products online with a clear catalogue, shipping coverage and checkout. Plan domestic or overseas orders before the build.",
     h1: "E-commerce websites for Kerala products",
     lede: "A buyer outside Kerala needs the product, the price in INR, and a plain statement of where you ship.",
     image: "/img/projects/kerala-sellers.jpg",
@@ -399,11 +425,13 @@ diasporaPages.push(
     serviceName: "Kerala products e-commerce",
     whatsappText: "Hi, I want an online store for Kerala products",
     related: [{ href: "/ecommerce-website-development-kerala", label: "E-commerce development" }, { href: "/kerala-sellers", label: "Kerala Sellers story" }],
+    planning: { heading: "Make product and shipping rules clear", steps: ["Show pack sizes, delivery locations and returns before checkout, especially if international orders are limited.", "Agree who owns the catalogue and how failed payments, out-of-stock items and returns are handled."] },
+    example: { href: "/work/kerala-sellers", label: "See the Kerala Sellers marketplace case study" },
   }),
   industry({
     path: "/professional-services-website-crm-seo",
-    metaTitle: "Professional Service Websites, CRM and SEO",
-    metaDescription: "Authority websites, consultation booking, lead forms and SEO for Malayali professional firms. No ranking promise.",
+    metaTitle: "Professional Services Websites with Booking and SEO",
+    metaDescription: "Websites for consultants and professional firms. Build service pages, consultation booking and a clear enquiry follow-up process.",
     h1: "Websites, consultation booking and SEO for professional firms",
     lede: "Architects, lawyers, accountants and consultants need a page a client can check, a way to book a conversation, and SEO work that does not promise a position.",
     image: "/img/pages/office-website.jpg",
@@ -413,6 +441,8 @@ diasporaPages.push(
     serviceName: "Professional services website, CRM and SEO",
     whatsappText: "Hi, I need a professional services website",
     related: [{ href: "/professional-service-website-kerala", label: "Professional service websites" }, { href: "/seo-services", label: "SEO services" }],
+    planning: { heading: "Help buyers choose and book a consultation", steps: ["Explain who the service suits, where you operate and what a first consultation covers. Verify qualifications or claims before publishing.", "Use a confirmation step and assign new enquiries to a named owner rather than relying on a shared inbox."] },
+    example: { href: "/seo-services", label: "See our SEO work and measurement approach" },
   }),
 );
 

@@ -2,8 +2,8 @@ import { pageMetadata } from "@/lib/seo";
 ﻿import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Web Development in Palakkad",
-  description: "Professional web development services in Palakkad, Kerala. Expert digital solutions for local businesses — SEO, web development, WhatsApp automation & AI. Based in Trivandrum. Starting from ₹15,000.",
+  title: "Business Websites in Palakkad",
+  description: "Build a website for a Palakkad supplier, manufacturer or local business. Share your range, capture quote requests and show where you deliver.",
   path: "/web-development-palakkad",
   keywords: "web development Palakkad, website development Palakkad Kerala, software development Palakkad, web design Palakkad",
 });
@@ -33,7 +33,7 @@ export default function Page() {
             <br />Digital Growth for Palakkad Businesses
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            We provide professional <strong>web development services in Palakkad, Kerala</strong>. From SEO and web development to WhatsApp automation and AI chatbots — we help Palakkad businesses grow online. Based in Trivandrum, serving all of Kerala.
+            Get a Palakkad business website that buyers can use to review your product range or services and ask for a quote. For suppliers and manufacturers, we can separate products, specifications and delivery coverage. Work is delivered from Korani in Thiruvananthapuram.
           </p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link href="/contact" className="bg-amber-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-amber-700 transition shadow-lg">
@@ -47,17 +47,13 @@ export default function Page() {
 
         <div className="grid md:grid-cols-2 gap-10 mb-20">
           <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
-            <h2 className="text-2xl font-bold mb-6 text-gray-800">Services We Offer in Palakkad</h2>
+            <h2 className="text-2xl font-bold mb-6 text-gray-800">What your website can include</h2>
             <ul className="space-y-4 text-gray-600">
               {[
-                "SEO & Google Rankings",
-                "Website Design & Development",
-                "Mobile App Development",
-                "WhatsApp Automation",
-                "AI Chatbots",
-                "Social Media Management",
-                "Google & Meta Ads",
-                "Business Automation"
+                "Catalogue or service pages that work on a phone",
+                "Quote form with product and quantity when needed",
+                "Delivery coverage and dealer details you approve",
+                "A handover plan for catalogue edits"
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-amber-600 font-bold">&#10004;</span>
@@ -67,15 +63,13 @@ export default function Page() {
             </ul>
           </div>
           <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
-            <h2 className="text-2xl font-bold mb-6 text-gray-800">Why Palakkad Businesses Choose Us</h2>
+            <h2 className="text-2xl font-bold mb-6 text-gray-800">What to agree before the build</h2>
             <ul className="space-y-4 text-gray-600">
               {[
-                "Kerala-based team that understands local markets",
-                "Low competition in Palakkad — rank faster",
-                "Fast delivery — 7 days average",
-                "Talk directly to the developer",
-                "Transparent pricing from ₹15,000",
-                "Proven results for 20+ Kerala businesses"
+                "Choose which products are sold online versus quoted",
+                "Decide who receives requests by product line",
+                "Test enquiry details and replies before launch",
+                "Include hosting and maintenance in the estimate"
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-green-500 font-bold">&#10004;</span>
@@ -105,9 +99,10 @@ export default function Page() {
         </div>
 
         <div className="mb-16">
-          <h2 className="text-2xl font-bold mb-6 text-gray-800">All Our Services</h2>
+          <h2 className="text-2xl font-bold mb-6 text-gray-800">Related services and project examples</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
+              { href: "/work/kerala-sellers", icon: "↗", title: "See our Kerala Sellers marketplace case study" },
               { href: "/seo-services", icon: "🔍", title: "SEO Services Kerala" },
               { href: "/local-seo-kerala", icon: "📍", title: "Local SEO Kerala" },
               { href: "/software-development", icon: "💻", title: "Software Development" },
@@ -128,7 +123,7 @@ export default function Page() {
           <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-amber-400 rounded-full opacity-20"></div>
           <h2 className="text-4xl font-bold mb-4">Starting at &#8377;15,000</h2>
           <p className="mb-8 text-amber-100 text-lg">
-            📍 Serving Palakkad &amp; All of Kerala &middot; Reply within 2 hours
+            Serving Palakkad from our Kerala office. Ask for a written estimate.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-amber-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">
