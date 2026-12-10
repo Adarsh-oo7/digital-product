@@ -166,11 +166,6 @@ export default function PortfolioClient() {
         "addressRegion": "Kerala",
         "postalCode": "695104",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "25"
       }
     },
     "mainEntity": projects.map(project => ({

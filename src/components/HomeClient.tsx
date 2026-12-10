@@ -526,8 +526,8 @@ export default function Home() {
                   <div className="text-xs text-gray-500 uppercase font-semibold">Govt Registered</div>
                 </div>
                 <div className="bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
-                  <div className="text-3xl font-extrabold text-blue-600 mb-1">5.0★</div>
-                  <div className="text-xs text-gray-500 uppercase font-semibold">25 Google Reviews</div>
+                  <div className="text-3xl font-extrabold text-blue-600 mb-1">Google</div>
+                  <Link href="/digital-product-solutions-reviews" className="text-xs text-gray-500 uppercase font-semibold hover:underline">Read Reviews</Link>
                 </div>
               </div>
             </div>

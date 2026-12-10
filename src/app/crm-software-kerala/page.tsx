@@ -40,7 +40,7 @@ export default function CrmHubPage() {
           ]}
         />
         <p className="text-xs sm:text-sm font-semibold uppercase tracking-widest text-orange-600 mb-4">
-          {business.yearsExperience} years building software in Kerala · WhatsApp-first CRM · Direct developers · {business.googleRatingValue} from {business.googleReviewCount} Google reviews
+          {business.yearsExperience} years building software in Kerala · WhatsApp-first CRM · Direct developers
         </p>
         <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mb-4 leading-tight">
           CRM software in Kerala — pick the page that matches your search

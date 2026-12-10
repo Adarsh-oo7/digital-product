@@ -12,7 +12,7 @@ const trustIndicators = [
     { id: 1, icon: Users, number: "20+", text: "Kerala businesses" },
     { id: 2, icon: Award, number: "MSME", text: "Registered team" },
     { id: 3, icon: MapPin, number: "Korani", text: "Trivandrum office" },
-    { id: 4, icon: Star, number: "5.0", text: "25 Google reviews" },
+    { id: 4, icon: Star, number: "Google", text: "Business reviews" },
 ]
 
 const heroWords = ["Software", "Websites", "Mobile Apps", "AI Systems"];

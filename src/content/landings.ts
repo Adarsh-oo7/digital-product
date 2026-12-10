@@ -108,7 +108,7 @@ export const websiteDeveloperTvm: LandingContent = {
     { title: "Build", text: "You can message the developer directly, which is the point of this model versus a layered agency." },
   ],
   ownership: "Office pin: Korani, Thiruvananthapuram, Kerala 695104. Service area is Kerala; we do not operate fake city branch offices.",
-  proof: "Google Business Profile for this business currently shows a 5.0 rating from 25 reviews. Portfolio URLs are listed on /portfolio.",
+  proof: "Read the latest customer reviews on our Google Business Profile. See live work in our portfolio.",
   related: [
     { href: "/website-development-trivandrum", label: "Website development in Trivandrum" },
     { href: "/freelance-web-developer-kerala", label: "Freelance web developer searches — honest team alternative" },
@@ -650,7 +650,7 @@ export const freelanceWeb: LandingContent = {
     { title: "Launch & Code Handover", text: "Domain DNS setup, high-speed cloud hosting, Google Search Console indexing, and full Git repository handover." },
   ],
   ownership: "You own 100% of your domain, hosting, and custom source code. We never lock you into proprietary platforms or monthly hostage fees.",
-  proof: "Public client deployments include: BuilDwellz (construction), Crystal Knot Films (wedding media), Squeeze Berriez (F&B brand), Mangrove Moments (hospitality), Care N Cure Group Perth (73,746+ verified GSC impressions in Australia), KPSC Master (56,155+ impressions & 4,223 clicks), and Kerala Sellers marketplace. Google rating: 5.0 from 25 client reviews.",
+  proof: "Public client deployments include: BuilDwellz (construction), Crystal Knot Films (wedding media), Squeeze Berriez (F&B brand), Mangrove Moments (hospitality), Care N Cure Group Perth (73,746+ verified GSC impressions in Australia), KPSC Master (56,155+ impressions & 4,223 clicks), and Kerala Sellers marketplace.",
   related: [
     { href: "/freelance-software-developer-kerala", label: "Freelance software developer in Kerala" },
     { href: "/adarsh-b-s", label: "Adarsh B S — Lead AI Consultant & Solutions Architect" },
@@ -774,7 +774,7 @@ export const freelanceSoftwareDev: LandingContent = {
     { title: "QA, Launch & Handover", text: "Rigorous load testing, security verification, cloud deployment, and 100% source code repository handover." },
   ],
   ownership: "You own 100% of the custom source code, database architecture, and deployment credentials built for your project. Complete documentation and handover provided.",
-  proof: "Verified production software deployed by our team includes: Care N Cure Group Perth (73,746+ verified GSC impressions in Australia), KPSC Master EdTech SaaS (56,155+ impressions & 4,223 clicks with 7.5% CTR), BuilDwellz, Crystal Knot Films, Squeeze Berriez, Mangrove Spot, Lemon Caters, and Kerala Sellers marketplace. Google rating: 5.0 from 25 reviews.",
+  proof: "Verified production software deployed by our team includes: Care N Cure Group Perth (73,746+ verified GSC impressions in Australia), KPSC Master EdTech SaaS (56,155+ impressions & 4,223 clicks with 7.5% CTR), BuilDwellz, Crystal Knot Films, Squeeze Berriez, Mangrove Spot, Lemon Caters, and Kerala Sellers marketplace.",
   related: [
     { href: "/freelance-web-developer-kerala", label: "Freelance web developer in Kerala" },
     { href: "/adarsh-b-s", label: "Adarsh B S — Lead AI Consultant & Solutions Architect" },
@@ -830,7 +830,7 @@ export const webDevelopmentKerala: LandingContent = {
     { title: "Launch & Code Handover", text: "Deployment to high-speed cloud hosting, Google Search Console submission, and full code handover." },
   ],
   ownership: "You own 100% of your domain, hosting, and custom source code. We never lock you into proprietary platforms or monthly hostage fees.",
-  proof: "Built by our registered Kerala team in Korani, Thiruvananthapuram. Live portfolio includes BuilDwellz, Crystal Knot Films, Squeeze Berriez, Mangrove Moments, Lemon Caters, and Kerala Sellers. 5.0 Google rating from 25 client reviews.",
+  proof: "Built by our registered Kerala team in Korani, Thiruvananthapuram. Live portfolio includes BuilDwellz, Crystal Knot Films, Squeeze Berriez, Mangrove Moments, Lemon Caters, and Kerala Sellers.",
   related: [
     { href: "/website-development-cost-kerala", label: "Website development cost Kerala" },
     { href: "/freelance-web-developer-kerala", label: "Freelance web developer Kerala" },
@@ -1014,7 +1014,7 @@ export const australiaLanding: LandingContent = {
     },
   ],
   ownership: "You own 100% of the custom source code, domain, and cloud infrastructure from day one. All contracts include clear IP assignment and optional post-launch SLA support.",
-  proof: "Proven Australian delivery includes Care N Cure Group Perth (carencure.com.au — generating 82,824+ verified Google Search Console impressions and 386 clicks in Australia, ranking #1.0 for 'aged care agencies', #1.3 for 'home care services WA', and #1.5 for 'home care services'), alongside our 8-month Kerala Sellers multi-vendor marketplace build (19,081+ GSC impressions & 1,239 clicks), KPSC Master EdTech platform (58,525+ GSC impressions & 4,362 clicks), and BuilDwellz construction portal. Rated 5.0★ across 25 verified Google reviews.",
+  proof: "Proven Australian delivery includes Care N Cure Group Perth (carencure.com.au — generating 82,824+ verified Google Search Console impressions and 386 clicks in Australia, ranking #1.0 for 'aged care agencies', #1.3 for 'home care services WA', and #1.5 for 'home care services'), alongside our 8-month Kerala Sellers multi-vendor marketplace build (19,081+ GSC impressions & 1,239 clicks), KPSC Master EdTech platform (58,525+ GSC impressions & 4,362 clicks), and BuilDwellz construction portal.",
   related: [
     { href: "/adarsh-b-s", label: "Meet Founder & Lead AI Architect Adarsh B S" },
     { href: "/australia-malayali-business-website-development", label: "Australia Malayali Business Digital Solutions" },

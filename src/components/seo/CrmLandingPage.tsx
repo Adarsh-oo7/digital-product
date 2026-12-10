@@ -115,8 +115,8 @@ export default function CrmLandingPage({ content }: { content: CrmIndustry }) {
               Kerala software
             </li>
             <li className="rounded-xl border border-gray-200 bg-gray-50 px-3 py-3">
-              <span className="block font-bold text-gray-900">{business.googleRatingValue}★</span>
-              {business.googleReviewCount} Google reviews
+              <span className="block font-bold text-gray-900">Google</span>
+              <Link href="/digital-product-solutions-reviews" className="underline">Read reviews</Link>
             </li>
             <li className="rounded-xl border border-gray-200 bg-gray-50 px-3 py-3">
               <span className="block font-bold text-gray-900">WhatsApp-first</span>

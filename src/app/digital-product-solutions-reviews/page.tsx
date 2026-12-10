@@ -11,7 +11,7 @@ import { absUrl } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Honest Reviews of Digital Product Solutions, Kerala",
   description:
-    "Honest reviews of Digital Product Solutions in Korani, Trivandrum: 5.0 from 25 Google reviews, plus named quotes from live client sites. No fake testimonials.",
+    "Read Google reviews of Digital Product Solutions in Korani, Trivandrum, and see named client quotes alongside the projects behind them.",
   path: "/digital-product-solutions-reviews",
   absoluteTitle: true,
 });
@@ -56,12 +56,6 @@ export default function ReviewsPage() {
       url: SITE_URL,
       telephone: business.telephone,
       hasMap: business.mapsPlaceIdUrl,
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: business.googleRatingValue,
-        reviewCount: business.googleReviewCount,
-        bestRating: "5",
-      },
     },
   };
 
@@ -82,12 +76,11 @@ export default function ReviewsPage() {
           Honest reviews of Digital Product Solutions
         </h1>
         <p className="text-lg text-gray-600 mb-6">
-          If you searched “Digital Product Solutions reviews”, this is the first-party page. Google Business Profile currently shows a{" "}
-          <strong>{business.googleRatingValue} rating from {business.googleReviewCount} reviews</strong>. We do not buy reviews, and we do not invent conversion percentages for marketing.
+          Check our Google Business Profile for the latest rating and reviews. Below, you can also see named client quotes and the projects they describe.
         </p>
         <div className="mb-10 flex flex-wrap gap-4 items-center">
           <a href={mapsSearch} className="inline-flex items-center px-5 py-2.5 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 transition text-sm" target="_blank" rel="noopener noreferrer">
-            Read 25 Google Reviews (5.0★) ↗
+            Read Google Reviews ↗
           </a>
           <a href={writeReviewUrl} className="inline-flex items-center px-5 py-2.5 rounded-xl border border-gray-300 text-gray-800 font-semibold hover:bg-gray-50 transition text-sm" target="_blank" rel="noopener noreferrer">
             Write a Google Review ↗

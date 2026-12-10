@@ -53,8 +53,6 @@ export const business = {
   gbpHoursObserved: "Open 24 hours",
 
   yearsExperience: "4+",
-  googleRatingValue: "5.0",
-  googleReviewCount: 25,
 
   sameAs: [
     "https://www.instagram.com/digital_product_solutions/",

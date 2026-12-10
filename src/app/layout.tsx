@@ -165,13 +165,6 @@ const rootSchema = {
         business.mapsShareUrl,
         ...business.sameAs,
       ],
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: business.googleRatingValue,
-        reviewCount: String(business.googleReviewCount),
-        bestRating: "5",
-        worstRating: "1",
-      },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Digital Services for Kerala Businesses",
