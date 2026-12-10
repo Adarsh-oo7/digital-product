@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
+import Link from "next/link"
 import { useState } from "react"
 import ParticleNetwork from "@/components/ParticleNetwork"
 
@@ -258,7 +259,7 @@ export default function PortfolioClient() {
         <section className="py-20 px-4 bg-gray-50">
           <div className="container mx-auto max-w-6xl">
             {(filter === "All" || filter === "Business Website") && (
-              <a href="/work/novora-global-health" className="mb-8 grid items-center gap-5 rounded-3xl border border-gray-200 bg-white p-6 hover:border-blue-500 focus-visible:outline-2 focus-visible:outline-blue-700 sm:grid-cols-2">
+              <Link href="/work/novora-global-health" className="mb-8 grid items-center gap-5 rounded-3xl border border-gray-200 bg-white p-6 hover:border-blue-500 focus-visible:outline-2 focus-visible:outline-blue-700 sm:grid-cols-2">
                 <Image
                   src="/img/case-study-previews/novora-global-health-760.webp"
                   alt="NOVORA Global Health logo"
@@ -273,7 +274,7 @@ export default function PortfolioClient() {
                   <p className="mb-3 text-gray-700">International, UK and German-language websites for healthcare employers and candidates.</p>
                   <span className="font-semibold text-blue-700">Read the case study →</span>
                 </div>
-              </a>
+              </Link>
             )}
             <div className="grid xl:grid-cols-3 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 xs:grid-col-1 gap-6">
               {filteredProjects.map((project, index) => (
