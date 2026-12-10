@@ -1064,89 +1064,38 @@ export const australiaLanding: LandingContent = {
 
 export const uaeLanding: LandingContent = {
   path: "/uae",
-  metaTitle: "Custom Software, AI & Web Development UAE | Dubai & Abu Dhabi",
-  metaDescription:
-    "Custom software development, WhatsApp Cloud API bots, Odoo ERP, CRM, Flutter apps & Next.js websites in Dubai & Abu Dhabi. Transparent AED pricing from AED 1,200.",
-  h1: "Custom Software, AI Automation & Web Development for UAE Businesses",
-  lede: "Digital Product Solutions engineers high-converting Next.js websites (English & Arabic RTL), official Meta WhatsApp Cloud API chatbots, custom CRMs, Odoo ERP systems, and Flutter mobile apps for companies in Dubai, Abu Dhabi, and Sharjah — delivered by our 9-person engineering team with 100% GCC workday overlap.",
-  audience: "SMEs, real estate brokerages, healthcare clinics, hospitality brands, trading companies, and retail chains in Dubai, Abu Dhabi, Sharjah, and across the GCC seeking high-speed engineering with direct architect communication.",
-  problem: "Local Dubai agencies often charge AED 25,000–80,000+ while outsourcing the actual coding anyway. By working directly with our registered engineering team (only 1.5 hours ahead of UAE time), you cut out agency markups and speak directly with the senior developers building your platform.",
+  metaTitle: "Web Development & CRM for UAE Businesses | DPS",
+  metaDescription: "A Kerala development team for Dubai, Abu Dhabi and Sharjah businesses. Scope an English–Arabic website, custom CRM or WhatsApp workflow and request a quote.",
+  h1: "Website Development and Custom Software for UAE Businesses",
+  lede: "Work directly with our Kerala team on a business website, online store, CRM or WhatsApp workflow for customers in Dubai, Abu Dhabi or Sharjah. We work remotely from India and can plan calls around UAE business hours.",
+  audience: "For UAE businesses that want a development team in Kerala. Bring one priority: a website that collects enquiries, a store that can take payments, or a CRM that keeps follow-up in one place.",
   deliverables: [
-    "Bilingual Next.js & React web platforms (English + Arabic RTL support) with sub-second speed",
-    "Official Meta WhatsApp Cloud API automation, AI lead qualification & bilingual chatbots",
-    "Custom CRM & Odoo ERP implementation for UAE trading, real estate, and service firms",
-    "Flutter iOS & Android mobile apps with UAE payment gateways (Stripe UAE, Telr, Network, PayTabs)",
-    "Technical SEO & Google Maps optimization targeting Dubai, Abu Dhabi, and GCC commercial queries",
-    "Full source code handover and deployment on AWS Middle East (UAE me-central-1) cloud regions",
-  ],
-  costs: [
-    {
-      title: "High-Speed Business & Corporate Websites",
-      text: "AED 1,200 – AED 4,500 (USD $330 – $1,250). Mobile-first Next.js build, WhatsApp integration, and technical SEO.",
-    },
-    {
-      title: "WhatsApp Cloud API & AI Chatbot Systems",
-      text: "AED 2,200 – AED 5,500 (USD $600 – $1,500). 24/7 automated lead capture, CRM sync, and appointment booking.",
-    },
-    {
-      title: "Custom CRM, Odoo ERP & Web Portals",
-      text: "AED 4,000 – AED 14,000+ (USD $1,100 – $3,800+) tailored for real estate, clinics, logistics, and trading.",
-    },
-    {
-      title: "Flutter Mobile Apps (iOS & Android)",
-      text: "AED 5,500 – AED 18,000+ (USD $1,500 – $4,900+) complete with admin dashboard and store publishing.",
-    },
+    "English and Arabic websites with right-to-left layouts when Arabic is in scope.",
+    "Mobile-friendly enquiry pages and technical SEO for the services you actually offer.",
+    "WhatsApp Business enquiry routing, staff handoff and CRM integrations.",
+    "Custom software and online stores; confirm payment provider eligibility before development.",
   ],
   process: [
-    {
-      title: "1. Direct WhatsApp / Zoom Consultation (GST Time Zone)",
-      text: "Speak directly with Founder & AI Architect Adarsh B S during standard Dubai business hours (only 1.5h time difference).",
-    },
-    {
-      title: "2. Fixed AED / USD Proposal",
-      text: "Transparent milestone breakdown with exact delivery dates and zero hidden licensing traps.",
-    },
-    {
-      title: "3. Rapid Engineering & Live Previews",
-      text: "Weekly sprint demos with bilingual (English/Arabic) UI verification and WhatsApp flow testing.",
-    },
-    {
-      title: "4. Launch on UAE Cloud & Handover",
-      text: "Go-live with complete source code, admin training, and dedicated post-launch support.",
-    },
+    { title: "Define the first release", text: "Tell us your emirate, customer languages, existing tools and target date." },
+    { title: "Agree the estimate", text: "Review deliverables, exclusions, milestones and third-party costs before development starts." },
+    { title: "Test and launch", text: "Review a working preview, test an enquiry from start to finish, and confirm the handover checklist." },
   ],
-  ownership: "100% ownership of source code, custom AI prompts, databases, and domain names. No recurring vendor lock-in fees.",
-  proof: "Our team has shipped 20+ production systems across construction (BuilDwellz), hospitality (Mangrove Moments & Mangrove Spot), FMCG (Squeeze Berriez), e-commerce (Kerala Sellers), and healthcare (Care & Cure). Rated 5.0★ on Google.",
+  ownership: "Agree on hosting, source code handover, support and any third-party licences in the written scope.",
   related: [
-    { href: "/adarsh-b-s", label: "Meet Founder & AI Solutions Architect Adarsh B S" },
-    { href: "/uae-malayali-business-website-development", label: "UAE Malayali Business Digital Solutions" },
-    { href: "/gcc-malayali-business-digital-solutions", label: "GCC Business Software & Automation" },
-    { href: "/whatsapp-automation-kerala", label: "Official WhatsApp Cloud API Automation" },
-    { href: "/crm-software-kerala", label: "Custom Real Estate & Clinic CRM Systems" },
-    { href: "/odoo-erp-development-kerala", label: "Odoo ERP Implementation Services" },
-    { href: "/contact", label: "Get a Fixed AED / USD Quote" },
+    { href: "/uae-malayali-business-website-development", label: "Website development for UAE Malayali businesses" },
+    { href: "/gcc", label: "Development for businesses across the GCC" },
+    { href: "/whatsapp-automation-kerala", label: "WhatsApp Business automation" },
+    { href: "/crm-software-kerala", label: "Custom CRM development" },
   ],
   faqs: [
-    {
-      q: "Do you build bilingual Arabic and English websites and AI bots for Dubai?",
-      a: "Yes (نعم). We engineer full Right-to-Left (RTL) Arabic and English interfaces in Next.js, and our LLM/WhatsApp chatbots converse fluently in both Arabic and English for UAE customers.",
-    },
-    {
-      q: "Can you integrate UAE payment gateways like Telr, PayTabs, or Stripe UAE?",
-      a: "Yes. We integrate Stripe UAE, Telr, PayTabs, Network International, Apple Pay, and Tabby/Tamara buy-now-pay-later flows into custom web and mobile apps.",
-    },
-    {
-      q: "How fast can you launch a business website or WhatsApp bot in the UAE?",
-      a: "Standard business websites and WhatsApp Cloud API lead bots go live in 5 to 10 business days once branding and requirements are confirmed.",
-    },
-    {
-      q: "Why choose Digital Product Solutions over a local Dubai agency?",
-      a: "You get direct access to our senior engineering team led by Adarsh B S at 60–70% lower development cost than Dubai agency retainers, with virtually the same time zone (1.5 hours difference).",
-    },
+    { q: "Do you have an office in Dubai?", a: "No. Our team is based in Kerala, India. We deliver remotely and arrange project calls around UAE business hours." },
+    { q: "Can you build an Arabic and English website?", a: "Yes. We can scope separate language content, right-to-left Arabic layouts and testing on mobile. We agree who supplies and approves translations before development." },
+    { q: "Can you use our existing UAE payment provider?", a: "Tell us which provider and merchant account you use. We confirm gateway support, approval and test access before including a payment integration in the proposal." },
+    { q: "Can I request a quote in AED?", a: "Mention AED when you enquire. Include your requirements, target launch date and preferred budget range so we can scope a first release." },
   ],
-  serviceName: "Custom Software, AI & Web Development UAE (شركة تطوير برمجيات دبي)",
-  whatsappText: "Hi Adarsh, I am inquiring from the UAE regarding software/AI/web development",
-  areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi", "Sharjah", "GCC"],
+  serviceName: "Website Development and Custom Software for UAE Businesses",
+  whatsappText: "Hi Digital Product Solutions, I am enquiring from the UAE. Emirate: __. Project: __. Target date: __.",
+  areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi", "Sharjah"],
 };
 
 export const ukLanding: LandingContent = {
@@ -1326,106 +1275,41 @@ export const germanyLanding: LandingContent = {
 
 export const gccLanding: LandingContent = {
   path: "/gcc",
-  metaTitle: "Software, Web, CRM & AI Development GCC | Saudi, Qatar, Kuwait & Oman",
-  metaDescription:
-    "Custom software, bilingual EN/AR Next.js websites, Odoo ERP, CRM & WhatsApp Cloud API bots across Saudi Arabia (KSA), Qatar, Kuwait, Oman, Bahrain & UAE.",
-  h1: "Custom Software, CRM, ERP, AI & Web Development Across the GCC (Saudi Arabia, Qatar, Kuwait, Oman, Bahrain & UAE)",
-  lede: "Digital Product Solutions is a registered 9-person software engineering agency in Kerala, India, building bilingual (English + Arabic RTL) Next.js web platforms, custom CRMs, Odoo ERP systems, ZATCA-ready workflows, Flutter mobile apps, and official Meta WhatsApp Cloud API automations for businesses across Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha), Kuwait (Kuwait City), Oman (Muscat), Bahrain (Manama), and the UAE.",
-  audience: "Enterprises, SMEs, real estate & construction groups, healthcare clinics, logistics providers, retail chains, and hospitality brands across Saudi Arabia (KSA), Qatar, Kuwait, Oman, Bahrain, and the UAE seeking high-speed engineering with direct senior architect communication and 100% GCC workday overlap.",
-  problem: "Hiring large regional agencies in Riyadh, Doha, Dubai, or Kuwait City often costs USD $15,000–$60,000+ with layers of account managers who outsource the engineering anyway. Working directly with our senior engineering team (only 1.5 to 2.5 hours ahead of GCC time) gives you direct WhatsApp/Zoom access to Lead Architect Adarsh B S at 60–70% lower engineering cost.",
+  metaTitle: "Software Development for GCC Businesses | Kerala Team",
+  metaDescription: "Hire a Kerala development team for Gulf projects. Scope custom software, bilingual websites, CRM and WhatsApp automation for Saudi Arabia, Qatar, Kuwait, Oman and Bahrain.",
+  h1: "Custom Software and Web Development for GCC Businesses",
+  lede: "Digital Product Solutions is a Kerala development team serving Gulf businesses remotely. We build English–Arabic websites, custom CRM and booking systems, and WhatsApp workflows. Tell us which Gulf market you serve and what you need the first release to do.",
+  audience: "For teams in Saudi Arabia, Qatar, Kuwait, Oman and Bahrain looking for direct access to developers in Kerala. If you primarily serve Dubai, Abu Dhabi or Sharjah, use our UAE project page.",
+  problem: "A regional rollout can need different languages, payment accounts, hosting requirements and support hours in each market. We scope the first market before planning the rest.",
   deliverables: [
-    "Bilingual Next.js & React web platforms (English + Right-to-Left Arabic) engineered for 95+ Core Web Vitals",
-    "Official Meta WhatsApp Cloud API automation, bilingual AI chatbots & CRM lead routing",
-    "Custom CRM & Odoo ERP implementation (including Saudi ZATCA e-invoicing workflows & GCC VAT rules)",
-    "Cross-platform Flutter iOS & Android apps integrated with Mada, STC Pay, KNET, BenefitPay, PayTabs, Telr & Tap Payments",
-    "Technical SEO, AI Search Optimization (GEO) & Google Maps ranking across Riyadh, Doha, Kuwait City, Muscat, Manama & Dubai",
-    "100% source code ownership and cloud deployment on AWS Middle East (Bahrain me-south-1 / UAE me-central-1) & GCP Doha",
-  ],
-  costs: [
-    {
-      title: "High-Speed Business & Corporate Websites (EN / AR)",
-      text: "SAR 1,200 / QAR 1,200 / KWD 100 / OMR 125 / BHD 125 (USD $330 – $1,250). Includes responsive UI/UX, Arabic RTL support, WhatsApp integration, and technical SEO.",
-    },
-    {
-      title: "WhatsApp Cloud API & Bilingual AI Chatbots",
-      text: "SAR 2,200 / QAR 2,200 / KWD 180 / OMR 230 / BHD 230 (USD $600 – $1,500). 24/7 automated lead qualification, booking, and CRM sync.",
-    },
-    {
-      title: "Custom CRM, Odoo ERP & Enterprise Web Portals",
-      text: "SAR 4,000 – 14,000+ / QAR 4,000+ / KWD 330+ (USD $1,100 – $3,800+) tailored for real estate, clinics, construction, logistics, and trading.",
-    },
-    {
-      title: "Dedicated Full-Stack / Flutter / AI Engineer Retainer",
-      text: "SAR 4,500 – 7,500 / month (USD $1,200 – $2,000/mo) for a dedicated engineer working in full GCC business hours overlap.",
-    },
+    "Mobile-friendly websites and Arabic right-to-left layouts when bilingual content is in scope.",
+    "CRM and booking systems for routing enquiries, assigning follow-up and tracking appointments.",
+    "WhatsApp Business workflows for common questions and handoff to a person.",
+    "Technical SEO and localised service pages based on the markets you actually serve.",
+    "Payment and hosting options scoped against your merchant accounts and requirements.",
   ],
   process: [
-    {
-      title: "1. Direct Architect Consultation (AST / GST Time Zone)",
-      text: "Speak directly on WhatsApp or Zoom with Founder & Solutions Architect Adarsh B S during standard Riyadh, Doha, Kuwait, Muscat, or Manama business hours.",
-    },
-    {
-      title: "2. Fixed Milestone Proposal (SAR / QAR / KWD / OMR / BHD / AED / USD)",
-      text: "Clear written specification with exact deliverables, sprint dates, and zero hidden licensing traps.",
-    },
-    {
-      title: "3. Weekly Sprints & Live Staging Previews",
-      text: "Test bilingual English/Arabic UI, payment gateways, and WhatsApp automation flows on live staging links every week.",
-    },
-    {
-      title: "4. GCC Cloud Launch & Full Code Handover",
-      text: "Production launch on AWS Middle East (Bahrain / UAE) or GCP Doha with complete GitHub source code and credential transfer.",
-    },
+    { title: "Choose a first market", text: "Share your country, languages, workflow and current tools." },
+    { title: "Review the proposal", text: "Agree on scope, delivery milestones, currency and any third-party costs." },
+    { title: "Test the pilot", text: "Review a staging preview and test the main enquiry, booking or payment flow before launch." },
   ],
-  ownership: "You own 100% of the source code, databases, domains, and cloud accounts. No per-user SaaS lock-in fees.",
-  proof: "Backed by 189,800+ verified Google Search Console impressions and 6,380+ organic clicks across engineered platforms — including Kerala Sellers (19,081+ impressions & 1,239 clicks with active buyer/seller traffic across UAE, Saudi Arabia, Qatar, Kuwait, Oman & Bahrain), Care N Cure Perth (82,824+ impressions), KPSC Master (58,525+ impressions), and 20+ shipped commercial systems. Rated 5.0★ on Google.",
+  ownership: "The proposal sets out hosting access, handover and support. If your project needs local hosting, invoicing or data controls, share the requirements before we estimate.",
   related: [
-    { href: "/uae", label: "UAE (Dubai & Abu Dhabi) Software, AI & Web Hub" },
-    { href: "/gcc-malayali-business-digital-solutions", label: "GCC Malayali Business Digital Solutions" },
-    { href: "/crm-software-kerala", label: "Custom Industry CRM Software" },
-    { href: "/odoo-erp-development-kerala", label: "Odoo ERP Implementation & Custom Modules" },
-    { href: "/whatsapp-automation-kerala", label: "Official WhatsApp Cloud API Automation" },
-    { href: "/dedicated-developer-team-kerala", label: "Hire Dedicated Developers (GCC Time Zone)" },
-    { href: "/contact", label: "Request a Fixed GCC Project Quote" },
+    { href: "/uae", label: "Website and software development for UAE businesses" },
+    { href: "/gcc-malayali-business-digital-solutions", label: "Digital solutions for GCC Malayali businesses" },
+    { href: "/crm-software-kerala", label: "Custom CRM development" },
+    { href: "/whatsapp-automation-kerala", label: "WhatsApp Business automation" },
+    { href: "/dedicated-developer-team-kerala", label: "Hire a dedicated development team in Kerala" },
   ],
   faqs: [
-    {
-      q: "Which GCC countries do you serve for custom software, web, CRM, and AI development?",
-      a: "We serve businesses across all six Gulf Cooperation Council (GCC) nations: Saudi Arabia (Riyadh, Jeddah, Dammam, Khobar), United Arab Emirates (Dubai, Abu Dhabi, Sharjah), Qatar (Doha, Lusail), Kuwait (Kuwait City, Hawalli), Oman (Muscat, Salalah), and Bahrain (Manama).",
-    },
-    {
-      q: "Can you integrate local GCC payment gateways like Mada, STC Pay, KNET, BenefitPay, and Tap Payments?",
-      a: "Yes. We integrate Mada, STC Pay, HyperPay, and Moyasar for Saudi Arabia; KNET for Kuwait; BenefitPay for Bahrain; OmanNet/Thawani for Oman; QPay/SkipCash for Qatar; and Telr, PayTabs, Network, Stripe UAE, and Tap Payments across the entire GCC.",
-    },
-    {
-      q: "Do you support Arabic RTL websites and Saudi ZATCA / PDPL data residency requirements?",
-      a: "Yes. We build native Right-to-Left (RTL) Arabic and English Next.js platforms, support Saudi ZATCA Phase 1 & 2 e-invoicing workflows in custom ERP/Odoo builds, and deploy directly to AWS Middle East (Bahrain me-south-1, UAE me-central-1) or Google Cloud Doha (me-central1) to satisfy local data residency rules.",
-    },
-    {
-      q: "How does Digital Product Solutions compare to local GCC agencies or large enterprise IT firms?",
-      a: "Local agencies in Riyadh, Dubai, or Doha typically charge USD $15,000–$60,000+ while routing communication through non-technical account managers. With Digital Product Solutions, you work directly on WhatsApp/Slack with Founder & Lead Architect Adarsh B S and our 9-engineer team at 60–70% lower cost, with 100% source code ownership.",
-    },
+    { q: "Where are your developers based?", a: "Our team is based in Kerala, India. We work remotely with companies across the GCC." },
+    { q: "Can I start in one Gulf country and expand later?", a: "Yes. We can plan a first release for one market and outline what would change for other countries, such as language, payment gateways and contact routing." },
+    { q: "Can you integrate our existing CRM or WhatsApp Business account?", a: "We first check the account type, available APIs and access. We can then scope which enquiries to automate, where they go and when your staff take over." },
+    { q: "What should I share to get a project estimate?", a: "Share your country, what the project needs to do, current tools, target date and budget range. Mention any language, integration or hosting requirements." },
   ],
-  serviceName: "Custom Software, Web, CRM, ERP & AI Development GCC (Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, UAE)",
-  whatsappText: "Hi Adarsh, I am inquiring from the GCC (Saudi/Qatar/Kuwait/Oman/Bahrain/UAE) regarding a software/web/AI project",
-  areaServed: [
-    "Saudi Arabia",
-    "Riyadh",
-    "Jeddah",
-    "Dammam",
-    "Qatar",
-    "Doha",
-    "Kuwait",
-    "Kuwait City",
-    "Oman",
-    "Muscat",
-    "Bahrain",
-    "Manama",
-    "United Arab Emirates",
-    "Dubai",
-    "Abu Dhabi",
-    "GCC",
-  ],
+  serviceName: "Custom Software and Web Development for GCC Businesses",
+  whatsappText: "Hi Digital Product Solutions, I am enquiring from the Gulf. Country: __. Project: __. Target date: __.",
+  areaServed: ["Saudi Arabia", "Qatar", "Kuwait", "Oman", "Bahrain", "United Arab Emirates"],
 };
 
 export const posBillingSoftwareKerala: LandingContent = {
