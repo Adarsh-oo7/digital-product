@@ -41,7 +41,7 @@ export default function AIPoweredSolutionsPage() {
         {/* HERO */}
         <div className="text-center mb-20">
           <span className="inline-block bg-indigo-600/20 text-indigo-400 text-sm px-4 py-1 rounded-full mb-4 font-semibold">
-            AI Consulting Services &amp; Best AI Automation Agency in Kerala
+            Workflow automation, chatbots and AI agents
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
@@ -50,7 +50,7 @@ export default function AIPoweredSolutionsPage() {
           </h1>
 
           <p className="text-lg text-gray-300 max-w-3xl mx-auto">
-            Led by Chief AI Consultant <Link href="/adarsh-b-s" className="text-indigo-400 underline">Adarsh B S</Link>, we are a premier <strong>AI website development company and AI automation agency in Kerala</strong>. We build custom RAG agents, WhatsApp AI chatbots, and intelligent business automation for hospitals, hotels, e-commerce, and enterprises across <strong>Trivandrum, Kochi, and global markets</strong> starting at <strong>₹12,000</strong>.
+            Digital Product Solutions helps Kerala businesses automate repetitive work. We build <strong>WhatsApp and website chatbots</strong>, connect enquiries to CRMs, and build AI assistants that answer from approved business documents. Work directly with our team in Thiruvananthapuram, or plan your project with us remotely.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
@@ -72,6 +72,35 @@ export default function AIPoweredSolutionsPage() {
             </Link>
           </div>
         </div>
+
+        {/* ILLUSTRATIVE WORKFLOW */}
+        <section aria-labelledby="workflow-example" className="mb-20 rounded-3xl border border-indigo-500/30 bg-gray-900 p-6 md:p-10">
+          <p className="mb-2 text-sm font-semibold text-indigo-300">Example workflow · not a client case study</p>
+          <h2 id="workflow-example" className="mb-4 text-2xl font-bold md:text-3xl">
+            Try a WhatsApp enquiry workflow
+          </h2>
+          <p className="mb-6 max-w-3xl text-gray-300">
+            A hotel receives booking questions on WhatsApp after hours. Here’s what the assistant could handle, and when it should pass the conversation to a person.
+          </p>
+          <div className="grid gap-4 md:grid-cols-3">
+            {[
+              { q: "“Do you have a room this weekend?”", a: "Ask for the dates and number of guests. Check availability only if the booking system is connected; otherwise, send the request to reservations without promising a room." },
+              { q: "“What time is check-in?”", a: "Answer from the hotel’s approved guest information. If the answer isn’t available, flag it for staff instead of guessing." },
+              { q: "“I need to change my booking.”", a: "Pass the request to the reservations team with a short summary so the guest doesn’t have to repeat the details. Staff confirm any change." },
+            ].map(({ q, a }) => (
+              <details key={q} className="rounded-xl border border-gray-700 bg-gray-950 p-4">
+                <summary className="cursor-pointer font-semibold text-white">{q}</summary>
+                <p className="mt-3 text-sm leading-relaxed text-gray-300">{a}</p>
+              </details>
+            ))}
+          </div>
+          <p className="mt-6 text-sm leading-relaxed text-gray-300">
+            For a useful first call, bring one task your team repeats, the tools you use today, and an example with personal details removed. We can scope what to automate first and what should stay with your team.
+          </p>
+          <Link href="/contact" className="mt-4 inline-block rounded-lg bg-indigo-600 px-5 py-3 font-semibold text-white hover:bg-indigo-700">
+            Discuss a workflow with us
+          </Link>
+        </section>
 
         {/* AI SERVICES */}
         <div className="grid md:grid-cols-2 gap-10 mb-20">
