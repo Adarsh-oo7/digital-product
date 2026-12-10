@@ -15,6 +15,8 @@ const trustIndicators = [
     { id: 4, icon: Star, number: "5.0", text: "25 Google reviews" },
 ]
 
+const heroWords = ["Software", "Websites", "Mobile Apps", "AI Systems"];
+
 const FlipWords = ({ words }: { words: string[] }) => {
     const [index, setIndex] = useState(0);
 
@@ -30,7 +32,7 @@ const FlipWords = ({ words }: { words: string[] }) => {
         <span className="relative inline-flex min-w-[160px] justify-center">
             <motion.span
                 key={words[index]}
-                initial={{ opacity: 0, y: 12, scale: 0.98, filter: "blur(8px)" }}
+                initial={index === 0 ? false : { opacity: 0, y: 12, scale: 0.98, filter: "blur(8px)" }}
                 animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
                 exit={{ opacity: 0, y: -12, scale: 1.02, filter: "blur(8px)" }}
                 transition={{
@@ -81,35 +83,26 @@ export default function WhiteHero() {
                 </p>
 
                 {/* Heading */}
-                <motion.h1
-                    initial={{ opacity: 0, y: 30 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8 }}
+                <h1
                     className="font-bold leading-tight text-gray-900
                text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl"
                 >
                     We Build Custom{" "}
-                    <FlipWords words={["Software", "Websites", "Mobile Apps", "AI Systems"]} />
+                    <FlipWords words={heroWords} />
                     {" "}in Kerala
-                </motion.h1>
+                </h1>
 
                 {/* Subtext */}
-                <motion.p
-                    initial={{ opacity: 0, y: 30 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.2, duration: 0.8 }}
+                <p
                     className="mt-6 text-gray-600
                text-sm sm:text-base md:text-lg lg:text-lg
                max-w-3xl mx-auto leading-relaxed px-2 sm:px-0"
                 >
                     We are your end-to-end technology partner. From custom web and mobile apps to technical SEO, WhatsApp bots, and AI automation, <strong>Digital Product Solutions</strong> builds the exact tools your Kerala business needs to eliminate manual work and generate sales. Based in Trivandrum, with <strong>20+ successful deployments</strong> across the state. Live in 7 days.
-                </motion.p>
+                </p>
 
                 {/* CTA */}
-                <motion.div
-                    initial={{ opacity: 0, y: 30 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.4, duration: 0.8 }}
+                <div
                     className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4"
                 >
                     {/* Primary CTA */}
@@ -128,7 +121,7 @@ export default function WhiteHero() {
                             View Work
                         </button>
                     </Link>
-                </motion.div>
+                </div>
 
                 <motion.div
                     className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mb-12 relative z-10 mt-10"
