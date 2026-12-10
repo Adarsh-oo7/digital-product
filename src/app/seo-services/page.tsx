@@ -46,10 +46,10 @@ export default function SEOServicesPage() {
   ];
 
   const caseStudies = [
-    { href: "/work/novora-global-health", location: "United Kingdom · Germany", name: "NOVORA Global Health", imageSmall: "novora-global-health-360", imageLarge: "novora-global-health-760", imageWidth: 760, imageHeight: 254, imageAlt: "NOVORA Global Health logo with its globe emblem", detail: "Three recruitment websites with separate paths for employers and healthcare professionals." },
-    { href: "/work/care-n-cure-australia", location: "Perth, Australia", name: "Care N Cure Group", imageSmall: "care-n-cure-perth-360", imageLarge: "care-n-cure-perth-760", imageWidth: 760, imageHeight: 399, imageAlt: "Care N Cure Group’s Perth home-nursing website preview", detail: "Service and suburb pages for a home-care provider in Western Australia." },
-    { href: "/work/kpsc-master", location: "Kerala", name: "KPSC Master", imageSmall: "kpsc-master-360", imageLarge: "kpsc-master-500", imageWidth: 500, imageHeight: 500, imageAlt: "KPSC Master’s open-book logo", detail: "A bilingual exam platform organized around syllabus and topic searches." },
-    { href: "/work/kerala-sellers", location: "Kerala · In-house project", name: "Kerala Sellers", imageSmall: "kerala-sellers-marketplace-360", imageLarge: "kerala-sellers-marketplace-760", imageWidth: 760, imageHeight: 217, imageAlt: "Kerala Sellers marketplace banner featuring products from local shops", detail: "A marketplace our team built with product listings, payments and seller tools." },
+    { href: "/work/novora-global-health", location: "United Kingdom · Germany", name: "NOVORA Global Health", imageSmall: "/img/case-study-previews/novora-global-health-360.webp", imageLarge: "/img/case-study-previews/novora-global-health-760.webp", imageWidth: 760, imageHeight: 254, imageAlt: "NOVORA Global Health logo with its globe emblem", detail: "Three recruitment websites with separate paths for employers and healthcare professionals." },
+    { href: "/work/care-n-cure-australia", location: "Perth, Australia", name: "Care N Cure Group", imageSmall: "/img/case-study-previews/care-n-cure-perth-360.webp", imageLarge: "/img/case-study-previews/care-n-cure-perth-760.webp", imageWidth: 760, imageHeight: 399, imageAlt: "Care N Cure Group’s Perth home-nursing website preview", detail: "Service and suburb pages for a home-care provider in Western Australia." },
+    { href: "/work/kpsc-master", location: "Kerala", name: "KPSC Master", imageSmall: "/img/case-study-previews/kpsc-master-360.webp", imageLarge: "/img/case-study-previews/kpsc-master-500.webp", imageWidth: 500, imageHeight: 500, imageAlt: "KPSC Master’s open-book logo", detail: "A bilingual exam platform organized around syllabus and topic searches." },
+    { href: "/work/kerala-sellers", location: "Kerala · In-house project", name: "Kerala Sellers", imageSmall: "/img/case-study-previews/kerala-sellers-marketplace-360.webp", imageLarge: "/img/case-study-previews/kerala-sellers-marketplace-760.webp", imageWidth: 760, imageHeight: 217, imageAlt: "Kerala Sellers marketplace banner featuring products from local shops", detail: "A marketplace our team built with product listings, payments and seller tools." },
   ];
 
   const faqSchema = {
@@ -176,8 +176,8 @@ export default function SEOServicesPage() {
                 <div className="aspect-[16/9] bg-slate-50 px-3">
                   {/* eslint-disable-next-line @next/next/no-img-element -- Pre-sized WebP files for static export. */}
                   <img
-                    src={`/img/case-study-previews/${project.imageLarge}.webp`}
-                    srcSet={`/img/case-study-previews/${project.imageSmall}.webp 360w, /img/case-study-previews/${project.imageLarge}.webp ${project.imageWidth}w`}
+                    src={project.imageLarge}
+                    srcSet={`${project.imageSmall} 360w, ${project.imageLarge} ${project.imageWidth}w`}
                     sizes="(min-width: 1280px) 240px, (min-width: 640px) 42vw, calc(100vw - 5rem)"
                     width={project.imageWidth}
                     height={project.imageHeight}
