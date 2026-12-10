@@ -4,11 +4,11 @@ const estimate = "Figures below are ranges currently published on this website. 
 
 export const websiteDevelopment: LandingContent = {
   path: "/website-development",
-  metaTitle: "Website Development for Kerala Businesses",
+  metaTitle: "Website Development in Kerala for Small Businesses",
   metaDescription:
-    "Business websites from a Kerala development team in Thiruvananthapuram district. Packages currently listed from ₹5,000–₹8,000 for a basic site. Request an estimate.",
+    "Get a mobile-friendly business website from a Kerala development team. See published packages, live client sites and what is included before requesting an estimate.",
   h1: "Website development for Kerala businesses",
-  lede: "Digital Product Solutions designs and builds business websites for shops, clinics, hospitality, construction and professional services. You work with a small team, not a lone freelancer and not a large-agency account chain.",
+  lede: "We build websites for Kerala businesses that need customers to find their services, see examples and contact them from a phone. Choose a simple business site, a booking website or an online store, with a written scope before we start.",
   audience: "Owners who need a credible website with contact, WhatsApp, mobile layout and basic SEO — without guessing hidden hosting or revision costs.",
   problem: "Many Kerala businesses either have no site, an outdated brochure, or a cheap template that does not load well on phones and does not send enquiries to WhatsApp.",
   deliverables: [
@@ -29,8 +29,10 @@ export const websiteDevelopment: LandingContent = {
     { title: "Launch", text: "Go-live checklist, basic SEO, and how you will request edits." },
   ],
   ownership: "You should own the domain in your name. Confirm hosting location, source-file handover and post-launch support in writing. We do not use “you will rank #1” promises.",
-  proof: "Public examples on this site include construction (BuilDwellz), beverages (Squeeze Berriez), wedding films (CrystalKnot Films), hospitality (Mangrove Moments and Mangrove Spot) and the Kerala Sellers marketplace we built.",
+  proof: "See BuilDwellz for a Kerala construction portfolio and Mangrove Moments for a hospitality website with direct enquiries.",
   related: [
+    { href: "/work/buildwellz", label: "See the BuilDwellz construction website" },
+    { href: "/work/mangrove-moments", label: "See the Mangrove Moments hospitality website" },
     { href: "/work", label: "Real project stories" },
     { href: "/affordable-website-development-trivandrum", label: "Affordable website development in Trivandrum" },
     { href: "/website-development-cost-kerala", label: "Website development cost in Kerala" },
@@ -48,11 +50,11 @@ export const websiteDevelopment: LandingContent = {
 
 export const affordableWebsite: LandingContent = {
   path: "/affordable-website-development-trivandrum",
-  metaTitle: "Affordable Website Developer in Trivandrum",
+  metaTitle: "Affordable Websites in Trivandrum | Packages and Costs",
   metaDescription:
-    "Price-clear website packages for Trivandrum and Kerala small businesses. Basic sites currently listed at ₹5,000–₹8,000. Scope, exclusions and estimate CTA.",
+    "Compare website packages for Trivandrum small businesses. Basic sites are listed at ₹5,000–₹8,000. Check the pages, revisions, hosting and extras before asking for a quote.",
   h1: "Affordable website development in Trivandrum",
-  lede: "If you are comparing low-cost website quotes in Trivandrum, use this page to see what Digital Product Solutions actually includes at the prices published on this website — and what is not included until you ask.",
+  lede: "If you need an affordable business website in Trivandrum, start with the number of pages and the enquiry options you need. Compare the published Basic, Standard and Premium packages, then ask for a written estimate that separates the build from hosting and add-ons.",
   audience: "Local shops, clinics, caterers, consultants and first-time website buyers in Thiruvananthapuram district who need a professional site without a large-agency process.",
   problem: "Cheap quotes often skip mobile testing, WhatsApp, forms, source handover or hosting clarity. Expensive quotes can hide junior-only delivery. This page is for a middle path: a small team, written scope, published starting ranges.",
   deliverables: [
@@ -74,6 +76,7 @@ export const affordableWebsite: LandingContent = {
   ownership: "Domain should be registered to you. Hosting and maintenance are recurring unless a promotion states otherwise. Confirm this in the estimate — do not assume a ₹5,000 package includes a year of hosting.",
   proof: "We publish live client URLs on the homepage carousel and portfolio, including businesses in Kerala construction, F&B and hospitality.",
   related: [
+    { href: "/work/mangrove-moments", label: "See a Kerala hospitality project" },
     { href: "/website-developer-trivandrum", label: "Website developer in Trivandrum" },
     { href: "/pricing", label: "Full website pricing" },
     { href: "/website-development-cost-kerala", label: "Cost guide" },
@@ -90,13 +93,13 @@ export const affordableWebsite: LandingContent = {
 
 export const websiteDeveloperTvm: LandingContent = {
   path: "/website-developer-trivandrum",
-  metaTitle: "Website Developer in Trivandrum",
+  metaTitle: "Website Developer in Trivandrum | Speak to the Team",
   metaDescription:
-    "Choose a Trivandrum-area development team with direct developer access. Digital Product Solutions is based in Korani, Thiruvananthapuram district.",
+    "Speak directly with the developers behind Digital Product Solutions in Korani, Thiruvananthapuram. See real projects and ask who will build and support your website.",
   h1: "Website developer in Trivandrum",
-  lede: "Looking for a website developer near Trivandrum? Digital Product Solutions is a small MSME team in Korani, Thiruvananthapuram (PIN 695104), serving Thiruvananthapuram district and Kerala.",
+  lede: "If you are choosing a website developer in Trivandrum, speak to the people who will build and support the site. Our small registered team works from Korani in Thiruvananthapuram district. We agree who handles changes after launch, and local meetings are by arrangement.",
   audience: "Buyers comparing local developers, small agencies and freelancers who want to know who they will actually talk to.",
-  problem: "Provider pages often hide whether you get a salesperson, a freelancer who may disappear, or engineers. This page explains the team model.",
+  problem: "Before choosing a developer, ask who will answer questions, how previews and revisions work, and who owns the domain and site files. We cover these points in the written scope.",
   deliverables: [
     "A named delivery path with developer WhatsApp access as described on this site",
     "Website, software, app, SEO and automation skills in one team",
@@ -110,6 +113,7 @@ export const websiteDeveloperTvm: LandingContent = {
   ownership: "Office pin: Korani, Thiruvananthapuram, Kerala 695104. Service area is Kerala; we do not operate fake city branch offices.",
   proof: "Read the latest customer reviews on our Google Business Profile. See live work in our portfolio.",
   related: [
+    { href: "/work/crystal-knot-films", label: "See a client portfolio built by the team" },
     { href: "/website-development-trivandrum", label: "Website development in Trivandrum" },
     { href: "/freelance-web-developer-kerala", label: "Freelance web developer searches — honest team alternative" },
     { href: "/about", label: "About the team" },
@@ -126,13 +130,13 @@ export const websiteDeveloperTvm: LandingContent = {
 
 export const websiteDevelopmentTvm: LandingContent = {
   path: "/website-development-trivandrum",
-  metaTitle: "Website Development in Trivandrum",
+  metaTitle: "Website Design and Development in Trivandrum",
   metaDescription:
-    "Website development service for Trivandrum businesses: pages, WhatsApp enquiries, mobile layout and handover. Distinct from custom software projects.",
+    "Business website design and development in Trivandrum. Get mobile-ready service pages, a contact form, WhatsApp enquiries and a clear handover. See local examples.",
   h1: "Website development in Trivandrum",
-  lede: "This page is the service offering: we plan, design and launch business websites for organisations in Trivandrum and nearby Kerala towns. Custom software and mobile apps are separate services.",
+  lede: "Digital Product Solutions builds business websites for Trivandrum and Attingal shops, clinics, builders and hospitality teams. We organize your services, make them easy to browse on a phone and give visitors a clear way to call, message or send an enquiry.",
   audience: "Companies that already decided they need a website (not an internal ERP or a mobile app) and want it built locally.",
-  problem: "Software landing pages and website landing pages are easy to mix up. If you need a brochure or lead-gen site, use this page. If you need dashboards or ERP, use software development.",
+  problem: "A new website should explain what you offer, where you work and how to reach you. If your existing site already ranks, include those pages in the redesign plan before changing any URLs.",
   deliverables: [
     "Information architecture for your services and locations",
     "Responsive website",
@@ -148,8 +152,11 @@ export const websiteDevelopmentTvm: LandingContent = {
     { title: "Launch", text: "Domain/hosting as agreed." },
   ],
   ownership: "Same handover rules as the main website development page: domain in your name, hosting clarified, no fake rank promises.",
-  proof: "Trivandrum-district office plus Kerala client sites linked from the portfolio.",
+  proof: "BuilDwellz shows our work on a construction portfolio, and Mangrove Moments shows how a hospitality site can put activities, pricing and contact details in one place.",
   related: [
+    { href: "/work/buildwellz", label: "View the BuilDwellz construction case study" },
+    { href: "/work/mangrove-moments", label: "View the Mangrove Moments hospitality case study" },
+    { href: "/affordable-website-development-trivandrum", label: "Compare Trivandrum website packages" },
     { href: "/website-development", label: "Kerala website development overview" },
     { href: "/software-development", label: "Custom software (if you need more than a website)" },
     { href: "/website-redesign-trivandrum", label: "Website redesign" },
@@ -621,18 +628,18 @@ export const startupMvp: LandingContent = {
 
 export const freelanceWeb: LandingContent = {
   path: "/freelance-web-developer-kerala",
-  metaTitle: "Freelance Web Developer in Kerala | Direct Senior Developer",
+  metaTitle: "Freelance Web Developer in Kerala | Direct Developer Access",
   metaDescription:
-    "Hire a freelance web developer in Kerala. Next.js, React, Tailwind & custom business websites starting ₹5,000. Direct developer WhatsApp access with DPS team backup.",
+    "Looking to hire a freelance web developer in Kerala? Work directly with a registered small team on a business website, redesign or scoped website update. Basic sites from ₹5,000.",
   h1: "Freelance Web Developer in Kerala",
-  lede: "Looking for a top freelance web developer in Kerala? Work directly with senior full-stack developers on WhatsApp — getting the speed, agility, and affordable pricing of a freelancer, backed by the reliability and code quality of our registered 9-person MSME engineering squad.",
+  lede: "Looking to hire a freelance web developer in Kerala? You can work directly with a developer on a new website, a redesign or changes to an existing site. Digital Product Solutions is a registered small team rather than an individual freelancer.",
   audience: "Business owners, startups, clinics, retailers, and founders in Trivandrum, Kochi, Calicut, and across Kerala who want a high-converting website built fast without large-agency overhead or solo-freelancer abandonment risk.",
-  problem: "Traditional solo freelancers often deliver good work — but frequently disappear, delay deadlines, or become unreachable when updates are needed. Big IT agencies charge bloated fees (₹50,000+) and route you through junior account reps who cannot code. We offer direct 1-on-1 developer WhatsApp access from day 1 with a registered MSME team guaranteeing continuity.",
+  problem: "If you prefer working with a developer instead of a sales team, ask who will build the site, what the quote includes and who will support it after launch. We agree these points before work begins.",
   deliverables: [
     "Direct 1-on-1 WhatsApp & call access to Lead Architect Adarsh B S & senior developers",
     "Modern high-speed web development with Next.js, React, Tailwind CSS & clean TypeScript",
-    "100/100 Google Core Web Vitals speed optimization and mobile-first responsive design",
-    "Complete local SEO setup, schema markup, and Google Search Console indexing",
+    "Mobile-first design and load testing on common screen sizes",
+    "Page titles, relevant schema and Search Console setup where scoped",
     "WhatsApp business lead-capture, contact forms, and automated CRM notifications",
     "E-commerce store setup with Razorpay, Cashfree, and UPI payment gateways",
     "100% custom source code ownership, repository handover, and zero hostage monthly fees",
@@ -647,11 +654,13 @@ export const freelanceWeb: LandingContent = {
     { title: "Direct Discovery", text: "Chat directly on WhatsApp with Adarsh B S (+91 94003 55185) to define pages, design goals, and timeline." },
     { title: "Transparent Estimate", text: "Receive a transparent scope and fixed price with clear milestones before work begins." },
     { title: "Rapid Build with Direct Previews", text: "Senior developers build your site with live preview links and daily WhatsApp updates." },
-    { title: "Launch & Code Handover", text: "Domain DNS setup, high-speed cloud hosting, Google Search Console indexing, and full Git repository handover." },
+    { title: "Launch & Code Handover", text: "Domain DNS setup, high-speed cloud hosting, Search Console setup as agreed, and Git repository handover." },
   ],
   ownership: "You own 100% of your domain, hosting, and custom source code. We never lock you into proprietary platforms or monthly hostage fees.",
-  proof: "Public client deployments include: BuilDwellz (construction), Crystal Knot Films (wedding media), Squeeze Berriez (F&B brand), Mangrove Moments (hospitality), Care N Cure Group Perth (73,746+ verified GSC impressions in Australia), KPSC Master (56,155+ impressions & 4,223 clicks), and Kerala Sellers marketplace.",
+  proof: "See the BuilDwellz construction website and the Crystal Knot Films video portfolio for examples of website projects our team delivered.",
   related: [
+    { href: "/work/buildwellz", label: "See a business website we built" },
+    { href: "/work/crystal-knot-films", label: "See a film studio portfolio we built" },
     { href: "/freelance-software-developer-kerala", label: "Freelance software developer in Kerala" },
     { href: "/adarsh-b-s", label: "Adarsh B S — Lead AI Consultant & Solutions Architect" },
     { href: "/dedicated-developer-team-kerala", label: "Dedicated developer team in Kerala" },
@@ -664,7 +673,7 @@ export const freelanceWeb: LandingContent = {
   faqs: [
     { q: "Can I hire a developer on a freelance or contract basis?", a: "Yes. You can engage us for fixed-scope website builds, milestone-based feature additions, or as a dedicated monthly freelance developer for your codebase." },
     { q: "Will I talk directly to the developer building my website?", a: "Yes. You get direct WhatsApp access to Lead Architect Adarsh B S and the senior engineers writing your code — no account managers, sales reps, or support ticket queues." },
-    { q: "How does this compare to hiring a solo freelancer on Upwork or Fiverr?", a: "You get the same direct communication, agile speed, and affordable pricing (starting ₹5,000), but with legal MSME backing, guaranteed delivery timelines, and zero single-point-of-failure risk." },
+    { q: "How does this compare to hiring a solo freelancer on Upwork or Fiverr?", a: "You still speak directly to the developer. Unlike a solo engagement, the work is scoped with a registered team that can arrange support after launch." },
     { q: "How quickly can my website go live?", a: "Basic business websites typically launch in 3 to 5 days. Standard multi-page corporate sites take 7 to 10 days once content and details are provided." },
   ],
   serviceName: "Freelance Web Developer Kerala",
@@ -745,13 +754,13 @@ export const outsourceWeb: LandingContent = {
 
 export const freelanceSoftwareDev: LandingContent = {
   path: "/freelance-software-developer-kerala",
-  metaTitle: "Freelance Software Developer Kerala | Custom Web Apps & SaaS",
+  metaTitle: "Hire a Contract Software Developer in Kerala | SaaS and CRM",
   metaDescription:
-    "Hire a freelance software developer in Kerala. Custom SaaS, Next.js, Python, CRM, ERP, APIs & mobile apps from ₹15,000. Direct developer WhatsApp access.",
-  h1: "Freelance Software Developer in Kerala",
-  lede: "Looking for a top freelance software developer or solutions architect in Kerala? Work directly with senior full-stack developers on WhatsApp to build custom web applications, SaaS platforms, CRM/ERP systems, Flutter mobile apps, and business automation — with transparent pricing starting at ₹15,000 and guaranteed delivery backed by our 9-engineer registered team.",
+    "Looking for a freelance software developer in Kerala? Hire our small team for a scoped SaaS, CRM or internal tool. Talk directly with the engineers and request an estimate.",
+  h1: "Hire a software developer in Kerala for contract work",
+  lede: "If you are looking for a freelance software developer in Kerala, work directly with our registered team on a scoped software project. We build SaaS products, CRM systems and internal tools, and can take on specific features in an existing codebase.",
   audience: "Businesses, startups, and founders across Kerala — in Trivandrum, Kochi, Kollam, Kottayam, Kozhikode, Thrissur, Kannur, and Palakkad — who need a software developer they can actually speak to, not an account manager chain.",
-  problem: "Most searches for a 'freelance software developer in Kerala' are about finding a reliable developer who responds promptly on WhatsApp, writes clean production code, ships on time, and understands business goals. Solo freelancers often carry single-point-of-failure risks. Digital Product Solutions gives you the agility and direct communication of a senior freelance architect, backed by the legal accountability and SLA guarantees of a registered MSME engineering squad.",
+  problem: "When hiring a developer for a custom application, agree how they will access your code, show progress and hand the work back. We define the milestones, review points and repository handover before development starts.",
   deliverables: [
     "Direct WhatsApp & call access to Lead Solutions Architect Adarsh B S & senior developers",
     "Custom web applications & SaaS products built on Next.js, React, Node.js, and Python",
@@ -774,8 +783,10 @@ export const freelanceSoftwareDev: LandingContent = {
     { title: "QA, Launch & Handover", text: "Rigorous load testing, security verification, cloud deployment, and 100% source code repository handover." },
   ],
   ownership: "You own 100% of the custom source code, database architecture, and deployment credentials built for your project. Complete documentation and handover provided.",
-  proof: "Verified production software deployed by our team includes: Care N Cure Group Perth (73,746+ verified GSC impressions in Australia), KPSC Master EdTech SaaS (56,155+ impressions & 4,223 clicks with 7.5% CTR), BuilDwellz, Crystal Knot Films, Squeeze Berriez, Mangrove Spot, Lemon Caters, and Kerala Sellers marketplace.",
+  proof: "KPSC Master is a bilingual exam-preparation SaaS with timed tests and instant scoring. Kerala Sellers is our own marketplace product, with listings, a seller dashboard and order flow.",
   related: [
+    { href: "/work/kpsc-master", label: "See the KPSC Master SaaS case study" },
+    { href: "/work/kerala-sellers", label: "See the Kerala Sellers marketplace case study" },
     { href: "/freelance-web-developer-kerala", label: "Freelance web developer in Kerala" },
     { href: "/adarsh-b-s", label: "Adarsh B S — Lead AI Consultant & Solutions Architect" },
     { href: "/software-development", label: "Software development overview" },
@@ -791,7 +802,7 @@ export const freelanceSoftwareDev: LandingContent = {
   faqs: [
     { q: "Can I hire a software developer on a freelance or contract basis?", a: "Yes. We offer fixed-scope milestone contracts, hourly advisory consulting, and dedicated monthly retainers where senior engineers work directly as your extended development team." },
     { q: "What technologies does the team use for software development?", a: "We build modern software using Next.js, React, Node.js, Python, Django, Flutter, PostgreSQL, Redis, Odoo ERP, and Meta WhatsApp Cloud API." },
-    { q: "Will I communicate directly with the software engineer?", a: "Yes. You have direct WhatsApp access (+91 94003 55185) to Lead Architect Adarsh B S and the developers writing your code — ensuring zero communication lag." },
+    { q: "Will I communicate directly with the software engineer?", a: "Yes. You have direct WhatsApp access (+91 94003 55185) to Lead Architect Adarsh B S and the developers writing your code for agreed project updates." },
     { q: "Can you build SaaS platforms and multi-tenant portals?", a: "Yes. We have built high-traffic platforms like KPSC Master (56,000+ organic impressions, multi-tier quiz & subscription platform) and in-house e-commerce marketplaces." },
     { q: "Do you take over and maintain existing codebases?", a: "Yes. We provide code audits, bug fixes, refactoring, API upgrades, and performance optimization on existing React, Python, or legacy systems." },
   ],
@@ -1136,13 +1147,13 @@ export const uaeLanding: LandingContent = {
 
 export const ukLanding: LandingContent = {
   path: "/uk",
-  metaTitle: "Outsource Software, AI & Web Development UK | India Tech Team",
+  metaTitle: "Web Development Outsourcing for UK Agencies | Kerala Team",
   metaDescription:
-    "UK SMEs & agencies outsource custom software, Next.js web apps, Flutter, CRM, Odoo ERP & AI automation to Digital Product Solutions. From £300 (Outside IR35).",
-  h1: "Offshore Software, AI & Web Development Partner for UK Businesses",
-  lede: "Digital Product Solutions provides UK SMEs, startups, and digital agencies with a reliable 9-person software engineering team in Kerala, India. We deliver Next.js web platforms, custom CRMs, Odoo ERP implementations, Flutter apps, and LLM automations with transparent GBP (£) pricing and direct senior architect access.",
-  audience: "UK founders, SME directors, recruitment & healthcare consultancies, and digital agencies in London, Manchester, Birmingham, Edinburgh, and across the UK seeking cost-effective engineering without IR35 contractor headaches.",
-  problem: "Hiring UK-based developers or agencies carries high overhead (£500–£900/day rates) and complex IR35 off-payroll compliance. Solo offshore freelancers often lack QA and continuity. Our registered MSME engineering team gives you a structured, multi-disciplinary pod under a clean B2B statement of work.",
+    "Outsource web development to a Kerala team for your UK business or agency. See our work for NOVORA Global Health and discuss a white-label project or scoped build.",
+  h1: "Web and software development for UK businesses and agencies",
+  lede: "Work with a Kerala development team on white-label websites, web applications or custom software for UK clients. Agree the deliverables, review calls and handover with the people building the project.",
+  audience: "UK founders and agency teams looking for a Kerala-based development partner for recruitment websites, customer portals or outsourced website delivery.",
+  problem: "When outsourcing delivery, agree who talks to your client, who reviews each milestone and how the final code is handed over. We cover those points in the statement of work.",
   deliverables: [
     "Custom web applications & high-speed corporate sites built with Next.js, React, and TypeScript",
     "LLM integration services, RAG document pipelines, and Official WhatsApp Business API bots",
@@ -1165,7 +1176,7 @@ export const ukLanding: LandingContent = {
       text: "£650 – £2,200. Custom AI customer triage agents, automated document processing, and CRM lead routing.",
     },
     {
-      title: "Dedicated Developer Retainer (Outside IR35 B2B)",
+      title: "Dedicated Developer Retainer",
       text: "£1,200 – £2,000 / month for a dedicated full-stack Next.js, Python AI, or Flutter engineer.",
     },
   ],
@@ -1180,7 +1191,7 @@ export const ukLanding: LandingContent = {
     },
     {
       title: "3. Sprint Delivery & QA",
-      text: "4.5+ hours of daily UK overlap (9:00 AM – 1:30 PM GMT/BST) for live standups, code reviews, and staging demos.",
+      text: "Agree UK-hours overlap for progress calls, code reviews and staging demos before the project starts.",
     },
     {
       title: "4. AWS London Launch & Handover",
@@ -1188,8 +1199,9 @@ export const ukLanding: LandingContent = {
     },
   ],
   ownership: "100% intellectual property and source code ownership transfers to your UK entity upon milestone completion. GDPR-compliant data processing agreements available.",
-  proof: "20+ shipped platforms including healthcare & recruitment systems, multi-vendor e-commerce (Kerala Sellers), construction portals (BuilDwellz), and hospitality booking sites. Led by Founder Adarsh B S, Co-Founder Aromal V G, and Lead Backend Engineer Midhin S. 5.0★ Google rating.",
+  proof: "For NOVORA Global Health, we built the UK recruitment site alongside German and global websites, with separate paths for healthcare professionals and employers.",
   related: [
+    { href: "/work/novora-global-health", label: "See the NOVORA UK recruitment case study" },
     { href: "/adarsh-b-s", label: "Meet Founder & Solutions Architect Adarsh B S" },
     { href: "/uk-malayali-business-website-development", label: "UK Malayali Business Website & Software Solutions" },
     { href: "/outsource-web-development-kerala", label: "Agency White-Label & Outsource Web Development" },
@@ -1200,8 +1212,8 @@ export const ukLanding: LandingContent = {
   ],
   faqs: [
     {
-      q: "Does outsourcing to your team fall under UK IR35 rules?",
-      a: "No. Because you contract B2B with Digital Product Solutions (a registered overseas corporate engineering entity in India) on a statement-of-work or agency retainer basis, UK IR35 off-payroll working rules for domestic individual contractors do not apply.",
+      q: "Can you work white-label for a UK agency?",
+      a: "Yes. Tell us whether your agency will handle client communication, who needs access to previews and how your team wants code and documentation handed over.",
     },
     {
       q: "How do you ensure UK GDPR compliance?",
@@ -1209,7 +1221,7 @@ export const ukLanding: LandingContent = {
     },
     {
       q: "What hours do your developers overlap with UK business time?",
-      a: "Our team overlaps with UK mornings and early afternoons (typically 8:30 AM to 2:00 PM UK time), giving your team 5+ hours of real-time collaboration every day.",
+      a: "We can arrange review calls during UK business hours. Confirm the recurring window and response expectations when we agree the scope.",
     },
     {
       q: "How do we pay from the UK?",
