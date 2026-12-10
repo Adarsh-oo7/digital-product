@@ -3,9 +3,9 @@ import Link from "next/link";
 
 export const metadata = pageMetadata({
   title:
-    "AI Consulting & Automation Agency Kerala | Chatbots & Web AI",
+    "AI Automation & Chatbot Development in Kerala | Digital Product Solutions",
   description:
-    "AI consulting services & best AI automation agency in Kerala (Trivandrum & Kochi). Custom AI websites, RAG agents, chatbots & WhatsApp automation from ₹12,000.",
+    "AI automation for Kerala businesses: website and WhatsApp chatbots, AI agents, and workflow integrations. Chatbots start at ₹12,000. Book a consultation.",
   path: "/ai-powered-solutions",
   absoluteTitle: true,
   keywords: [
@@ -54,6 +54,9 @@ export default function AIPoweredSolutionsPage() {
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
+            <Link href="/contact" className="rounded-full bg-white px-6 py-3 font-semibold text-indigo-800 hover:bg-indigo-50">
+              Discuss Your Automation Project
+            </Link>
             <Link
               href="/ai-chatbot-development-kerala"
               className="bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-indigo-700 transition shadow-lg"
@@ -262,7 +265,7 @@ export default function AIPoweredSolutionsPage() {
           </h2>
 
           <p className="mb-8 text-indigo-100 text-lg">
-            Integrate AI into your Kerala business and unlock exponential growth.
+            Tell us which task takes up your team's time, which tools you use today, and what you want to automate. We’ll help you decide whether a chatbot, a workflow integration, or a simpler fix makes sense.
           </p>
 
           <Link

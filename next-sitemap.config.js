@@ -6,6 +6,7 @@ const ALLOW = new Set([
   '/pricing',
   '/portfolio',
   '/work',
+  '/work/novora-global-health',
   '/work/care-n-cure-australia',
   '/work/kpsc-master',
   '/work/buildwellz',

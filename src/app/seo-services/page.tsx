@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Best SEO & AI SEO Company in Kerala | Technical & Local SEO",
+  title: "SEO Services in Kerala | Digital Product Solutions",
   description:
-    "Best SEO & AI SEO company in Kerala (189,800+ verified GSC impressions & 6,380+ clicks). Technical SEO, AI SEO / GEO & Local Maps packages from ₹5,000/mo.",
+    "Find SEO services in Kerala for local search, technical fixes, and e-commerce. Plans start at ₹5,000/month. See project examples and book a consultation.",
   path: "/seo-services",
   absoluteTitle: true,
   keywords: [
@@ -26,57 +26,46 @@ export const metadata = pageMetadata({
 });
 
 export default function SEOServicesPage() {
+  const faqs = [
+    {
+      q: "What do SEO services in Kerala cost?",
+      a: "Local SEO starts at ₹5,000/month. Growth SEO starts at ₹10,000/month and e-commerce or international SEO starts at ₹18,000/month. The scope and monthly fee are confirmed before work starts.",
+    },
+    {
+      q: "Can you help my business get found on Google Maps?",
+      a: "Yes. We review your Google Business Profile, local landing pages and business information. Maps visibility varies with relevance, distance and prominence, so we do not guarantee a particular position.",
+    },
+    {
+      q: "How do you report results?",
+      a: "We use Search Console for search clicks, impressions and indexing. Where tracking is available, we also report website enquiries and bookings separately from call and WhatsApp button clicks.",
+    },
+    {
+      q: "Do you work with overseas businesses?",
+      a: "Yes. Our team works from Thiruvananthapuram and supports projects remotely. You can see the Perth healthcare project in our case studies and discuss your market during a consultation.",
+    },
+  ];
+
+  const caseStudies = [
+    { href: "/work/novora-global-health", location: "United Kingdom · Germany", name: "NOVORA Global Health", imageSmall: "novora-global-health-360", imageLarge: "novora-global-health-760", imageWidth: 760, imageHeight: 254, imageAlt: "NOVORA Global Health logo with its globe emblem", detail: "Three recruitment websites with separate paths for employers and healthcare professionals." },
+    { href: "/work/care-n-cure-australia", location: "Perth, Australia", name: "Care N Cure Group", imageSmall: "care-n-cure-perth-360", imageLarge: "care-n-cure-perth-760", imageWidth: 760, imageHeight: 399, imageAlt: "Care N Cure Group’s Perth home-nursing website preview", detail: "Service and suburb pages for a home-care provider in Western Australia." },
+    { href: "/work/kpsc-master", location: "Kerala", name: "KPSC Master", imageSmall: "kpsc-master-360", imageLarge: "kpsc-master-500", imageWidth: 500, imageHeight: 500, imageAlt: "KPSC Master’s open-book logo", detail: "A bilingual exam platform organized around syllabus and topic searches." },
+    { href: "/work/kerala-sellers", location: "Kerala · In-house project", name: "Kerala Sellers", imageSmall: "kerala-sellers-marketplace-360", imageLarge: "kerala-sellers-marketplace-760", imageWidth: 760, imageHeight: 217, imageAlt: "Kerala Sellers marketplace banner featuring products from local shops", detail: "A marketplace our team built with product listings, payments and seller tools." },
+  ];
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Which is the best SEO company in Kerala with verified Google Search Console proof?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Digital Product Solutions (headquartered in Korani, Trivandrum and led by AI & SEO Architect Adarsh B S) manages over 189,800+ verified Google Search Console impressions and 6,380+ organic clicks across live properties including Care N Cure Group Perth (82,824+ impressions & 386 clicks, #1.0 for aged care agencies in WA), KPSC Master (58,525+ impressions & 4,362 clicks), Kerala Sellers (19,081+ impressions & 1,239 clicks), and digitalproductsolutions.in (27,377+ impressions).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What are your affordable SEO packages in Kerala?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Our affordable SEO packages in Kerala start at ₹5,000/month for Local SEO & Google Business Profile optimization, ₹10,000/month for Growth Technical & Content SEO (up to 25 target keywords), and ₹18,000/month for E-Commerce SEO & AI Generative Engine Optimization (GEO).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What makes you an AI SEO company and AI SEO specialist in Kerala?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Unlike traditional backlink agencies, we combine programmatic Next.js technical SEO, automated Google Indexing API & Bing IndexNow pipelines, structured JSON-LD entity graphs, and Generative Engine Optimization (llms.txt, ChatGPT, Perplexity & Google AI Overviews citation engineering).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you have an e-commerce SEO expert in Kerala?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes — we built and rank Kerala Sellers (keralasellers.in), achieving Position #4.4 for sell-online-kerala and 12.0% CTR for Instagram seller pages using Product/Offer schema, category cluster architecture, and sub-second Core Web Vitals.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you provide local SEO for businesses outside Trivandrum?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes — we provide local SEO across Kerala including Kochi (Ernakulam), Kollam, Kozhikode (Calicut), Kannur, Kottayam, Palakkad, Thrissur, and international markets (Australia, UAE, UK, Germany).",
-        },
-      },
-    ],
+    mainEntity: faqs.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
   };
 
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Best SEO Company in Kerala & AI SEO Specialist Services",
+    name: "SEO Services in Kerala",
     provider: {
       "@type": "LocalBusiness",
       name: "Digital Product Solutions",
@@ -146,29 +135,17 @@ export default function SEOServicesPage() {
         {/* HERO */}
         <div className="text-center mb-20">
           <span className="inline-block bg-green-100 text-green-700 text-sm px-4 py-1 rounded-full mb-4 font-semibold">
-            Best SEO Company in Kerala · AI SEO &amp; Technical Search Specialists
+            Thiruvananthapuram, Kerala · Technical, Local &amp; E-Commerce SEO
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Best SEO Company in <span className="text-green-600">Kerala</span>
-            <br /> AI SEO, E-Commerce &amp; Local Search Growth
+            SEO Services in <span className="text-green-600">Kerala</span>
           </h1>
 
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Work directly with an engineering-led{" "}
-            <strong>SEO agency in Kerala</strong> and{" "}
-            <strong>
-              AI SEO specialist (
-              <Link href="/adarsh-b-s" className="text-green-700 underline">
-                Adarsh B S
-              </Link>
-              )
-            </strong>
-            . We have delivered{" "}
-            <strong>189,800+ verified Google Search Console impressions</strong>{" "}
-            and <strong>6,380+ organic clicks</strong> across Kerala and
-            international client properties — starting from{" "}
-            <strong>₹5,000/month</strong>.
+            Get found for the services you sell. We fix technical issues, improve your
+            Google visibility, and track which searches bring enquiries. Work directly with our
+            Trivandrum team. Local SEO starts at <strong>₹5,000/month</strong>.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
@@ -176,104 +153,50 @@ export default function SEOServicesPage() {
               href="/contact"
               className="bg-green-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-700 transition shadow-lg"
             >
-              Get Free GSC &amp; SEO Audit
+              Request a Free SEO Consultation
             </Link>
 
             <Link
               href="/work"
               className="border border-gray-300 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition"
             >
-              View Live Case Studies
+              See SEO Project Examples
             </Link>
           </div>
         </div>
 
-        {/* VERIFIED GOOGLE SEARCH CONSOLE PROOF */}
-        <div className="mb-20 bg-white rounded-3xl p-8 md:p-12 shadow-lg border border-green-100">
-          <div className="text-center mb-10">
-            <span className="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
-              First-Party Google Search Console Data (Verified)
-            </span>
-            <h2 className="text-3xl font-bold text-gray-900">
-              Real Search Console Growth We Have Engineered
-            </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto mt-2 text-sm">
-              Every metric below is pulled directly from live Google Search
-              Console properties engineered and managed by Digital Product
-              Solutions.
-            </p>
+        <section aria-labelledby="seo-projects" className="mb-20 rounded-3xl border border-green-100 bg-white p-6 shadow-sm md:p-10">
+          <h2 id="seo-projects" className="text-3xl font-bold text-gray-900">SEO and web projects you can explore</h2>
+          <p className="mb-6 mt-3 max-w-3xl text-gray-600">
+            See what we built, which markets the projects served, and the results each case study documents.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            {caseStudies.map((project) => (
+              <Link key={project.href} href={project.href} className="overflow-hidden rounded-2xl border border-gray-200 hover:border-green-600 focus-visible:outline-2 focus-visible:outline-green-700">
+                <div className="aspect-[16/9] bg-slate-50 px-3">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- Pre-sized WebP files for static export. */}
+                  <img
+                    src={`/img/case-study-previews/${project.imageLarge}.webp`}
+                    srcSet={`/img/case-study-previews/${project.imageSmall}.webp 360w, /img/case-study-previews/${project.imageLarge}.webp ${project.imageWidth}w`}
+                    sizes="(min-width: 1280px) 240px, (min-width: 640px) 42vw, calc(100vw - 5rem)"
+                    width={project.imageWidth}
+                    height={project.imageHeight}
+                    alt={project.imageAlt}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+                <div className="p-5">
+                <span className="text-sm text-green-700">{project.location}</span>
+                <h3 className="mt-2 text-lg font-semibold text-gray-900">{project.name}</h3>
+                <p className="mt-2 text-sm text-gray-600">{project.detail}</p>
+                <span className="mt-4 inline-block text-sm font-semibold text-green-700">Read the case study →</span>
+                </div>
+              </Link>
+            ))}
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="p-6 rounded-2xl bg-gray-50 border border-gray-200">
-              <div className="text-xs font-semibold text-green-700 uppercase mb-1">
-                Australia Healthcare (Perth, WA)
-              </div>
-              <div className="text-3xl font-extrabold text-gray-900 mb-1">
-                82,824+
-              </div>
-              <div className="text-sm font-medium text-gray-800 mb-2">
-                GSC Impressions · 386 Clicks
-              </div>
-              <p className="text-xs text-gray-600">
-                <strong>Care N Cure Group (carencure.com.au):</strong> Ranked{" "}
-                <strong>#1.0</strong> for &ldquo;aged care agencies&rdquo;,{" "}
-                <strong>#1.3</strong> for &ldquo;home care services WA&rdquo;,
-                and <strong>#1.5</strong> for &ldquo;home care services&rdquo;
-                in Australia.
-              </p>
-            </div>
-            <div className="p-6 rounded-2xl bg-gray-50 border border-gray-200">
-              <div className="text-xs font-semibold text-green-700 uppercase mb-1">
-                Kerala EdTech SaaS Platform
-              </div>
-              <div className="text-3xl font-extrabold text-gray-900 mb-1">
-                58,525+
-              </div>
-              <div className="text-sm font-medium text-gray-800 mb-2">
-                GSC Impressions · 4,362 Clicks
-              </div>
-              <p className="text-xs text-gray-600">
-                <strong>KPSC Master (kpscmaster.in):</strong> 7.5% sitewide CTR,
-                ranked <strong>#1.8</strong> (55.1% CTR) for &ldquo;vfa mock
-                test 2026&rdquo; and <strong>#2.2</strong> for Malayalam exam
-                queries.
-              </p>
-            </div>
-            <div className="p-6 rounded-2xl bg-gray-50 border border-gray-200">
-              <div className="text-xs font-semibold text-green-700 uppercase mb-1">
-                E-Commerce Marketplace SEO
-              </div>
-              <div className="text-3xl font-extrabold text-gray-900 mb-1">
-                19,081+
-              </div>
-              <div className="text-sm font-medium text-gray-800 mb-2">
-                GSC Impressions · 1,239 Clicks
-              </div>
-              <p className="text-xs text-gray-600">
-                <strong>Kerala Sellers (keralasellers.in):</strong> Ranked{" "}
-                <strong>#1.3</strong> (65.6% CTR) for &ldquo;kerala
-                sellers&rdquo; and <strong>#4.6</strong> for &ldquo;online
-                business in kerala&rdquo; across India &amp; GCC.
-              </p>
-            </div>
-            <div className="p-6 rounded-2xl bg-gray-50 border border-gray-200">
-              <div className="text-xs font-semibold text-green-700 uppercase mb-1">
-                Local Trivandrum Rental Hub
-              </div>
-              <div className="text-3xl font-extrabold text-gray-900 mb-1">
-                1,875+
-              </div>
-              <div className="text-sm font-medium text-gray-800 mb-2">
-                GSC Impressions · 126 Clicks
-              </div>
-              <p className="text-xs text-gray-600">
-                <strong>DPS Gaming (gaming.digitalproductsolutions.in):</strong>{" "}
-                Ranked <strong>#2.0 to #5.4</strong> for &ldquo;rent a PS5 near
-                me&rdquo; and &ldquo;TV rental Trivandrum&rdquo; with 6.7% CTR.
-              </p>
-            </div>
-          </div>
-        </div>
+        </section>
 
         {/* WHAT WE DO */}
         <div className="grid md:grid-cols-2 gap-10 mb-20">
@@ -289,9 +212,8 @@ export default function SEOServicesPage() {
                   <strong>
                     AI SEO Specialist &amp; GEO (Generative Engine Optimization):
                   </strong>{" "}
-                  Structured <code>llms.txt</code>, entity JSON-LD graphs, and
-                  FAQ schemas engineered to get your brand cited in ChatGPT,
-                  Perplexity, Claude, and Google AI Overviews.
+                  Clear service content, consistent business information, and
+                  structured data where it fits. Inclusion in AI answers is not guaranteed.
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -307,9 +229,8 @@ export default function SEOServicesPage() {
               <li className="flex items-start gap-3">
                 <span className="text-green-600 font-bold">✔</span>
                 <div>
-                  <strong>Programmatic &amp; Technical SEO:</strong> Automated
-                  Google Indexing API, Bing Webmaster API &amp; IndexNow
-                  pipelines, crawl-budget cleanup, and Soft-404 elimination.
+                  <strong>Technical SEO:</strong> Sitemap and canonical checks, crawl and
+                  indexing diagnostics, and fixes for broken links and soft 404s.
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -324,9 +245,9 @@ export default function SEOServicesPage() {
               <li className="flex items-start gap-3">
                 <span className="text-green-600 font-bold">✔</span>
                 <div>
-                  <strong>Transparent Search Console Reporting:</strong> Direct
-                  monthly exports of verified impressions, clicks, query
-                  positions, and WhatsApp/call conversions.
+                  <strong>Search and enquiry reporting:</strong> Monthly search clicks,
+                  impressions and query positions, with form enquiries and bookings reported
+                  separately from call or WhatsApp button clicks.
                 </div>
               </li>
             </ul>
@@ -364,9 +285,8 @@ export default function SEOServicesPage() {
                 </div>
                 <p className="text-xs text-gray-600">
                   Up to 25 commercial keywords, high-intent landing pages,
-                  Google Indexing API + Bing IndexNow integration, AI SEO (
-                  <code>llms.txt</code> + FAQ schema), and competitor gap
-                  execution.
+                  crawl and index diagnostics, structured data where appropriate,
+                  and competitor research.
                 </p>
               </div>
               <div className="p-4 rounded-2xl bg-gray-50 border border-gray-200">
@@ -379,10 +299,9 @@ export default function SEOServicesPage() {
                   </span>
                 </div>
                 <p className="text-xs text-gray-600">
-                  50+ keywords, multi-country <code>hreflang</code> hubs (
-                  <code>/au</code>, <code>/uae</code>, <code>/uk</code>,{" "}
-                  <code>/de</code>), full e-commerce product schema, Core Web
-                  Vitals engineering, and dedicated architect support.
+                  Market-specific keyword research, regional page structure,
+                  product structured data for eligible pages, speed improvements,
+                  and direct access to the developer.
                 </p>
               </div>
             </div>
@@ -400,7 +319,7 @@ export default function SEOServicesPage() {
               "GSC & Crawl Audit",
               "Entity & Keyword Architecture",
               "On-Page, Schema & Speed",
-              "API Indexing & Growth Tracking",
+              "Index Monitoring & Enquiry Tracking",
             ].map((step, i) => (
               <div
                 key={i}
@@ -514,28 +433,7 @@ export default function SEOServicesPage() {
             Frequently Asked Questions
           </h2>
           <div className="space-y-6 max-w-3xl mx-auto">
-            {[
-              {
-                q: "Which is the best SEO company in Kerala with verified Google Search Console proof?",
-                a: "Digital Product Solutions (headquartered in Korani, Trivandrum and led by AI & SEO Architect Adarsh B S) manages over 189,800+ verified Google Search Console impressions and 6,380+ organic clicks across live properties including Care N Cure Group Perth (82,824+ impressions & 386 clicks, #1.0 for aged care agencies in WA), KPSC Master (58,525+ impressions & 4,362 clicks), Kerala Sellers (19,081+ impressions & 1,239 clicks), and digitalproductsolutions.in (27,377+ impressions).",
-              },
-              {
-                q: "What are your affordable SEO packages in Kerala?",
-                a: "Our affordable SEO packages in Kerala start at ₹5,000/month for Local SEO & Google Business Profile optimization, ₹10,000/month for Growth Technical & Content SEO (up to 25 target keywords), and ₹18,000/month for E-Commerce SEO & AI Generative Engine Optimization (GEO).",
-              },
-              {
-                q: "What makes you an AI SEO company and AI SEO specialist in Kerala?",
-                a: "Unlike traditional backlink agencies, we combine programmatic Next.js technical SEO, automated Google Indexing API & Bing IndexNow pipelines, structured JSON-LD entity graphs, and Generative Engine Optimization (llms.txt, ChatGPT, Perplexity & Google AI Overviews citation engineering).",
-              },
-              {
-                q: "Do you have an e-commerce SEO expert in Kerala?",
-                a: "Yes — we built and rank Kerala Sellers (keralasellers.in), achieving Position #4.4 for sell-online-kerala and 12.0% CTR for Instagram seller pages using Product/Offer schema, category cluster architecture, and sub-second Core Web Vitals.",
-              },
-              {
-                q: "Do you provide local SEO for businesses outside Trivandrum?",
-                a: "Yes — we provide local SEO across Kerala including Kochi (Ernakulam), Kollam, Kozhikode (Calicut), Kannur, Kottayam, Palakkad, Thrissur, and international markets (Australia, UAE, UK, Germany).",
-              },
-            ].map((item, i) => (
+            {faqs.map((item, i) => (
               <div
                 key={i}
                 className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6"
@@ -567,7 +465,7 @@ export default function SEOServicesPage() {
             href="/contact"
             className="inline-flex items-center justify-center text-center w-full sm:w-auto px-6 sm:px-8 lg:px-10 py-3 sm:py-3.5 lg:py-4 text-sm sm:text-base lg:text-lg font-semibold rounded-full bg-white text-blue-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300"
           >
-            Get Your Free SEO Strategy
+            Request a Free SEO Consultation
           </Link>
         </div>
       </div>

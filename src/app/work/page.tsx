@@ -61,7 +61,7 @@ export default function WorkIndexPage() {
                   src={story.image}
                   alt={story.imageAlt}
                   fill
-                  className="object-cover group-hover:scale-105 transition duration-500"
+                  className={story.imageFit === "contain" ? "object-contain p-5" : "object-cover group-hover:scale-105 transition duration-500"}
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>

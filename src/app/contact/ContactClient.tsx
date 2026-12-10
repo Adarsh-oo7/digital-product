@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useRef, useState } from "react"
 import { motion } from "framer-motion";
 import { Send, Plus } from "lucide-react"
 import Image from "next/image"
@@ -14,6 +14,9 @@ import { business } from "@/lib/business"
 
 export default function ContactClient() {
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState("")
+  const submitting = useRef(false)
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [formStarted, setFormStarted] = useState(false);
   const [mapTab, setMapTab] = useState<'google' | 'neighborhood' | 'locator'>('google');
@@ -52,29 +55,29 @@ export default function ContactClient() {
     setOpenIndex(openIndex === index ? null : index);
   };
 
-  const handleFormSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    const form = e.target as HTMLFormElement
-    track("form_submit", { form: "contact" })
-    setIsSubmitted(true)
-    const formData = new FormData(form)
-    fetch(form.action, {
-      method: "POST",
-      body: formData,
-    })
-      .then((response) => {
-        if (response.ok) {
-          console.log("Form successfully submitted")
-          form.reset()
-        } else {
-          console.error("Form submission failed")
-          setIsSubmitted(false)
-        }
+    const form = e.currentTarget
+    if (submitting.current) return
+
+    submitting.current = true
+    setIsSubmitting(true)
+    setSubmitError("")
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
       })
-      .catch((error) => {
-        console.error("Error submitting the form:", error)
-        setIsSubmitted(false)
-      })
+      if (!response.ok) throw new Error("Contact form request was rejected")
+      track("form_submit", { form: "contact" })
+      form.reset()
+      setIsSubmitted(true)
+    } catch {
+      setSubmitError("Your message could not be sent. Please try again.")
+    } finally {
+      submitting.current = false
+      setIsSubmitting(false)
+    }
   }
 
   const faqSchema = {
@@ -258,12 +261,14 @@ export default function ContactClient() {
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="_template" value="table" />
                   <input type="hidden" name="_honeypot" value="" />
+                  {submitError && <p role="alert" className="text-sm font-semibold text-red-100">{submitError}</p>}
                   <button
                     type="submit"
-                    className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-md transition-colors flex items-center justify-center"
-                    aria-label="Submit contact form"
+                    disabled={isSubmitting}
+                    aria-busy={isSubmitting}
+                    className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-md transition-colors flex items-center justify-center disabled:cursor-wait disabled:opacity-70"
                   >
-                    Get a Project Estimate
+                    {isSubmitting ? "Sending…" : "Get a Project Estimate"}
                     <Send className="ml-2 h-5 w-5" />
                   </button>
                 </form>

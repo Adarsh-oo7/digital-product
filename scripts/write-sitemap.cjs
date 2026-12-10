@@ -3,7 +3,6 @@ const path = require("path");
 const config = require("../next-sitemap.config.js");
 
 const SITE = "https://www.digitalproductsolutions.in";
-const lastmod = new Date().toISOString().slice(0, 10);
 const paths = [...(config.allowPaths || [])].sort((a, b) => a.localeCompare(b));
 
 function locFor(p) {
@@ -14,7 +13,7 @@ function locFor(p) {
 const urls = paths
   .map(
     (p) =>
-      `  <url>\n    <loc>${locFor(p)}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`,
+      `  <url>\n    <loc>${locFor(p)}</loc>\n  </url>`,
   )
   .join("\n");
 

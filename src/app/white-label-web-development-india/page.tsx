@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 import { business, SITE_URL } from "@/lib/business";
 import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesShowcase";
 
@@ -9,7 +9,8 @@ export const metadata = pageMetadata({
     "Confidential white-label web, Next.js, WordPress, Flutter & AI development partner in India (Kerala) for US, UK, UAE & Australian agencies. From $15/hr under strict NDA.",
   path: "/white-label-web-development-india",
   absoluteTitle: true,
-  languages: INTERNATIONAL_HREFLANGS,
+  // This offer has no equivalent country-specific versions.
+  languages: {},
   keywords: [
     "white label web development agency in india",
     "white label web development services in india",

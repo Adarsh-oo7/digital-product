@@ -1,7 +1,5 @@
 import HomeClient from "@/components/HomeClient";
 import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
-import JsonLd from "@/components/seo/JsonLd";
-import { business, SITE_URL } from "@/lib/business";
 
 export const metadata = pageMetadata({
   title: "Digital Product Solutions | Software, Web & AI Agency Kerala",
@@ -27,20 +25,8 @@ export const metadata = pageMetadata({
 });
 
 export default function HomePage() {
-  const website = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: business.publicName,
-    alternateName: [
-      "DPS Kerala",
-      "Digital Product Development Company Kerala",
-      "Digital Solutions Kerala",
-    ],
-    url: SITE_URL,
-  };
   return (
     <>
-      <JsonLd data={website} />
       <HomeClient />
     </>
   );

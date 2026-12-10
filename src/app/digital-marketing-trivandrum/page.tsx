@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Digital Marketing Company in Trivandrum | SEO & Ads Agency",
+  title: "Digital Marketing Agency in Trivandrum | Digital Product Solutions",
   description:
-    "Best digital marketing company in Trivandrum & Attingal. Proven digital marketing services in Trivandrum — SEO, Google Ads & WhatsApp automation from ₹3,000/mo.",
+    "Digital marketing for Trivandrum and Attingal businesses: local SEO, Google and Meta Ads, and lead tracking. See our work and request a marketing audit.",
   path: "/digital-marketing-trivandrum",
   absoluteTitle: true,
   keywords: [
@@ -23,59 +23,20 @@ export const metadata = pageMetadata({
 });
 
 export default function DigitalMarketingTrivandrum() {
+  const faqs = [
+    { q: "How much does digital marketing cost in Trivandrum?", a: "Social media management starts at ₹3,000 per month. Paid campaign management starts at ₹10,000 per month, and combined packages start at ₹15,000 per month. Confirm campaign scope and ad spend in your quote." },
+    { q: "Should I start with local SEO or paid ads?", a: "Local SEO helps customers find your business in organic search and Maps. Search ads can test which services generate interest sooner. The right place to start depends on your budget, competition and how quickly you need enquiries." },
+    { q: "Which results will you report?", a: "Reports separate search visibility and ad clicks from contact form submissions and booking requests. Call and WhatsApp clicks indicate interest, not confirmed enquiries." },
+    { q: "How soon will I see results?", a: "Ads can start collecting data once approved and running. Organic search usually takes longer. Timing depends on your website, the competition and demand; neither rankings nor enquiries are guaranteed." },
+  ];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How much does digital marketing cost in Trivandrum?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Our digital marketing services in Trivandrum start at a flat rate of ₹3,000 per month for organic social media management. Paid Google Ads and Meta Ads campaigns start at ₹10,000/month, and comprehensive packages start at ₹15,000/month. We show our pricing openly on our page."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Which is the best digital marketing agency in Trivandrum?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Digital Product Solutions is Trivandrum's premium full-service digital agency. We stand out by offering transparent pricing, direct communication with developers, and advanced AI-powered WhatsApp automation. We focus on real leads rather than vanity metrics."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do you compare to other firms like Easynet Digital?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Unlike agencies like Easynet Digital, we do not hide our prices or force you through long sales funnels. We code ultra-fast Next.js websites, integrate automated lead captures as standard, and connect you directly with engineers instead of non-technical account managers."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What industries in Trivandrum do you specialize in?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "We serve diverse sectors including Kovalam hotels (direct booking conversions), Pattom health clinics (patient acquisition), Attingal retail shops (foot traffic), local educational institutions, and Technopark startups."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Will I get monthly reports of my campaigns?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, we send detailed monthly reports tracking search console impressions, organic clicks, average keyword positions, and specific conversion points (WhatsApp leads, telephone clicks, and booking forms)."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How long does it take to see results from digital marketing?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Google Search and Meta Ads campaigns generate immediate clicks and sales inquiries within 24 to 48 hours of launch. Search engine optimization (SEO) and organic local ranking strategies typically take 4 to 8 weeks to rank tier-2 keywords."
-        }
-      }
-    ]
+    mainEntity: faqs.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
   };
 
   const breadcrumbSchema = {
@@ -131,14 +92,12 @@ export default function DigitalMarketingTrivandrum() {
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Premium <span className="text-blue-600">Digital Marketing in Trivandrum</span>
-            <br /> Scale Your Sales & Leads
+            <span className="text-blue-600">Digital Marketing in Trivandrum</span>
+            <br /> Get Found and Turn Visits into Enquiries
           </h1>
 
           <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Stop wasting budgets on vanity impressions. Partner with Trivandrum's premium 
-            <strong> digital marketing agency</strong> for high-converting campaigns starting at just ₹3,000/mo. We build fast 
-            Next.js web pages, integrate WhatsApp automated triggers, and give you direct developer access.
+            We help businesses in Trivandrum and Attingal get found through local SEO, Google Ads and Meta Ads. We improve the pages prospects land on and track which campaigns lead to enquiries. Social media management starts at ₹3,000 per month.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
@@ -151,46 +110,22 @@ export default function DigitalMarketingTrivandrum() {
           </div>
         </div>
 
-        {/* SECTION: THE PROBLEM WITH TYPICAL AGENCIES */}
-        <div className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100 mb-20">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6 text-center">
-              The Problem with Typical Digital Agencies in Trivandrum
-            </h2>
-            <p className="text-gray-600 leading-relaxed mb-6">
-              When searching for local marketing partners, you will find traditional firms like <strong>Easynet Digital</strong>. Although they rank well for keywords due to domain age, many of these agencies carry structural issues that hurt local businesses financially:
-            </p>
-            <ul className="space-y-4 mb-8 text-gray-600">
-              <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
-                <div>
-                  <strong>Obscured Pricing:</strong> They hide their monthly rates. You are forced to undergo annoying sales calls just to find basic package costs, which are often inflated based on your company's revenue.
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
-                <div>
-                  <strong>No Direct Developer Contact:</strong> Technical updates and tracking pixels are routed through non-technical account managers, causing delays, miscommunications, and missed campaign targets.
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
-                <div>
-                  <strong>Slow Bloated Websites:</strong> They drive ad traffic to heavy, slow loading pages that bleed clicks. A mobile visitor will leave if your page takes more than 3 seconds to load.
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
-                <div>
-                  <strong>Add-On Charges for Automation:</strong> They charge extra for basic features like WhatsApp order buttons, lead capture databases, or local JSON-LD schema integrations.
-                </div>
-              </li>
-            </ul>
-            <p className="text-gray-600 leading-relaxed text-center font-medium bg-blue-50 p-6 rounded-2xl border border-blue-100">
-              💡 <strong>The Digital Product Solutions Difference:</strong> We provide flat pricing, put you in direct contact with the developers, build on blazing-fast Next.js architecture, and bundle AI & WhatsApp automation out of the box.
-            </p>
+        <section className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100 mb-20">
+          <h2 className="text-3xl font-bold text-gray-900 mb-3">See How We Approach Search and Enquiries</h2>
+          <div className="grid gap-5 md:grid-cols-2">
+            <div>
+              <h3 className="font-semibold text-gray-900">Care N Cure Group, Perth</h3>
+              <p className="text-sm text-gray-600 mb-2">See how we organized healthcare service pages around what local families search for.</p>
+              <Link href="/work/care-n-cure-australia" className="font-semibold text-blue-700 underline underline-offset-4">Read the healthcare search case study</Link>
+            </div>
+            <div>
+              <h3 className="font-semibold text-gray-900">Mangrove Moments, Kerala</h3>
+              <p className="text-sm text-gray-600 mb-2">See how we gave guests a direct way to check pricing, explore activities, and contact the venue.</p>
+              <Link href="/work/mangrove-moments" className="font-semibold text-blue-700 underline underline-offset-4">Read the hospitality website case study</Link>
+            </div>
           </div>
-        </div>
+          <p className="mt-6 text-sm text-gray-600">Looking specifically for organic search? <Link href="/seo-services" className="font-semibold text-blue-700 underline underline-offset-4">Explore our SEO services in Kerala</Link>.</p>
+        </section>
 
         {/* SECTION: OUR CORE SERVICES */}
         <div className="mb-20">
@@ -326,7 +261,7 @@ export default function DigitalMarketingTrivandrum() {
                 Standard agencies just drive clicks and deliver spreadsheet charts. We build conversions.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6 text-sm">
-                We integrate **WhatsApp API captures and conversational AI chatbots** as standard offerings. This means when a local searcher visits your site, they can instantly message your team, receive automated service answers, or book an appointment on WhatsApp in seconds, converting cold traffic into paying customers.
+                Where it fits your workflow, we can connect <Link href="/whatsapp-automation-kerala" className="font-semibold text-blue-700 underline underline-offset-4">WhatsApp automation</Link> and conversational AI to answer common questions or route appointment requests to your team.
               </p>
             </div>
             <div className="space-y-4">
@@ -362,7 +297,7 @@ export default function DigitalMarketingTrivandrum() {
             <div className="bg-white p-5 rounded-2xl border border-gray-100">
               <span className="font-bold text-gray-900 block mb-2">🏥 Clinics in Pattom</span>
               <p className="text-xs text-gray-500 leading-relaxed">
-                Dominate the local map pack in Thiruvananthapuram for health searches, allowing patients to easily find your clinic location, hours, and direct booking WhatsApp line.
+                Make your clinic easier to find in Thiruvananthapuram by keeping its location, opening hours and appointment options up to date.
               </p>
             </div>
             <div className="bg-white p-5 rounded-2xl border border-gray-100">
@@ -378,14 +313,7 @@ export default function DigitalMarketingTrivandrum() {
         <div className="mb-20">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
           <div className="space-y-6 max-w-3xl mx-auto">
-            {[
-              { q: "How much does digital marketing cost in Trivandrum?", a: "Our digital marketing services in Trivandrum start at a flat rate of ₹3,000 per month for organic social media management. Paid Google Ads and Meta Ads campaigns start at ₹10,000/month, and comprehensive packages start at ₹15,000/month." },
-              { q: "Which is the best digital marketing agency in Trivandrum?", a: "Digital Product Solutions is Trivandrum's premium full-service digital agency. We stand out by offering transparent pricing, direct communication with developers, and advanced AI-powered WhatsApp automation." },
-              { q: "How do you compare to other firms like Easynet Digital?", a: "Unlike agencies like Easynet Digital, we do not hide our prices or force you through long sales funnels. We code ultra-fast Next.js websites, integrate automated lead captures as standard, and connect you directly with engineers." },
-              { q: "What industries in Trivandrum do you specialize in?", a: "We serve diverse sectors including Kovalam hotels (direct booking conversions), Pattom health clinics (patient acquisition), Attingal retail shops (foot traffic), local educational institutions, and Technopark startups." },
-              { q: "Will I get monthly reports of my campaigns?", a: "Yes, we send detailed monthly reports tracking search console impressions, organic clicks, average keyword positions, and specific conversion points (WhatsApp leads, telephone clicks, and booking forms)." },
-              { q: "How long does it take to see results from digital marketing?", a: "Google Search and Meta Ads campaigns generate immediate clicks and sales inquiries within 24 to 48 hours of launch. Search engine optimization (SEO) and organic local ranking strategies typically take 4 to 8 weeks to rank." }
-            ].map((item, idx) => (
+            {faqs.map((item, idx) => (
               <div key={idx} className="bg-white rounded-2xl border border-gray-100 p-6">
                 <h3 className="font-semibold text-gray-900 mb-2">{item.q}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{item.a}</p>
@@ -398,16 +326,16 @@ export default function DigitalMarketingTrivandrum() {
         <div className="relative bg-blue-600 text-white p-12 md:p-16 rounded-3xl text-center overflow-hidden">
           <div className="absolute -top-10 -right-10 w-40 h-40 bg-blue-500 rounded-full opacity-20"></div>
           <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-blue-400 rounded-full opacity-20"></div>
-          <h2 className="text-4xl font-bold mb-4">Start Dominating Google Page 1</h2>
+          <h2 className="text-4xl font-bold mb-4">Find Out What’s Holding Back Your Enquiries</h2>
           <p className="mb-8 text-blue-100 max-w-xl mx-auto text-base">
-            Get a free, detailed technical audit of your current site. We will highlight crawl errors, loading speeds, and list the easiest keywords to target. No commitment required.
+            Share your website, service area and the enquiries you want more of. We’ll review your search visibility, website and contact options, then suggest what to fix first.
           </p>
           <div className="flex justify-center flex-wrap gap-4">
             <Link href="/contact" className="px-8 py-4 font-semibold rounded-full bg-white text-blue-600 shadow-md hover:bg-gray-100 transition duration-300">
               Get Free Marketing Audit
             </Link>
             <Link href="https://wa.me/919400355185?text=Hi%2C%20I%20need%20a%20free%20marketing%20audit" className="px-8 py-4 font-semibold rounded-full bg-blue-500 text-white border border-white/20 hover:bg-blue-400 transition duration-300">
-              💬 WhatsApp Us (Reply in 10 Min)
+              Message Us on WhatsApp
             </Link>
           </div>
         </div>

@@ -6,6 +6,7 @@ export const htmlSitemapGroups: { heading: string; links: { href: string; label:
       { href: "/about", label: "About Our Kerala Team" },
       { href: "/adarsh-b-s", label: "Adarsh B S — Founder & Lead AI Solutions Architect" },
       { href: "/work", label: "Client Case Studies & Work Stories" },
+      { href: "/work/novora-global-health", label: "NOVORA Global Health Website Case Study" },
       { href: "/digital-product-solutions-reviews", label: "Verified Reviews & Ratings" },
       { href: "/portfolio", label: "Live Projects Portfolio" },
       { href: "/services", label: "All Services Overview" },

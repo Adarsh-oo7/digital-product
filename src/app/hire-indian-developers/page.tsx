@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { pageMetadata, INTERNATIONAL_HREFLANGS } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 import { business, SITE_URL } from "@/lib/business";
 import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesShowcase";
 
@@ -9,7 +9,8 @@ export const metadata = pageMetadata({
     "Hire dedicated Indian developers from our registered Kerala engineering agency. Senior Next.js, Flutter, Python, Django & Odoo engineers from $15/hr or $1,800/mo under NDA.",
   path: "/hire-indian-developers",
   absoluteTitle: true,
-  languages: INTERNATIONAL_HREFLANGS,
+  // This offer has no equivalent country-specific versions.
+  languages: {},
   keywords: [
     "hire indian developers",
     "hire indian developers from uk",

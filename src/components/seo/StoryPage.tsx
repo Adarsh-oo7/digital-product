@@ -46,9 +46,20 @@ export default function StoryPage({ story }: { story: WorkStory }) {
             </>
           )}
         </p>
+        {story.regionalSites && (
+          <ul aria-label="Regional live websites" className="mb-6 flex flex-wrap gap-x-5 gap-y-2">
+            {story.regionalSites.map((site) => (
+              <li key={site.href}>
+                <a href={site.href} target="_blank" rel="noopener noreferrer" className="font-medium text-blue-700 underline">
+                  {site.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
 
         <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl mb-10 bg-gray-100">
-          <Image src={story.image} alt={story.imageAlt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 768px" />
+          <Image src={story.image} alt={story.imageAlt} fill className={story.imageFit === "contain" ? "object-contain p-6" : "object-cover"} sizes="(max-width: 768px) 100vw, 768px" />
         </div>
 
         <section className="mb-8">

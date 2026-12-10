@@ -1,7 +1,6 @@
 
 "use client"
 
-import Image from "next/image"
 import Link from "next/link"
 import { useRef, useEffect, useState } from "react"
 
@@ -19,6 +18,25 @@ const inHouseProjects = [
 ]
 
 type Project = { title: string; image: string; url: string }
+
+function ProjectThumbnail({ project, sizes, className }: { project: Project; sizes: string; className: string }) {
+  const key = project.image.split("/").at(-1)?.replace(/\.jpg$/, "")
+  const path = `/img/project-thumbnails/${key}`
+  return (
+    // eslint-disable-next-line @next/next/no-img-element -- Responsive WebP is pre-built for static export.
+    <img
+      src={`${path}-640.webp`}
+      srcSet={`${path}-320.webp 320w, ${path}-640.webp 640w`}
+      sizes={sizes}
+      alt={project.title}
+      width={640}
+      height={640}
+      loading="lazy"
+      decoding="async"
+      className={`absolute inset-0 h-full w-full ${className}`}
+    />
+  )
+}
 
 function InfiniteCarousel(props: { items: Project[] }) {
   const trackRef = useRef<HTMLDivElement>(null)
@@ -80,12 +98,9 @@ function InfiniteCarousel(props: { items: Project[] }) {
             tabIndex={i >= props.items.length ? -1 : undefined}
             className="relative group overflow-hidden rounded-2xl shadow-lg flex-shrink-0 w-56 h-56 md:w-72 md:h-72 block"
           >
-            <Image
-              src={project.image}
-              alt={project.title}
-              fill
-              loading="lazy"
-              sizes="(max-width: 768px) 80vw, 320px"
+            <ProjectThumbnail
+              project={project}
+              sizes="(min-width: 768px) 288px, 224px"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -142,10 +157,9 @@ export default function ProjectGrid() {
                       : "hover:shadow-2xl")
                   }
                 >
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    fill
+                  <ProjectThumbnail
+                    project={project}
+                    sizes="(min-width: 768px) 256px, 240px"
                     className="object-cover transition-transform duration-300 group-hover:scale-110"
                   />
                   <div className="absolute bottom-0 left-0 right-0 bg-black/70 text-white p-4">

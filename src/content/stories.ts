@@ -13,8 +13,10 @@ export type WorkStory = {
   where: string;
   timeline: string;
   liveUrl?: string;
+  regionalSites?: { href: string; label: string }[];
   image: string;
   imageAlt: string;
+  imageFit?: "cover" | "contain";
   problem: string;
   whatWeDid: string;
   shipped: string[];
@@ -23,6 +25,39 @@ export type WorkStory = {
 };
 
 export const workStories: WorkStory[] = [
+  {
+    slug: "novora-global-health",
+    client: "NOVORA Global Health",
+    metaTitle: "NOVORA Global Health Case Study | UK & Germany Healthcare Website",
+    metaDescription:
+      "See how Digital Product Solutions built NOVORA Global Health’s international, UK and German websites for healthcare recruitment, with clear paths for employers and candidates.",
+    h1: "NOVORA Global Health: Three websites for international healthcare recruitment",
+    industry: "Healthcare recruitment",
+    where: "United Kingdom · Germany · International",
+    timeline: "Multi-market website rollout",
+    liveUrl: "https://novoraglobalhealth.com/",
+    regionalSites: [
+      { href: "https://novoraglobalhealth.co.uk/", label: "United Kingdom website" },
+      { href: "https://novoraglobalhealth.de/", label: "German-language website" },
+    ],
+    image: "/img/case-study-previews/novora-global-health-760.webp",
+    imageAlt: "NOVORA Global Health logo with its blue and turquoise globe emblem",
+    imageFit: "contain",
+    problem:
+      "A healthcare recruitment consultancy needed to explain two different journeys: employers looking for qualified professionals, and candidates exploring work in the UK or Germany.",
+    whatWeDid:
+      "We built an international website and separate UK and German-language sites. Each gives employers and candidates a clear place to start and explains the recruitment stages and market-specific pathways before visitors make an enquiry.",
+    shipped: [
+      "International, United Kingdom and German-language websites",
+      "Separate navigation and enquiry paths for employers and healthcare professionals",
+      "Market-specific guidance and a shared visual brand across all three sites",
+    ],
+    supplements: [
+      { href: "/website-development", label: "Website development" },
+      { href: "/uk", label: "Work with our Kerala team from the UK" },
+      { href: "/de", label: "Work with our Kerala team from Germany" },
+    ],
+  },
   {
     slug: "care-n-cure-australia",
     client: "Care N Cure Group (Perth, Western Australia)",
