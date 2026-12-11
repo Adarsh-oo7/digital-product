@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = pageMetadata({
   title: "SEO Services in Kerala | Digital Product Solutions",
   description:
-    "Find SEO services in Kerala for local search, technical fixes, and e-commerce. Plans start at ₹5,000/month. See project examples and book a consultation.",
+    "SEO services in Kerala for technical fixes, Google Maps and e-commerce. Use our website SEO audit checklist or request a free consultation. Plans from ₹5,000/month.",
   path: "/seo-services",
   absoluteTitle: true,
   keywords: [
@@ -157,13 +157,51 @@ export default function SEOServicesPage() {
             </Link>
 
             <Link
-              href="/work"
+              href="#website-seo-audit"
               className="border border-gray-300 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition"
             >
-              See SEO Project Examples
+              See the Website SEO Audit Checklist
             </Link>
           </div>
         </div>
+
+        <section id="website-seo-audit" aria-labelledby="website-seo-audit-title" className="mb-20 scroll-mt-28 rounded-3xl border border-green-200 bg-green-50 p-6 md:p-10">
+          <div className="grid gap-8 lg:grid-cols-[2fr_1fr] lg:items-start">
+            <div>
+              <p className="mb-2 text-sm font-semibold text-green-800">Start with your most valuable service page</p>
+              <h2 id="website-seo-audit-title" className="text-3xl font-bold text-gray-900">Website SEO Audit Checklist</h2>
+              <p className="mt-3 text-gray-700">Pick the page for the service you most want to sell. These checks can help you tell whether it has a visibility problem, a click problem, or an enquiry problem.</p>
+              <ol className="mt-5 list-decimal space-y-4 pl-6 text-gray-700 marker:font-semibold marker:text-green-800">
+                <li><strong>Can Google index it?</strong> Inspect the page in Search Console. Check whether Google can reach it and whether Google selected the URL you intended.</li>
+                <li><strong>Do the right people click?</strong> Filter Search Console to that page. Compare the queries, impressions and clicks. If people see the result but rarely click, compare the title and offer with results for those same searches before rewriting.</li>
+                <li><strong>Can a buyer take the next step on a phone?</strong> Open the page on mobile, check loading and readability, then try the enquiry form or click-to-call button. Track completed enquiries separately from button clicks.</li>
+                <li><strong>Does the page match your local listing?</strong> If you serve customers locally, compare the service, hours and contact details with your Google Business Profile. Use your real location and service area.</li>
+              </ol>
+              <p className="mt-5 text-sm text-gray-700">Not sure what to fix first? Share one page URL, the customers you want to reach and your main goal. No login details needed for the initial conversation.</p>
+              <div className="mt-4 flex flex-wrap items-center gap-4">
+                <Link href="/contact" className="rounded-full bg-green-700 px-5 py-3 font-semibold text-white hover:bg-green-800">Discuss Your Website Audit</Link>
+                <Link href="#seo-projects" className="font-semibold text-green-800 underline underline-offset-4">See real projects</Link>
+              </div>
+            </div>
+            <figure className="rounded-2xl border border-green-200 bg-white p-5">
+              {/* eslint-disable-next-line @next/next/no-img-element -- Approved, pre-sized project artwork for static export. */}
+              <img
+                src="/img/case-study-previews/kpsc-master-360.webp"
+                width={360}
+                height={360}
+                alt="KPSC Master bilingual exam platform logo"
+                loading="lazy"
+                decoding="async"
+                className="mx-auto h-24 w-24 rounded-xl object-contain"
+              />
+              <figcaption className="mt-4 text-sm leading-relaxed text-gray-700">
+                <strong className="block text-base text-gray-900">In practice: KPSC Master</strong>
+                For our in-house exam platform, we gave syllabus and practice topics their own entry pages. The case study shows what we built and what Search Console recorded.
+                <Link href="/work/kpsc-master" className="mt-3 block font-semibold text-green-800 underline underline-offset-4">Read the KPSC Master case study</Link>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
 
         <section aria-labelledby="seo-projects" className="mb-20 rounded-3xl border border-green-100 bg-white p-6 shadow-sm md:p-10">
           <h2 id="seo-projects" className="text-3xl font-bold text-gray-900">SEO and web projects you can explore</h2>
