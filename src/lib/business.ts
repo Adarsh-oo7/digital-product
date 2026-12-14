@@ -14,7 +14,7 @@ export const SITE_URL = "https://www.digitalproductsolutions.in";
 export const officialProfiles = [
   { label: "LinkedIn", url: "https://www.linkedin.com/company/digital-product-adarsh/" },
   { label: "Instagram", url: "https://www.instagram.com/digital_product_solutions/" },
-  { label: "Facebook", url: "https://www.facebook.com/Digital.Product.kerala/" },
+  { label: "Facebook", url: "https://www.facebook.com/profile.php?id=61573421390381" },
   { label: "YouTube", url: "https://www.youtube.com/@Digital-Product-Solutions" },
   { label: "Threads", url: "https://www.threads.com/@digital_product_solutions" },
   { label: "X", url: "https://x.com/DPSolutionsIN" },
