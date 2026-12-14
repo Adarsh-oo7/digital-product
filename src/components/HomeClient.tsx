@@ -184,7 +184,7 @@ export default function Home() {
             <p className="mt-3 sm:mt-4 text-gray-600 leading-relaxed
         text-sm sm:text-lg md:text-lg lg:text-xl 
         max-w-4xl md:max-w-3xl mx-auto">
-              We&apos;ve helped 20+ businesses across Kerala with these 6 service areas.
+              Explore the six service areas we offer to businesses in Kerala and overseas.
               Starting prices below are the ones published on this site. The estimate depends on scope.
             </p>
           </motion.div>
@@ -363,7 +363,7 @@ export default function Home() {
               {/* HEADER */}
               <div className="text-center max-w-2xl mx-auto mb-20">
                 <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900 tracking-tight">
-                  Why <span className="text-red-500">20+</span> Kerala Businesses Choose
+                  Why <span className="text-red-500">Businesses</span> Choose
                   <span className="block text-blue-600 font-bold mt-3">
                     Digital Product Solutions
                   </span>
@@ -456,7 +456,7 @@ export default function Home() {
               </div>
               <div className="absolute -top-6 -left-6 bg-gradient-to-r from-purple-600 to-pink-600 text-white p-4 rounded-xl shadow-xl">
                 <div className="text-sm font-medium">Projects Delivered</div>
-                <div className="text-2xl font-bold">20+</div>
+                <div className="text-2xl font-bold">70+</div>
               </div>
             </div>
           </div>
@@ -518,8 +518,8 @@ export default function Home() {
                   <div className="text-xs text-gray-500 uppercase font-semibold">Team Members</div>
                 </div>
                 <div className="bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
-                  <div className="text-3xl font-extrabold text-blue-600 mb-1">20+</div>
-                  <div className="text-xs text-gray-500 uppercase font-semibold">Happy Clients</div>
+                  <div className="text-3xl font-extrabold text-blue-600 mb-1">60+</div>
+                  <div className="text-xs text-gray-500 uppercase font-semibold">Clients Served</div>
                 </div>
                 <div className="bg-white p-5 rounded-2xl shadow-sm border border-gray-100">
                   <div className="text-3xl font-extrabold text-blue-600 mb-1">MSME</div>
@@ -621,7 +621,7 @@ export default function Home() {
               <p className="text-gray-500 text-sm leading-relaxed">
                 <strong>Digital Product Solutions</strong> is a software development and digital marketing agency based in <strong>Trivandrum, Kerala</strong>.
                 We help businesses across Kerala grow online through custom websites, mobile apps, SEO, WhatsApp automation and AI chatbots.
-                Trusted by 20+ businesses in Trivandrum, Kochi, Kollam, Kozhikode and across Kerala.
+                We work with clients in Trivandrum, Kochi, Kollam, Kozhikode and beyond.
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {[
@@ -755,7 +755,7 @@ export default function Home() {
             <p className="text-gray-300 max-w-4xl mx-auto leading-relaxed">
               Software development and digital marketing company based in Thiruvananthapuram (Trivandrum), Kerala.
             </p>
-            <p className="mt-4 font-semibold text-blue-400">20+ Kerala businesses helped.</p>
+            <p className="mt-4 font-semibold text-blue-400">Serving businesses in Kerala and overseas.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-sm text-gray-400">
             <div>AI Agent Development</div>

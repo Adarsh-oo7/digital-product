@@ -9,7 +9,7 @@ import Link from "next/link";
 // simple particle data
 
 const trustIndicators = [
-    { id: 1, icon: Users, number: "20+", text: "Kerala businesses" },
+    { id: 1, icon: Users, number: "60+", text: "Clients served" },
     { id: 2, icon: Award, number: "MSME", text: "Registered team" },
     { id: 3, icon: MapPin, number: "Korani", text: "Trivandrum office" },
     { id: 4, icon: Star, number: "Google", text: "Business reviews" },
@@ -98,7 +98,7 @@ export default function WhiteHero() {
                text-sm sm:text-base md:text-lg lg:text-lg
                max-w-3xl mx-auto leading-relaxed px-2 sm:px-0"
                 >
-                    We are your end-to-end technology partner. From custom web and mobile apps to technical SEO, WhatsApp bots, and AI automation, <strong>Digital Product Solutions</strong> builds the exact tools your Kerala business needs to eliminate manual work and generate sales. Based in Trivandrum, with <strong>20+ successful deployments</strong> across the state. Live in 7 days.
+                    We are your end-to-end technology partner. From custom web and mobile apps to technical SEO, WhatsApp bots, and AI automation, <strong>Digital Product Solutions</strong> builds the exact tools your Kerala business needs to eliminate manual work and generate sales. Based in Trivandrum, with <strong>70+ completed client projects</strong>. Live in 7 days.
                 </p>
 
                 {/* CTA */}

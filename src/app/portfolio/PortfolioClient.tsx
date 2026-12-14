@@ -132,7 +132,7 @@ const projects = [
 ]
 
 const stats = [
-  { number: "20+", label: "Projects Completed" },
+  { number: "70+", label: "Projects Completed" },
   { number: "100%", label: "Client Satisfaction" },
   { number: "4+", label: "Years Experience" },
   { number: "24/7", label: "Support Available" },
