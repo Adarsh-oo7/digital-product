@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { Facebook, Instagram, Linkedin, MapPin, Phone } from 'lucide-react'
+import { MapPin, Phone } from 'lucide-react'
+import OfficialProfileLinks from '@/components/OfficialProfileLinks'
 import Image from 'next/image';
 
 const Footer: React.FC = () => {
@@ -160,16 +161,8 @@ const Footer: React.FC = () => {
               <Link href="/all-pages" className="hover:text-blue-600 transition font-semibold text-blue-700">All Pages Index</Link>
             </nav>
 
-            <div className="flex items-center gap-4 text-gray-700">
-              <a href="https://www.facebook.com/Digital.Product.kerala/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="hover:text-blue-600 transition p-1.5 bg-white/50 rounded-full">
-                <Facebook className="w-4 h-4" />
-              </a>
-              <a href="https://www.instagram.com/digital_product_solutions/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="hover:text-pink-600 transition p-1.5 bg-white/50 rounded-full">
-                <Instagram className="w-4 h-4" />
-              </a>
-              <a href="https://www.linkedin.com/company/digital-product-adarsh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-blue-700 transition p-1.5 bg-white/50 rounded-full">
-                <Linkedin className="w-4 h-4" />
-              </a>
+            <div className="min-w-0 text-gray-700 sm:max-w-sm">
+              <OfficialProfileLinks />
             </div>
           </div>
 

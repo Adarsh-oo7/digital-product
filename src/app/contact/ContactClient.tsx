@@ -12,6 +12,8 @@ import { business } from "@/lib/business"
 
 
 
+import OfficialProfileLinks from "@/components/OfficialProfileLinks";
+
 export default function ContactClient() {
   const [isSubmitted, setIsSubmitted] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -306,6 +308,10 @@ export default function ContactClient() {
             <p className="mt-4">
               Visit us: Korani, Thiruvananthapuram, Kerala 695104
             </p>
+            <section className="mt-6 mb-4">
+              <h2 className="mb-3 text-lg font-semibold text-white">Find us online</h2>
+              <OfficialProfileLinks />
+            </section>
             <p className="mt-2">
               We’re dedicated to empowering businesses in Kerala with innovative digital solutions, from responsive websites to advanced AI integrations.
             </p>

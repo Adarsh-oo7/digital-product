@@ -5,6 +5,7 @@ import Image from "next/image"
 import Link from "next/link"
 import ParticleNetwork from "@/components/ParticleNetwork"
 import { business } from "@/lib/business"
+import OfficialProfileLinks from "@/components/OfficialProfileLinks"
 
 const teamMembers: Array<{
   name: string
@@ -144,6 +145,8 @@ export default function AboutClient() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://www.digitalproductsolutions.in/#organization",
+    "sameAs": business.sameAs,
     "name": "Digital Product Solutions",
     "url": "https://www.digitalproductsolutions.in",
     "logo": "https://www.digitalproductsolutions.in/img/logo.png",
@@ -313,6 +316,10 @@ export default function AboutClient() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
+            <section className="mb-12 text-center">
+              <h2 className="mb-3 text-xl font-semibold">Find Digital Product Solutions online</h2>
+              <OfficialProfileLinks />
+            </section>
             <h2 className="text-3xl font-semibold mb-8 text-center">Our Location</h2>
             <div className="relative overflow-hidden rounded-lg" style={{ paddingBottom: "56.25%" }}>
               <iframe

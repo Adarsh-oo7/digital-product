@@ -159,12 +159,7 @@ const rootSchema = {
         "Kerala",
         "India",
       ],
-      sameAs: [
-        business.mapsUrl,
-        business.mapsPlaceIdUrl,
-        business.mapsShareUrl,
-        ...business.sameAs,
-      ],
+      sameAs: business.sameAs,
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Digital Services for Kerala Businesses",

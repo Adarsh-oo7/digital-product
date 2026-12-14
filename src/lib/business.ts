@@ -11,6 +11,19 @@
  */
 export const SITE_URL = "https://www.digitalproductsolutions.in";
 
+export const officialProfiles = [
+  { label: "LinkedIn", url: "https://www.linkedin.com/company/digital-product-adarsh/" },
+  { label: "Instagram", url: "https://www.instagram.com/digital_product_solutions/" },
+  { label: "Facebook", url: "https://www.facebook.com/Digital.Product.kerala/" },
+  { label: "YouTube", url: "https://www.youtube.com/@Digital-Product-Solutions" },
+  { label: "Threads", url: "https://www.threads.com/@digital_product_solutions" },
+  { label: "X", url: "https://x.com/DPSolutionsIN" },
+  { label: "Pinterest", url: "https://www.pinterest.com/digitalproductsolutions/" },
+  { label: "Google Business Profile", url: "https://www.google.com/maps?cid=990739385366027106" },
+  { label: "Clutch", url: "https://clutch.co/profile/digital-product-solutions" },
+  { label: "GoodFirms", url: "https://www.goodfirms.co/company/digital-product-solutions" },
+] as const;
+
 export const business = {
   legalName: "Digital Product Solutions",
   publicName: "Digital Product Solutions",
@@ -54,14 +67,10 @@ export const business = {
 
   yearsExperience: "4+",
 
-  sameAs: [
-    "https://www.instagram.com/digital_product_solutions/",
-    "https://www.facebook.com/Digital.Product.kerala/",
-    "https://www.linkedin.com/company/digital-product-adarsh/",
-  ] as const,
+  sameAs: officialProfiles.map(({ url }) => url),
 
   /** Opens the Digital Product Solutions place pin in Korani. */
-  mapsUrl: "https://www.google.com/maps?cid=990739385366027106",
+  mapsUrl: officialProfiles[7].url,
   mapsPlaceIdUrl:
     "https://www.google.com/maps/place/?q=place_id:ChIJtZzQlgG5OokRYhu7yTjQvw0",
   mapsWriteReviewUrl:
