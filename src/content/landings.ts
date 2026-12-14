@@ -93,15 +93,15 @@ export const affordableWebsite: LandingContent = {
 
 export const websiteDeveloperTvm: LandingContent = {
   path: "/website-developer-trivandrum",
-  metaTitle: "Website Developer in Trivandrum | Speak to the Team",
+  metaTitle: "Hire a Website Developer in Trivandrum | Kerala Team",
   metaDescription:
-    "Speak directly with the developers behind Digital Product Solutions in Korani, Thiruvananthapuram. See real projects and ask who will build and support your website.",
-  h1: "Website developer in Trivandrum",
-  lede: "If you are choosing a website developer in Trivandrum, speak to the people who will build and support the site. Our small registered team works from Korani in Thiruvananthapuram district. We agree who handles changes after launch, and local meetings are by arrangement.",
+    "Choosing a website developer in Trivandrum? Speak to the Kerala team that builds your site. See local work and get a written scope for revisions and support.",
+  h1: "Hire a website developer in Trivandrum",
+  lede: "Comparing a freelancer and a web agency? Speak directly to the developers who will build your site. We work from Korani, Thiruvananthapuram, and agree who owns the domain, how revisions work and who handles changes after launch.",
   audience: "Buyers comparing local developers, small agencies and freelancers who want to know who they will actually talk to.",
   problem: "Before choosing a developer, ask who will answer questions, how previews and revisions work, and who owns the domain and site files. We cover these points in the written scope.",
   deliverables: [
-    "A named delivery path with developer WhatsApp access as described on this site",
+    "Direct access to the developer and a named contact for revisions and handover",
     "Website, software, app, SEO and automation skills in one team",
     "Local meetings possible in Thiruvananthapuram district — confirm before travelling",
   ],
@@ -110,7 +110,7 @@ export const websiteDeveloperTvm: LandingContent = {
     { title: "Proposal", text: "Pages, timeline and a price range from published packages or a custom estimate." },
     { title: "Build", text: "You can message the developer directly, which is the point of this model versus a layered agency." },
   ],
-  ownership: "Office pin: Korani, Thiruvananthapuram, Kerala 695104. Service area is Kerala; we do not operate fake city branch offices.",
+  ownership: "Our team is based in Korani, Thiruvananthapuram, Kerala 695104. We work with clients across Kerala; local meetings are by arrangement.",
   proof: "Read the latest customer reviews on our Google Business Profile. See live work in our portfolio.",
   related: [
     { href: "/work/crystal-knot-films", label: "See a client portfolio built by the team" },
@@ -977,20 +977,20 @@ export const aiAutomationKerala: LandingContent = {
 
 export const australiaLanding: LandingContent = {
   path: "/au",
-  metaTitle: "Outsource Software, AI & Web Development Australia | DPS",
+  metaTitle: "Web & Software Development for Australia | Kerala Team",
   metaDescription:
-    "Outsource custom software, Next.js web apps, Flutter, Odoo ERP & AI automation for Australian SMEs. Proven Perth WA delivery (82,824+ GSC impr). From AUD $450.",
-  h1: "Software, AI & Web Development Partner for Australian Businesses",
-  lede: "Digital Product Solutions is a registered 9-person software engineering team in Kerala, India, building high-speed Next.js web platforms, custom CRMs, Odoo ERP integrations, Flutter mobile apps, and AI automations for Australian SMEs and healthcare providers — with direct senior architect access and transparent AUD pricing.",
+    "Work with a Kerala development team on websites, custom software and automation for Australian businesses. See our Perth work and request an AUD estimate.",
+  h1: "Web and software development for Australian businesses",
+  lede: "Our engineering team in Kerala, India, builds websites, CRMs, mobile apps and automations for Australian businesses. Speak directly with the project team, agree the first release and request an estimate in AUD.",
   audience: "Australian founders, healthcare & NDIS/Aged Care providers, construction firms, hospitality groups, and SMEs across Sydney, Melbourne, Perth, Brisbane, and Adelaide looking to outsource software development to India without agency middlemen.",
-  problem: "Hiring local Australian agencies often costs AUD $15,000–$50,000+ for basic web or CRM builds, while solo offshore freelancers carry single-point-of-failure risks. We operate as a dedicated, named 9-engineer team with 5+ hours of daily AWST/AEST overlap and direct WhatsApp/Slack access to Lead Architect Adarsh B S.",
+  problem: "When working across time zones, agree who handles reviews, what happens at each milestone and who owns the domain and code. We discuss these before the build starts.",
   deliverables: [
-    "High-performance Next.js & React web applications optimized for 95+ Core Web Vitals",
+    "Responsive Next.js and React applications, with performance checks before launch",
     "Custom CRM & Odoo ERP implementation tailored to Australian workflows and GST rules",
     "Cross-platform Flutter mobile app development (iOS & Android) from a single codebase",
     "Enterprise AI & LLM integration, RAG knowledge assistants, and WhatsApp Cloud API bots",
-    "Aged Care, NDIS & Healthcare digital platforms (WCAG accessibility & clinical compliance)",
-    "100% source code ownership, GitHub repository handover, and AWS Sydney (ap-southeast-2) deployment",
+    "Healthcare provider websites with clear service and enquiry paths, with accessibility requirements scoped per project",
+    "Repository handover and hosting region agreed in the written scope",
   ],
   costs: [
     {
@@ -1012,24 +1012,24 @@ export const australiaLanding: LandingContent = {
   ],
   process: [
     {
-      title: "1. Direct Architect Discovery (AWST / AEST Overlap)",
+      title: "1. Scope Call in Your Local Time",
       text: "Video or WhatsApp consultation directly with Founder & Solutions Architect Adarsh B S — no non-technical sales reps.",
     },
     {
-      title: "2. Fixed-Price AUD Scope & Milestones",
-      text: "You receive a clear written specification in AUD with exact deliverables, sprint dates, and zero hidden retainers.",
+      title: "2. Written Scope and AUD Estimate",
+      text: "Review deliverables, milestone dates, pricing in AUD if requested, and any third-party or ongoing costs.",
     },
     {
       title: "3. Agile Sprints & Staging Previews",
       text: "Live preview links updated weekly with direct communication across Slack, Teams, or WhatsApp.",
     },
     {
-      title: "4. AWS Sydney Deployment & Code Handover",
-      text: "Production launch on Australian cloud regions with complete repository and credential ownership.",
+      title: "4. Deployment and Code Handover",
+      text: "Confirm the cloud region, deployment responsibilities, repository access and credentials before launch.",
     },
   ],
-  ownership: "You own 100% of the custom source code, domain, and cloud infrastructure from day one. All contracts include clear IP assignment and optional post-launch SLA support.",
-  proof: "Proven Australian delivery includes Care N Cure Group Perth (carencure.com.au — generating 82,824+ verified Google Search Console impressions and 386 clicks in Australia, ranking #1.0 for 'aged care agencies', #1.3 for 'home care services WA', and #1.5 for 'home care services'), alongside our 8-month Kerala Sellers multi-vendor marketplace build (19,081+ GSC impressions & 1,239 clicks), KPSC Master EdTech platform (58,525+ GSC impressions & 4,362 clicks), and BuilDwellz construction portal.",
+  ownership: "Agree how the domain, custom source code, third-party accounts and ongoing support are handed over before the project starts.",
+  proof: "For CARE N CURE in Perth, we built a home-nursing website with dedicated service pages and enquiry pathways.",
   related: [
     { href: "/adarsh-b-s", label: "Meet Founder & Lead AI Architect Adarsh B S" },
     { href: "/australia-malayali-business-website-development", label: "Australia Malayali Business Digital Solutions" },
@@ -1042,19 +1042,19 @@ export const australiaLanding: LandingContent = {
   faqs: [
     {
       q: "How do we handle the time-zone difference between Australia and India?",
-      a: "India Standard Time (IST) is only 2.5 hours behind Perth (AWST) and 4.5 to 5.5 hours behind Sydney/Melbourne (AEST/AEDT). Our engineering team overlaps for 5–6 hours every Australian business day for live standups and instant messages.",
+      a: "We agree a recurring review window in your local time, including any daylight-saving differences, before work starts.",
     },
     {
       q: "Have you built platforms for Australian businesses before?",
-      a: "Yes. We engineered and optimized Care N Cure Group (carencure.com.au) in Perth, Western Australia — delivering 82,824+ verified Google Search Console impressions and 386 clicks in Australia and #1.0–#1.5 Page-1 rankings for aged care and home care services in WA.",
+      a: "Yes. We built the CARE N CURE website in Perth, with separate nursing service pages and clear paths to call or enquire.",
     },
     {
       q: "Can you deploy our software on Australian servers for data residency?",
-      a: "Yes. We routinely deploy Next.js, PostgreSQL, and Python backends to AWS Sydney (ap-southeast-2) or Vercel/Cloudflare Australian edge nodes to satisfy Australian Privacy Principles (APP) and low-latency requirements.",
+      a: "Australian hosting can be considered when requested. We agree the region and check where application data, backups and third-party services would be hosted before launch.",
     },
     {
       q: "How do payments and invoicing work for Australian clients?",
-      a: "We issue compliant international commercial invoices in AUD, payable via Wise, international bank wire (SWIFT), or credit/debit card linked to milestone sign-offs.",
+      a: "Request an estimate in AUD and confirm the billing currency, payment methods and milestone schedule in the proposal.",
     },
   ],
   serviceName: "Software & Web Development Outsourcing for Australia",
@@ -1064,10 +1064,10 @@ export const australiaLanding: LandingContent = {
 
 export const uaeLanding: LandingContent = {
   path: "/uae",
-  metaTitle: "Web Development & CRM for UAE Businesses | DPS",
-  metaDescription: "A Kerala development team for Dubai, Abu Dhabi and Sharjah businesses. Scope an English–Arabic website, custom CRM or WhatsApp workflow and request a quote.",
+  metaTitle: "Website Development for UAE Businesses | Kerala Team",
+  metaDescription: "A Kerala-based team for UAE businesses. Scope an English–Arabic website, custom CRM or WhatsApp enquiry workflow. Request an estimate in AED.",
   h1: "Website Development and Custom Software for UAE Businesses",
-  lede: "Work directly with our Kerala team on a business website, online store, CRM or WhatsApp workflow for customers in Dubai, Abu Dhabi or Sharjah. We work remotely from India and can plan calls around UAE business hours.",
+  lede: "Work directly with our Kerala team on a business website, online store, CRM or WhatsApp workflow for customers in Dubai, Abu Dhabi or Sharjah. Tell us your emirate, customer languages and how enquiries reach you today. We work remotely from India and can schedule calls around UAE business hours.",
   audience: "For UAE businesses that want a development team in Kerala. Bring one priority: a website that collects enquiries, a store that can take payments, or a CRM that keeps follow-up in one place.",
   deliverables: [
     "English and Arabic websites with right-to-left layouts when Arabic is in scope.",
@@ -1100,10 +1100,10 @@ export const uaeLanding: LandingContent = {
 
 export const ukLanding: LandingContent = {
   path: "/uk",
-  metaTitle: "Web Development Outsourcing for UK Agencies | Kerala Team",
+  metaTitle: "UK White-Label Web Development | Kerala Delivery Team",
   metaDescription:
-    "Outsource web development to a Kerala team for your UK business or agency. See our work for NOVORA Global Health and discuss a white-label project or scoped build.",
-  h1: "Web and software development for UK businesses and agencies",
+    "Outsource white-label websites and web apps to a Kerala development team. See the NOVORA UK recruitment project and request a written project scope.",
+  h1: "White-label web development for UK agencies and businesses",
   lede: "Work with a Kerala development team on white-label websites, web applications or custom software for UK clients. Agree the deliverables, review calls and handover with the people building the project.",
   audience: "UK founders and agency teams looking for a Kerala-based development partner for recruitment websites, customer portals or outsourced website delivery.",
   problem: "When outsourcing delivery, agree who talks to your client, who reviews each milestone and how the final code is handed over. We cover those points in the statement of work.",
@@ -1113,7 +1113,7 @@ export const ukLanding: LandingContent = {
     "Odoo ERP & custom CRM development tailored for UK service, healthcare, and property firms",
     "Cross-platform iOS & Android mobile app development using Flutter",
     "White-label web & software fulfillment for UK digital and marketing agencies",
-    "GDPR-compliant architecture deployed on AWS London (eu-west-2) with full IP assignment",
+    "Hosting region, access controls and source-code handover agreed in the project scope",
   ],
   costs: [
     {
@@ -1147,11 +1147,11 @@ export const ukLanding: LandingContent = {
       text: "Agree UK-hours overlap for progress calls, code reviews and staging demos before the project starts.",
     },
     {
-      title: "4. AWS London Launch & Handover",
-      text: "Deployment to UK/EU servers with full GitHub repository transfer and documentation.",
+      title: "4. Launch and Handover",
+      text: "Confirm the hosting region, deployment responsibilities and repository and documentation handover before launch.",
     },
   ],
-  ownership: "100% intellectual property and source code ownership transfers to your UK entity upon milestone completion. GDPR-compliant data processing agreements available.",
+  ownership: "Agree source-code ownership, third-party licences, data handling and post-launch support in the written scope.",
   proof: "For NOVORA Global Health, we built the UK recruitment site alongside German and global websites, with separate paths for healthcare professionals and employers.",
   related: [
     { href: "/work/novora-global-health", label: "See the NOVORA UK recruitment case study" },
@@ -1169,8 +1169,8 @@ export const ukLanding: LandingContent = {
       a: "Yes. Tell us whether your agency will handle client communication, who needs access to previews and how your team wants code and documentation handed over.",
     },
     {
-      q: "How do you ensure UK GDPR compliance?",
-      a: "We deploy databases and application servers directly to AWS London (eu-west-2) or EU regions, enforce least-privilege access, and hand over all credentials to your UK administrator upon launch.",
+      q: "Can we specify UK hosting and data protection requirements?",
+      a: "Tell us which data the site handles and any hosting or access requirements. We document the agreed technical measures and responsibilities before development; hosting location alone does not establish compliance.",
     },
     {
       q: "What hours do your developers overlap with UK business time?",

@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "SEO Services in Kerala | Digital Product Solutions",
+  title: "SEO Services in Kerala | Google Maps & Technical SEO",
   description:
-    "SEO services in Kerala for technical fixes, Google Maps and e-commerce. Use our website SEO audit checklist or request a free consultation. Plans from ₹5,000/month.",
+    "Need more enquiries from Google? Our Trivandrum team audits your website, fixes technical SEO and improves Google Maps visibility. Request a free consultation.",
   path: "/seo-services",
   absoluteTitle: true,
   keywords: [
@@ -143,9 +143,9 @@ export default function SEOServicesPage() {
           </h1>
 
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Get found for the services you sell. We fix technical issues, improve your
-            Google visibility, and track which searches bring enquiries. Work directly with our
-            Trivandrum team. Local SEO starts at <strong>₹5,000/month</strong>.
+            If your site shows up on Google but rarely brings enquiries, start with an audit. Our
+            Trivandrum team checks which pages get seen, how customers find you on Maps, and
+            whether they can reach you easily on mobile. Local SEO starts at <strong>₹5,000/month</strong>.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
