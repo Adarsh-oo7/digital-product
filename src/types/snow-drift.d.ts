@@ -15,9 +15,18 @@ type SnowDriftProps = React.DetailedHTMLProps<
     icicles?: string;
     cornices?: string;
     snowballs?: string;
+    birds?: string;
+    frost?: string;
+    lights?: string;
+    aurora?: string;
     santa?: string;
+    "santa-interval"?: string;
     "santa-reindeer"?: string | number;
     "santa-elves"?: string | number;
+    "santa-speed"?: string;
+    "santa-gifts"?: string;
+    "santa-message"?: string;
+    "santa-scale"?: string;
   },
   HTMLElement
 >;

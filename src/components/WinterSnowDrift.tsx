@@ -29,16 +29,24 @@ export default function WinterSnowDrift() {
   return (
     <div suppressHydrationWarning>
       <snow-drift
-        mode="light"
+        mode="normal"
+        controls="false"
         bury="off"
         max-floor-height="44px"
         surfaces="footer, .snow-surface"
         text-surfaces="h1"
-        controls="radial"
-        controls-position="bottom-left"
         icicles="true"
         cornices="true"
         snowballs="true"
+        birds="true"
+        frost="true"
+        lights="true"
+        santa="on"
+        santa-interval="16"
+        santa-reindeer="6"
+        santa-elves="3"
+        santa-gifts="normal"
+        santa-speed="normal"
       />
     </div>
   );
