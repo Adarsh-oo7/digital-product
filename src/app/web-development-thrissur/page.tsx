@@ -5,12 +5,13 @@ import { business, SITE_URL } from "@/lib/business";
 export const metadata = pageMetadata({
   title: "Web, E-Commerce & Software Company Thrissur & Chalakudy",
   description:
-    "Trusted web design, e-commerce & software development company in Thrissur & Chalakudy. Websites, Razorpay stores, jewellery & clinic CRM, and POS billing from ₹5,000.",
+    "Web design, e-commerce & software company in Thrissur & Chalakudy. Websites, Razorpay stores, jewellery & clinic CRM, and POS billing from ₹5,000.",
   path: "/web-development-thrissur",
   absoluteTitle: true,
   keywords: [
     "web development company in thrissur",
     "web development company in chalakudy",
+    "ecommerce web development company in thrissur",
     "ecommerce website development thrissur",
     "best web design company in thrissur",
     "website development company in thrissur",

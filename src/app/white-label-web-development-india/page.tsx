@@ -6,7 +6,7 @@ import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesSho
 export const metadata = pageMetadata({
   title: "White Label Web & App Development Agency India | NDA Partner",
   description:
-    "Confidential white-label web, Next.js, WordPress, Flutter & AI development partner in India (Kerala) for US, UK, UAE & Australian agencies. From $15/hr under strict NDA.",
+    "Confidential white-label Next.js, WordPress, Flutter & AI development partner in India (Kerala) for US, UK, UAE & Australian agencies from $15/hr.",
   path: "/white-label-web-development-india",
   absoluteTitle: true,
   // This offer has no equivalent country-specific versions.

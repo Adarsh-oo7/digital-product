@@ -3,12 +3,14 @@ import { pageMetadata } from "@/lib/seo";
 import { business, SITE_URL } from "@/lib/business";
 
 export const metadata = pageMetadata({
-  title: "Digital Marketing & AI SEO Agency Kochi | From ₹3,000/mo",
+  title: "Digital Marketing, SEO Cochin & AI SEO Agency | ₹3,000/mo",
   description:
-    "ROI-focused digital marketing, Google Ads & AI SEO agency in Kochi (Kakkanad, Edappally, Aluva & Ernakulam). Local Maps 3-Pack & lead generation from ₹3,000/mo.",
+    "ROI-focused digital marketing, SEO Cochin & Google Ads agency in Kochi (Kakkanad, Edappally & Ernakulam). Local Maps 3-Pack & AI SEO from ₹3,000/mo.",
   path: "/digital-marketing-kochi",
   absoluteTitle: true,
   keywords: [
+    "seo cochin",
+    "seo company cochin",
     "digital marketing agency in kochi",
     "digital marketing company in kochi",
     "seo company in kochi",
@@ -16,7 +18,7 @@ export const metadata = pageMetadata({
     "social media marketing agency in kochi",
     "digital marketing agency in kochi aluva",
     "online marketing agency in kochi",
-    "ai seo agency kochi",
+    "ai seo agency in kochi",
   ],
 });
 
@@ -33,7 +35,7 @@ export default function DigitalMarketingKochiPage() {
       telephone: business.telephone,
       hasMap: business.mapsPlaceIdUrl,
     },
-    areaServed: ["Kochi", "Ernakulam", "Aluva", "Kakkanad", "Edappally", "Vyttila", "Kerala"],
+    areaServed: ["Kochi", "Cochin", "Ernakulam", "Aluva", "Kakkanad", "Edappally", "Vyttila", "Kerala"],
     description:
       "Google Ads, Local Maps SEO, AI SEO (GEO), social media marketing, and WhatsApp lead automation for Kochi businesses from ₹3,000/mo.",
     offers: {
@@ -96,8 +98,8 @@ export default function DigitalMarketingKochiPage() {
             Kochi &amp; Ernakulam Growth Agency · Verified 189,800+ GSC Impressions
           </span>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Digital Marketing &amp;{" "}
-            <span className="text-emerald-600">AI SEO Agency in Kochi</span>
+            Digital Marketing,{" "}
+            <span className="text-emerald-600">SEO Cochin &amp; AI SEO Agency</span>
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Stop paying Kochi marketing agencies for vanity likes. Digital Product Solutions pairs{" "}

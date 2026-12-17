@@ -36,7 +36,7 @@ const services = [
     title: 'SEO Optimization',
     description: 'Improve your online visibility and attract more customers to your website. We use data-driven strategies to boost your search engine rankings and increase organic traffic.',
     icon: Search,
-    link: '/seo-services-kerala',
+    link: '/seo-services',
   },
   {
     title: 'Mobile App Development',
@@ -54,7 +54,7 @@ const services = [
     title: 'AI Solutions & Chatbots',
     description: 'Intelligent AI agents, customer support chatbots, and machine learning automations tailored to reduce business operational hours.',
     icon: Bot,
-    link: '/ai-services',
+    link: '/ai-powered-solutions',
   },
   {
     title: 'Kerala Industry CRM Software',

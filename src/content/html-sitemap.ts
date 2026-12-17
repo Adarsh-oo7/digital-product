@@ -51,8 +51,7 @@ export const htmlSitemapGroups: { heading: string; links: { href: string; label:
     links: [
       { href: "/app-development", label: "Mobile App Development (Android & iOS)" },
       { href: "/app-development-kerala", label: "App Development Company Kerala" },
-      { href: "/ai-services", label: "AI Services & Business Integration" },
-      { href: "/ai-powered-solutions", label: "AI Powered Digital Solutions" },
+      { href: "/ai-powered-solutions", label: "AI Powered Digital Solutions & Consulting" },
       { href: "/ai-chatbot-development-kerala", label: "AI Chatbot Development for Kerala Businesses" },
       { href: "/ai-automation-for-businesses-kerala", label: "AI Business Automation Systems" },
       { href: "/ai-agent-rag-development-india", label: "AI Agent & RAG System Development India" },
@@ -75,8 +74,7 @@ export const htmlSitemapGroups: { heading: string; links: { href: string; label:
   {
     heading: "SEO & Digital Marketing",
     links: [
-      { href: "/seo-services", label: "Best SEO Company in Kerala" },
-      { href: "/seo-services-kerala", label: "SEO Services Across Kerala" },
+      { href: "/seo-services", label: "Best SEO & AI SEO Company in Kerala" },
       { href: "/local-seo-kerala", label: "Local Google Maps SEO Kerala" },
       { href: "/google-ads-management-kerala", label: "Google Ads & PPC Management Kerala" },
       { href: "/digital-marketing-trivandrum", label: "Best Digital Marketing Company Trivandrum" },

@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Digital Marketing Agency in Trivandrum | Digital Product Solutions",
+  title: "Digital Marketing Agency Trivandrum | SEO, Ads & Bots",
   description:
-    "Digital marketing for Trivandrum and Attingal businesses: local SEO, Google and Meta Ads, and lead tracking. See our work and request a marketing audit.",
+    "Digital marketing for Trivandrum & Attingal businesses: local SEO, Google & Meta Ads, WhatsApp automation from ₹3,000/mo. Request a free audit.",
   path: "/digital-marketing-trivandrum",
   absoluteTitle: true,
   keywords: [

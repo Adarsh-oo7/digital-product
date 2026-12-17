@@ -2,13 +2,19 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "SEO Services in Kerala | Google Maps & Technical SEO",
+  title: "SEO, AI SEO & AI Visibility Agency Kerala | Technical SEO",
   description:
-    "Need more enquiries from Google? Our Trivandrum team audits your website, fixes technical SEO and improves Google Maps visibility. Request a free consultation.",
+    "Best SEO, AI SEO & AI visibility agency in Kerala (Trivandrum & Kochi). Audits, Google Maps 3-Pack, Technical SEO & E-Commerce SEO from ₹5,000/month.",
   path: "/seo-services",
   absoluteTitle: true,
   keywords: [
     "best seo company in kerala",
+    "ai visibility agency kerala",
+    "ai seo company kerala",
+    "ai seo specialist kerala",
+    "ai seo expert kerala",
+    "ai seo expert in kerala",
+    "ai seo expert calicut",
     "seo company in kerala",
     "seo company kerala",
     "seo expert in kerala",
@@ -17,8 +23,6 @@ export const metadata = pageMetadata({
     "seo services in trivandrum",
     "seo company in trivandrum",
     "seo agency in trivandrum",
-    "ai seo company kerala",
-    "ai seo specialist kerala",
     "ecommerce seo expert kerala",
     "affordable seo company kerala",
     "local seo kerala",
@@ -240,7 +244,7 @@ export default function SEOServicesPage() {
         <div className="grid md:grid-cols-2 gap-10 mb-20">
           <div className="bg-white p-10 rounded-3xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
             <h2 className="text-2xl font-bold mb-6 text-gray-800">
-              AI SEO, Technical &amp; E-Commerce SEO Services
+              AI Visibility, AI SEO &amp; E-Commerce SEO Services
             </h2>
 
             <ul className="space-y-4 text-gray-600">
@@ -248,10 +252,10 @@ export default function SEOServicesPage() {
                 <span className="text-green-600 font-bold">✔</span>
                 <div>
                   <strong>
-                    AI SEO Specialist &amp; GEO (Generative Engine Optimization):
+                    AI Visibility Agency &amp; AI SEO Expert in Kerala (GEO):
                   </strong>{" "}
-                  Clear service content, consistent business information, and
-                  structured data where it fits. Inclusion in AI answers is not guaranteed.
+                  Structured JSON-LD entity graphs, llms.txt, and clean semantic service pages built
+                  for Google Search, Google AI Overviews, ChatGPT, and Perplexity discovery.
                 </div>
               </li>
               <li className="flex items-start gap-3">

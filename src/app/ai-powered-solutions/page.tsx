@@ -1,19 +1,22 @@
 import { pageMetadata } from "@/lib/seo";
+import { business, SITE_URL } from "@/lib/business";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title:
-    "AI Automation & Chatbot Development in Kerala | Digital Product Solutions",
+  title: "AI Agency & Automation Consulting Kerala | Chatbots & RAG",
   description:
-    "AI automation for Kerala businesses: website and WhatsApp chatbots, AI agents, and workflow integrations. Chatbots start at ₹12,000. Book a consultation.",
+    "Trusted AI agency in Kerala (Trivandrum & Kochi). Custom AI consulting services, WhatsApp chatbots, workflow automation & RAG agents from ₹12,000.",
   path: "/ai-powered-solutions",
   absoluteTitle: true,
   keywords: [
+    "ai agency near me",
     "ai consulting services kerala",
+    "ai automation company in kerala",
+    "ai agent development company in kochi",
+    "ai agent development company in cochin",
     "ai website development company in kerala",
     "best ai automation agency in kerala",
     "ai automation agency near me",
-    "ai agency near me",
     "best ai web developer in kerala",
     "AI chatbot development Kerala",
     "WhatsApp chatbot Kerala",
@@ -33,9 +36,43 @@ export default function AIPoweredSolutionsPage() {
     ]
   };
 
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "AI Agency, AI Consulting & Workflow Automation in Kerala",
+    provider: {
+      "@type": "LocalBusiness",
+      "@id": `${SITE_URL}/#organization`,
+      name: business.legalName,
+      url: SITE_URL,
+      telephone: business.telephone,
+      hasMap: business.mapsPlaceIdUrl,
+    },
+    areaServed: ["Thiruvananthapuram", "Kochi", "Cochin", "Kozhikode", "Thrissur", "Kerala", "India"],
+    description:
+      "AI consulting services, WhatsApp chatbots, RAG document agents, and business automation starting from ₹12,000.",
+    offers: {
+      "@type": "Offer",
+      price: "12000",
+      priceCurrency: "INR",
+    },
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: "Services", item: `${SITE_URL}/services` },
+      { "@type": "ListItem", position: 3, name: "AI Consulting & Automation", item: `${SITE_URL}/ai-powered-solutions` },
+    ],
+  };
+
   return (
     <section className="min-h-screen bg-gradient-to-b from-gray-900 via-black to-gray-950 text-white py-32 px-4">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div className="max-w-6xl mx-auto">
 
         {/* HERO */}

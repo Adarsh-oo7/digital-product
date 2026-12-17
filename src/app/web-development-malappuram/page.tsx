@@ -6,7 +6,7 @@ import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesSho
 export const metadata = pageMetadata({
   title: "Web & Software Company Malappuram, Kottakkal & Perinthalmanna",
   description:
-    "Web development, software & digital marketing company in Malappuram, Perinthalmanna, Kottakkal, Manjeri & Tirur. Websites, hospital/Ayurveda portals & POS from ₹5,000.",
+    "Web development, software & digital marketing in Malappuram, Kottakkal, Perinthalmanna & Tirur. Websites, clinic portals & POS billing from ₹5,000.",
   path: "/web-development-malappuram",
   absoluteTitle: true,
   keywords: [

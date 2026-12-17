@@ -17,6 +17,7 @@
     "@react-three/drei": "^10.4.4",
     "@react-three/fiber": "^9.2.0",
     "@tabler/icons-react": "^3.44.0",
+    "@wojcieh/snow-drift": "^2.2.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^11.17.0",

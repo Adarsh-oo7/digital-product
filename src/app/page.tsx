@@ -20,6 +20,11 @@ export const metadata = pageMetadata({
     "freelance software developer kerala",
     "freelance web developer kerala",
     "best seo company in kerala",
+    "ai visibility agency kerala",
+    "ai seo company kerala",
+    "ai agency near me",
+    "ai consulting services kerala",
+    "billing software kerala",
     "digital product development company",
   ],
 });

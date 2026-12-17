@@ -851,7 +851,7 @@ export const webDevelopmentKerala: LandingContent = {
     { href: "/freelance-web-developer-kerala", label: "Freelance web developer Kerala" },
     { href: "/software-development", label: "Software development Kerala" },
     { href: "/app-development-kerala", label: "Mobile app development Kerala" },
-    { href: "/seo-services-kerala", label: "SEO services Kerala" },
+    { href: "/seo-services", label: "SEO & AI SEO services Kerala" },
     { href: "/whatsapp-automation-kerala", label: "WhatsApp automation Kerala" },
     { href: "/work", label: "View real project case studies" },
   ],
@@ -961,7 +961,7 @@ export const aiAutomationKerala: LandingContent = {
     { href: "/whatsapp-automation-kerala", label: "WhatsApp automation in Kerala" },
     { href: "/crm-software-kerala", label: "Custom CRM software Kerala" },
     { href: "/ai-chatbot-development-kerala", label: "AI chatbot development Kerala" },
-    { href: "/ai-services", label: "AI & machine learning services" },
+    { href: "/ai-powered-solutions", label: "AI consulting & automation services" },
     { href: "/software-development", label: "Custom software development" },
     { href: "/contact", label: "Request a custom AI demo" },
   ],
@@ -1314,9 +1314,9 @@ export const gccLanding: LandingContent = {
 
 export const posBillingSoftwareKerala: LandingContent = {
   path: "/pos-billing-software-kerala",
-  metaTitle: "POS & GST Billing Software in Kerala | Retail, Hotel & Supermarket",
+  metaTitle: "Billing Software Kerala & POS System | Retail, Hotel & GST",
   metaDescription:
-    "Custom POS software & GST billing software in Kerala for supermarkets, restaurants, hotels, pharmacies & retail shops. Barcode, KOT, stock & WhatsApp bills from ₹15,000.",
+    "Best billing software & POS software in Kerala for retail, supermarkets, restaurants & pharmacies. Barcode, KOT & GST billing from ₹12,000 with full ownership.",
   h1: "POS & GST Billing Software in Kerala — Built for Retail, Restaurants & Supermarkets",
   lede: "Digital Product Solutions engineers fast, cloud-synced and offline-ready Point of Sale (POS), GST billing, barcode inventory, and hotel KOT billing software for retail stores, supermarkets, restaurants, cafes, textiles, and wholesale distributors across Trivandrum, Kochi, Kozhikode, and all of Kerala.",
   audience: "Supermarkets, hypermarkets, restaurants, hotels, bakeries, pharmacies, hardware stores, textile showrooms, and wholesale traders in Kerala who want fast billing without annual per-counter license lock-in.",

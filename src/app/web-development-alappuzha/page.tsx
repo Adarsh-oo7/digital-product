@@ -6,7 +6,7 @@ import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesSho
 export const metadata = pageMetadata({
   title: "Web Development Company Alappuzha | Resorts, Houseboats & SEO",
   description:
-    "Web design, software & SEO company in Alappuzha (Allepey), Cherthala, Kayamkulam & Chengannur. Direct-booking houseboat/resort websites, e-commerce & POS from ₹5,000.",
+    "Web design, software & SEO company in Alappuzha, Cherthala & Kayamkulam. Direct-booking houseboat/resort websites, e-commerce & POS from ₹5,000.",
   path: "/web-development-alappuzha",
   absoluteTitle: true,
   keywords: [

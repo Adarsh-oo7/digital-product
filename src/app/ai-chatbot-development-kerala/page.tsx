@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata = pageMetadata({
   title: "AI Chatbot Development in Kerala | WhatsApp Chatbot",
-  description: "AI chatbot development for Kerala businesses — hospitals, hotels, restaurants, retail. WhatsApp chatbots, website chatbots & appointment booking bots. Based in Trivandrum. Starting ₹12,000.",
+  description: "Custom AI chatbot & WhatsApp automation in Kerala for clinics, hotels & retail. Appointment booking & lead qualification bots starting at ₹12,000.",
   path: "/ai-chatbot-development-kerala",
   keywords: "AI chatbot development Kerala, WhatsApp chatbot Kerala, chatbot for hospital Kerala, chatbot for restaurant Kerala, AI chatbot Trivandrum, chatbot development India",
 });

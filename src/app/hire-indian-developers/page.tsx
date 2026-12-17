@@ -6,7 +6,7 @@ import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesSho
 export const metadata = pageMetadata({
   title: "Hire Indian Developers (Kerala) | UK, Australia, UAE & US",
   description:
-    "Hire dedicated Indian developers from our registered Kerala engineering agency. Senior Next.js, Flutter, Python, Django & Odoo engineers from $15/hr or $1,800/mo under NDA.",
+    "Hire dedicated Indian developers from our registered Kerala agency. Senior Next.js, Flutter, Python, Django & Odoo engineers from $15/hr under NDA.",
   path: "/hire-indian-developers",
   absoluteTitle: true,
   // This offer has no equivalent country-specific versions.

@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Script from "next/script";
 import ChatbotAndSocialButtons from "@/components/ChatbotAndSocialButtons";
 import ClientCursor from "@/components/ClientCursor";
+import WinterSnowDrift from "@/components/WinterSnowDrift";
 import { business, postalAddressSchema, geoSchema, SITE_URL } from "@/lib/business";
 import type { Metadata, Viewport } from "next";
 
@@ -292,6 +293,7 @@ export default function RootLayout({
       >
         <Navbar />
         <ClientCursor />
+        <WinterSnowDrift />
 
         <main className="flex-grow">{children}</main>
         <Footer />
