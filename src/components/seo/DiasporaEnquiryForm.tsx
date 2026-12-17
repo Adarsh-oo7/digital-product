@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { track } from "@/lib/analytics";
-import { SITE_URL, business } from "@/lib/business";
+import { business } from "@/lib/business";
+import { confirmEnquiry, enquiryServices } from "@/lib/enquiry";
 
 const budgets = [
   "Below ₹35,000",
@@ -28,20 +29,50 @@ export default function DiasporaEnquiryForm({
 }) {
   const [started, setStarted] = useState(false);
   const [sent, setSent] = useState(false);
-  const next = `${SITE_URL}${path}?sent=1`;
-
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    setSent(params.get("sent") === "1");
-  }, []);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState("");
+  const inFlight = useRef(false);
+  async function submit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    if (inFlight.current || !form.reportValidity()) return;
+    const body = new FormData(form);
+    for (const key of ["name", "business_name", "country", "business_type", "contact_detail", "problem"]) {
+      const value = String(body.get(key) ?? "").trim();
+      if (!value) {
+        setError("Please complete the required fields.");
+        return;
+      }
+      body.set(key, value);
+    }
+    const detail = String(body.get("contact_detail"));
+    if (body.get("contact_method") === "Email" ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(detail) : !/^\+?[0-9 ()-]{7,24}$/.test(detail) || detail.replace(/\D/g, "").length < 7) {
+      setError("Enter a valid email address or a phone number with your country code for the contact method you selected.");
+      return;
+    }
+    if (body.get("_honey")) return;
+    inFlight.current = true;
+    setSubmitting(true);
+    setError("");
+    try {
+      await confirmEnquiry(form.action, body);
+      track("submit_consultation_form", { page: path });
+      setSent(true);
+    } catch {
+      setError("We couldn’t confirm receipt. You can retry or email hello@digitalproductsolutions.in.");
+    } finally {
+      inFlight.current = false;
+      setSubmitting(false);
+    }
+  }
 
   if (sent) {
     return (
       <section id="consultation" className="mt-16 rounded-3xl border border-green-100 bg-green-50 p-8 md:p-10">
-        <p className="text-sm font-semibold uppercase tracking-wide text-green-700">Thank you</p>
-        <h2 className="mt-2 text-3xl font-bold text-gray-900">Your estimate request is in</h2>
+        <p role="status" className="text-sm font-semibold uppercase tracking-wide text-green-700">Enquiry accepted</p>
+        <h2 className="mt-2 text-3xl font-bold text-gray-900">Estimate request accepted</h2>
         <p className="mt-4 max-w-2xl leading-relaxed text-gray-700">
-          We received the form. The Kerala team reads it on Monday to Saturday and replies to the email or WhatsApp number you entered, usually within 24–48 hours. Your details are not published on this page.
+          Our form service accepted your request. If you need to add details, email or message the Kerala team directly.
         </p>
         <ol className="mt-6 space-y-3 text-gray-700">
           <li>1. Check the inbox you typed, including spam, for the reply.</li>
@@ -50,12 +81,13 @@ export default function DiasporaEnquiryForm({
         </ol>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="mailto:hello@digitalproductsolutions.in" className="rounded-xl bg-gray-900 px-5 py-3 font-semibold text-white">
-            Email hello@digitalproductsolutions.in
+            Open email draft
           </a>
           <a href={`https://wa.me/${business.whatsapp}`} className="rounded-xl border border-gray-300 bg-white px-5 py-3 font-semibold text-gray-900">
-            WhatsApp the team
+            Open WhatsApp chat
           </a>
         </div>
+        <p className="mt-3 text-sm text-gray-600">Email and WhatsApp open a draft or chat; send it yourself.</p>
       </section>
     );
   }
@@ -67,7 +99,7 @@ export default function DiasporaEnquiryForm({
         Tell us the country, the service and a budget range. The written estimate confirms the price. You can also email hello@digitalproductsolutions.in directly. The form itself still goes to the existing enquiry inbox.
       </p>
       <form
-        action={`https://formsubmit.co/${business.emailLeads}`}
+        action={`https://formsubmit.co/ajax/${business.emailLeads}`}
         method="POST"
         className="mt-6 grid gap-4 md:grid-cols-2"
         onFocus={() => {
@@ -76,12 +108,12 @@ export default function DiasporaEnquiryForm({
             track("form_start", { page: path });
           }
         }}
-        onSubmit={() => track(countries ? "consultation_form_attempt" : "submit_consultation_form", { page: path })}
+        onSubmit={submit}
       >
         <input type="hidden" name="_captcha" value="false" />
         <input type="hidden" name="_template" value="table" />
         <input type="hidden" name="_subject" value={`Diaspora enquiry: ${pageTitle}`} />
-        <input type="hidden" name="_next" value={next} />
+        <input type="text" name="_honey" hidden tabIndex={-1} autoComplete="off" aria-hidden="true" />
         <input type="hidden" name="landing_page" value={path} />
         <Field label="Name" name="name" required />
         <Field label="Business name" name="business_name" required />
@@ -89,7 +121,7 @@ export default function DiasporaEnquiryForm({
           <label className="block text-sm font-medium text-gray-800">
             Country
             <select name="country" required defaultValue={countries.length === 1 ? countries[0] : ""} className="mt-1 w-full rounded-xl border border-gray-200 px-3 py-2">
-              {countries.length > 1 && <option value="" disabled>Select a Gulf country</option>}
+              {countries.length > 1 && <option value="" disabled>Select a country</option>}
               {countries.map((country) => <option key={country} value={country}>{country}</option>)}
               <option value="Other">Other</option>
             </select>
@@ -107,16 +139,7 @@ export default function DiasporaEnquiryForm({
         <label className="block text-sm font-medium text-gray-800">
           Required service
           <select name="service" required className="mt-1 w-full rounded-xl border border-gray-200 px-3 py-2" defaultValue={service}>
-            <option value="website">Business website</option>
-            <option value="ecommerce">E-commerce website</option>
-            <option value="software">Custom software</option>
-            <option value="crm">CRM and lead management</option>
-            <option value="app">Mobile application</option>
-            <option value="booking">Booking or ordering system</option>
-            <option value="whatsapp">WhatsApp automation</option>
-            <option value="seo">SEO</option>
-            <option value="analytics">Analytics or reporting</option>
-            <option value="maintenance">Maintenance</option>
+            {Object.entries(enquiryServices).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
           </select>
         </label>
         <Field label="Current website URL, if you have one" name="website_url" type="url" />
@@ -137,7 +160,7 @@ export default function DiasporaEnquiryForm({
             <option>Phone</option>
           </select>
         </label>
-        <Field label="WhatsApp number or email" name="contact_detail" required />
+        <Field label="Email address or phone number with country code" name="contact_detail" required />
         <label className="block text-sm font-medium text-gray-800 md:col-span-2">
           Main business problem
           <textarea name="problem" required rows={4} className="mt-1 w-full rounded-xl border border-gray-200 px-3 py-2" />
@@ -149,8 +172,9 @@ export default function DiasporaEnquiryForm({
             <Link href="/privacy-policy" className="text-blue-600 hover:underline">privacy policy</Link>.
           </span>
         </label>
-        <button type="submit" className="rounded-xl bg-gray-900 px-6 py-3 font-semibold text-white md:col-span-2 md:w-fit">
-          Request exact estimate
+        {error && <p role="alert" className="text-sm font-semibold text-red-700 md:col-span-2">{error}</p>}
+        <button type="submit" disabled={submitting} aria-busy={submitting} className="rounded-xl bg-gray-900 px-6 py-3 font-semibold text-white md:col-span-2 md:w-fit">
+          {submitting ? "Sending…" : "Request estimate"}
         </button>
       </form>
     </section>

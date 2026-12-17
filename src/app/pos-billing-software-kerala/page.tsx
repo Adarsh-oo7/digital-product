@@ -2,15 +2,52 @@ import LandingPage from "@/components/seo/LandingPage";
 import { posBillingSoftwareKerala } from "@/content/landings";
 import { pageMetadata } from "@/lib/seo";
 
+const content: typeof posBillingSoftwareKerala = {
+  ...posBillingSoftwareKerala,
+  metaTitle: "Billing Software Kerala & GST POS | Retail & Restaurants",
+  metaDescription: "GST billing software for retail shops, supermarkets and restaurants in Kerala. See sample bills, setup scope, barcode scanners and book a demo.",
+  h1: "Billing Software & GST POS in Kerala",
+  lede: "Plan GST billing software for retail shops, supermarkets or restaurants around your counters, stock and equipment. Share your sample bill format, barcode scanner and printer model so we can show a working walkthrough and setup scope before quoting.",
+  audience: "Retail shops and supermarkets comparing GST billing software in Kerala, and restaurants that need kitchen order tickets (KOT) and table-wise billing.",
+  problem: "Retail teams need stock and payments to match what the counter billed. Restaurant teams need an order to reach the kitchen before the bill is closed. Test those two workflows separately rather than buying a list of features.",
+  deliverables: [
+    "Retail: scan an item, confirm taxes and discounts, print a receipt, then reconcile returns and stock.",
+    "Restaurant: enter a table or takeaway order, send a kitchen order ticket, close the bill and review the shift totals.",
+    "Confirm printer and scanner compatibility, tax fields and export format using sample items before launch.",
+    "Scope offline operation, extra counters, multi-branch stock and third-party integrations separately.",
+  ],
+  costs: [{ title: "Request a scoped estimate", text: "Pricing depends on counters, equipment, existing catalogue data and integrations. Ask us to separate setup, equipment and any ongoing costs." }],
+  process: [
+    { title: "1. Bring an example", text: "Share a sample receipt or kitchen ticket, your current hardware models and your most common sale or return." },
+    { title: "2. Walk through a counter shift", text: "Review the item lookup, bill, payment and stock update with sample data before finalising scope." },
+    { title: "3. Confirm rollout", text: "Agree which counters and printers are included, who updates the catalogue, and what training and support are in scope." },
+  ],
+  ownership: "Confirm data exports, backups and responsibility for the system before approving the build.",
+  proof: "Ask for a walkthrough with sample data. It illustrates the proposed workflow, not a promise that every integration is already live.",
+  related: [
+    { href: "/book?service=software", label: "Book a POS & Billing Demo" },
+    { href: "/contact?service=software#enquiry", label: "Request a Scoped Billing Estimate" },
+    { href: "/restaurant-website-online-ordering-kerala", label: "Restaurant menus and online ordering" },
+    { href: "/odoo-erp-development-kerala", label: "Odoo ERP and inventory development" },
+    { href: "/ecommerce-website-development-kerala", label: "Online store development" },
+  ],
+  faqs: [
+    { q: "Can I keep my existing thermal printer and scanner?", a: "Send the model numbers and how they connect. We will confirm compatibility rather than assume every printer or scanner is supported." },
+    { q: "What is the difference between restaurant KOT and retail billing?", a: "A kitchen order ticket tells the kitchen what to prepare, before checkout. Retail billing starts with product lookup or scanning and ties the sale to stock." },
+    { q: "Can I use the POS if the internet goes down?", a: "Tell us which functions must keep working offline. Confirm the offline workflow and what happens after reconnection during scoping." },
+  ],
+};
+
 export const metadata = pageMetadata({
-  title: posBillingSoftwareKerala.metaTitle,
-  description: posBillingSoftwareKerala.metaDescription,
-  path: posBillingSoftwareKerala.path,
+  title: content.metaTitle,
+  description: content.metaDescription,
+  path: content.path,
   absoluteTitle: true,
   keywords: [
-    "pos software kerala",
     "billing software kerala",
     "billing software in kerala",
+    "gst billing software for retail shops kerala",
+    "pos software kerala",
     "hotel billing machine in kerala",
     "restaurant billing software kerala",
     "supermarket billing software kerala",
@@ -21,6 +58,6 @@ export const metadata = pageMetadata({
 });
 
 export default function Page() {
-  return <LandingPage content={posBillingSoftwareKerala} />;
+  return <LandingPage content={content} />;
 }
 

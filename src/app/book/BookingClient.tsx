@@ -1,11 +1,13 @@
 "use client"
 
 import type React from "react"
-import { useState } from "react"
+import { useRef, useState } from "react"
 import { motion } from "framer-motion"
 import { Calendar, Clock, User, Mail, Phone, MessageSquare } from "lucide-react"
 import ParticleNetwork from "@/components/ParticleNetwork"
 import { track } from "@/lib/analytics"
+import { business } from "@/lib/business"
+import { confirmEnquiry } from "@/lib/enquiry"
 
 const services = [
   { id: "web-dev", name: "Web Development" },
@@ -26,6 +28,9 @@ export default function BookingClient() {
   })
 
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState("")
+  const inFlight = useRef(false)
   const [open, setOpen] = useState<number | null>(null);
   const [bookStarted, setBookStarted] = useState(false);
 
@@ -77,37 +82,35 @@ export default function BookingClient() {
 
   const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    const form = e.target as HTMLFormElement
-
-    try {
-      const formDataObj = new FormData(form)
-      const response = await fetch(form.action, {
-        method: "POST",
-        body: formDataObj,
-      })
-
-      if (response.ok) {
-        track("booking_submit", { form: "book" })
-        setIsSubmitted(true)
-        setFormData({
-          name: "",
-          email: "",
-          phone: "",
-          date: "",
-          time: "",
-          message: "",
-          service: "",
-        })
-        form.reset()
-      } else {
-        console.error("Form submission failed")
-        alert("Form submission failed. Please try again.")
-        setIsSubmitted(false)
+    const form = e.currentTarget
+    if (inFlight.current || !form.reportValidity()) return
+    const fields = new FormData(form)
+    for (const key of ["name", "email", "phone", "date", "time", "service"]) {
+      const value = String(fields.get(key) ?? "").trim()
+      if (!value) {
+        setSubmitError("Please complete the required booking fields.")
+        return
       }
-    } catch (error) {
-      console.error("Error submitting the form:", error)
-      alert("An error occurred. Please check your network connection and try again.")
-      setIsSubmitted(false)
+      fields.set(key, value)
+    }
+    const phone = String(fields.get("phone"))
+    if (!/^\+?[0-9 ()-]{7,24}$/.test(phone) || phone.replace(/\D/g, "").length < 7) {
+      setSubmitError("Enter a valid phone number, including your country code if outside India.")
+      return
+    }
+    if (fields.get("_honey")) return
+    inFlight.current = true
+    setIsSubmitting(true)
+    setSubmitError("")
+    try {
+      await confirmEnquiry(form.action, fields)
+      track("booking_submit", { form: "book" })
+      setIsSubmitted(true)
+    } catch {
+      setSubmitError("We couldn’t confirm receipt. Please retry or email hello@digitalproductsolutions.in.")
+    } finally {
+      inFlight.current = false
+      setIsSubmitting(false)
     }
   }
 
@@ -143,14 +146,15 @@ export default function BookingClient() {
           <div className=" p-8 bg-gradient-to-br from-blue-200 to-purple-200 backdrop-blur-lg">
             {isSubmitted ? (
               <motion.div
+                role="status"
                 className="text-center"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8 }}
               >
-                <h2 className="text-2xl font-bold mb-4 text-gray-800">Thank You!</h2>
+                <h2 className="text-2xl font-bold mb-4 text-gray-800">Booking request accepted</h2>
                 <p className="text-gray-600">
-                  Your booking request has been successfully sent. Our Kerala team will confirm your appointment within 24–48 hours via email or phone. Check your inbox (and spam folder) for our confirmation to begin your digital transformation.
+                  Our form service accepted your request. Your appointment is not booked until the team confirms the time separately.
                 </p>
               </motion.div>
             ) : (
@@ -165,7 +169,7 @@ export default function BookingClient() {
                   Book a Consultation with Digital Product Solutions
                 </motion.h1>
                 <form
-                  action="https://formsubmit.co/digitalproductkerala@gmail.com"
+                  action={`https://formsubmit.co/ajax/${business.emailLeads}`}
                   method="POST"
                   onSubmit={handleFormSubmit}
                   onFocusCapture={markBookStart}
@@ -346,7 +350,8 @@ export default function BookingClient() {
                   </motion.div>
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="_template" value="table" />
-                  <input type="hidden" name="_honeypot" value="" />
+                  <input type="text" name="_honey" hidden tabIndex={-1} autoComplete="off" aria-hidden="true" />
+                  {submitError && <p role="alert" className="text-sm font-semibold text-red-800">{submitError}</p>}
                   <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -356,8 +361,10 @@ export default function BookingClient() {
                       type="submit"
                       className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition-colors duration-300"
                       aria-label="Submit booking form"
+                      aria-busy={isSubmitting}
+                      disabled={isSubmitting}
                     >
-                      Book Now
+                      {isSubmitting ? "Sending…" : "Request a booking"}
                     </button>
                   </motion.div>
                 </form>

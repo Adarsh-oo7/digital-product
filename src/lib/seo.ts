@@ -44,7 +44,7 @@ export function pageMetadata({
     ...(keywords ? { keywords } : {}),
     alternates: {
       canonical,
-      languages: languages ?? { "en-IN": canonical, "x-default": canonical },
+      ...(languages && Object.keys(languages).length > 0 ? { languages } : {}),
     },
     robots: noindex
       ? {

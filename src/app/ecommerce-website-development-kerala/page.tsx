@@ -4,8 +4,8 @@ import CtaBand from "@/components/seo/CtaBand";
 import WorkStoriesBand from "@/components/seo/WorkStoriesBand";
 
 export const metadata = pageMetadata({
-  title: "E-commerce Website Development in Kerala | Online Store",
-  description: "E-commerce website development for Kerala businesses. Online stores with payment gateway, inventory and WhatsApp order notifications. Published range ₹35,000–₹70,000+.",
+  title: "E-commerce Website Development Kerala | Online Stores",
+  description: "Plan an online store for your Kerala business. Scope catalogue size, checkout, payments, delivery, stock updates and store handover before getting a quote.",
   path: "/ecommerce-website-development-kerala",
   keywords: "ecommerce website development Kerala, online store Kerala, e-commerce Trivandrum, shopping website Kerala, sell online Kerala",
 });
@@ -19,12 +19,12 @@ export default function Page() {
             E-commerce Website Development in Kerala
           </span>
           <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            E-commerce Website Development in Kerala — <span className="text-orange-600">Sell Online</span>
+            E-commerce Website Development in <span className="text-orange-600">Kerala</span>
           </h1>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">We build e-commerce websites for Kerala businesses — fashion, food, Ayurveda products, handicrafts, grocery and more. Payment gateway integration, inventory management and WhatsApp order notifications. Published package range: ₹35,000–₹70,000+.</p>
+          <p className="text-lg text-gray-600 max-w-3xl mx-auto">Tell us what you sell, how many products and variants you will launch with, and where you deliver. We’ll scope the store around your checkout, payment account, stock updates and how you handle returns.</p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
-            <Link href="/contact" className="bg-orange-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-orange-700 transition shadow-lg">
-              Get Free Consultation
+            <Link href="/contact?service=ecommerce#enquiry" className="bg-orange-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-orange-700 transition shadow-lg">
+              Get an Online Store Estimate
             </Link>
             <Link href="https://wa.me/919400355185" target="_blank" rel="noopener noreferrer" className="border border-gray-300 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
               WhatsApp Us
@@ -34,17 +34,17 @@ export default function Page() {
 
         <div className="grid md:grid-cols-2 gap-10 mb-20">
           <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
-            <h2 className="text-2xl font-bold mb-6 text-gray-800">What We Offer</h2>
+            <h2 className="text-2xl font-bold mb-6 text-gray-800">What to Scope Before Launch</h2>
             <ul className="space-y-4 text-gray-600">
-              {["Custom Strategy for Kerala Market", "Transparent Monthly Reporting", "Direct Communication with Developer", "Fast Delivery — 7 Days Average", "Serving 20+ Kerala Businesses", "No Hidden Fees — Clear Pricing"].map((item, i) => (
+              {["Catalogue size, product variants and who provides photos", "Checkout, supported payment methods and a test order", "Local delivery, pickup, shipping regions and returns", "Stock updates, order alerts and staff access"].map((item, i) => (
                 <li key={i} className="flex items-start gap-3"><span className="text-orange-600 font-bold">✔</span>{item}</li>
               ))}
             </ul>
           </div>
           <div className="bg-white p-10 rounded-3xl shadow-lg border border-gray-100">
-            <h2 className="text-2xl font-bold mb-6 text-gray-800">Why Choose Digital Product Solutions</h2>
+            <h2 className="text-2xl font-bold mb-6 text-gray-800">What to Confirm at Handover</h2>
             <ul className="space-y-4 text-gray-600">
-              {["Based in Trivandrum, Kerala", "Understanding of Kerala Business Markets", "Results-Focused Approach", "Integrated Services (SEO + Ads + Web)", "AI & Automation Specialists", "20+ Kerala Businesses Served"].map((item, i) => (
+              {["Which accounts are in your business’s name: domain, hosting and payment gateway", "Product and order exports, backup responsibilities and admin access", "Which setup charges, platform renewals and payment fees are separate", "Who maintains products, delivery settings and site updates after launch"].map((item, i) => (
                 <li key={i} className="flex items-start gap-3"><span className="text-green-500 font-bold">✔</span>{item}</li>
               ))}
             </ul>
@@ -58,7 +58,7 @@ export default function Page() {
               { href: "/ecommerce-website-cost-kerala", icon: "₹", title: "E-commerce cost in Kerala", desc: "One-time, gateway and running costs" },
               { href: "/affordable-ecommerce-website-kerala", icon: "🛒", title: "Affordable online stores", desc: "What a smaller catalogue build includes" },
               { href: "/restaurant-website-online-ordering-kerala", icon: "🍽️", title: "Restaurant websites", desc: "Menus, WhatsApp orders, locations" },
-              { href: "/contact", icon: "📞", title: "Get a project estimate", desc: "Talk to the Kerala team" },
+              { href: "/contact?service=ecommerce#enquiry", icon: "📞", title: "Get a project estimate", desc: "Bring your catalogue size, sales regions and payment needs" },
             ].map((item, i) => (
               <Link key={i} href={item.href} className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 hover:border-orange-400 transition group">
                 <span className="text-orange-600 font-bold text-lg">{item.icon}</span>
@@ -71,13 +71,13 @@ export default function Page() {
         <div className="relative bg-orange-600 text-white p-14 rounded-3xl text-center overflow-hidden">
           <h2 className="text-4xl font-bold mb-4">Published range ₹35,000–₹70,000+</h2>
           <p className="mb-8 text-orange-100 text-lg">Based in Korani, Thiruvananthapuram district · Serving Kerala · Request an estimate for your catalogue size</p>
-          <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-orange-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">
+          <Link href="/contact?service=ecommerce#enquiry" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-orange-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">
             Get a Project Estimate
           </Link>
         </div>
         <WorkStoriesBand
           slugs={["squeeze-berriez", "kerala-sellers"]}
-          heading="Kerala product sites that are live"
+          heading="Kerala e-commerce project examples"
         />
         <CtaBand whatsappText="Hi, I want an estimate for an online store" />
       </div>

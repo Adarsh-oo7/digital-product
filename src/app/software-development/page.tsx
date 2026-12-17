@@ -3,9 +3,9 @@ import Link from "next/link";
 
 export const metadata = pageMetadata({
   title:
-    "Custom Software Development Company Kerala | ERP, CRM & SaaS",
+    "Custom Software Development Kerala | CRM, ERP & Web Apps",
   description:
-    "Custom software development company in Trivandrum & Kerala. Bespoke ERP/Odoo, CRM software & SaaS web portals starting at ₹15,000 with 100% source ownership.",
+    "Plan a custom CRM, ERP integration, portal or web app with a Kerala development team. Scope staff roles, data migration, integrations and handover.",
   path: "/software-development",
   absoluteTitle: true,
   keywords: [
@@ -29,8 +29,8 @@ export default function SoftwareDevelopmentPage() {
     "mainEntity": [
       { "@type": "Question", "name": "What software development services do you offer in Kerala?", "acceptedAnswer": { "@type": "Answer", "text": "We develop custom web applications, SaaS platforms, ERP systems (including Odoo customization), admin dashboards, CRM integrations, and specialized booking systems for businesses in Kerala." } },
       { "@type": "Question", "name": "How much does custom software development cost in Kerala?", "acceptedAnswer": { "@type": "Answer", "text": "Our custom software development starts at ₹15,000 for simple web portals or custom databases. Full-scale SaaS or ERP implementation starts at ₹75,000, depending on scope and complexity." } },
-      { "@type": "Question", "name": "Do you provide software maintenance and support?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every custom software project includes 3 to 6 months of free maintenance, security updates, and bug fixes, with optional ongoing support plans." } },
-      { "@type": "Question", "name": "Can you integrate custom software with my existing tools?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We regularly connect custom business databases and portals to third-party tools like WhatsApp API, SMS gateways, payment channels (Razorpay), and Tally." } }
+      { "@type": "Question", "name": "Do you provide software maintenance and support?", "acceptedAnswer": { "@type": "Answer", "text": "We agree the support period and responsibilities before development. Ask what is included for bug fixes, hosting, dependency updates and changes after handover." } },
+      { "@type": "Question", "name": "Can you integrate custom software with my existing tools?", "acceptedAnswer": { "@type": "Answer", "text": "Share your existing tools and the data you need to exchange. We check API or export access, ownership and fees before including any integration in the estimate." } }
     ]
   };
 
@@ -54,20 +54,19 @@ export default function SoftwareDevelopmentPage() {
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Custom Software Development in <span className="text-blue-600">Trivandrum &amp; Kerala</span>
-            <br /> ERP, CRM &amp; Scalable SaaS Platforms
+            Custom Software Development in <span className="text-blue-600">Kerala</span>
           </h1>
 
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Partner with an engineering-led <strong>custom software development company in Trivandrum and Kerala</strong> (led by Software Solution Architect <Link href="/adarsh-b-s" className="text-blue-700 underline">Adarsh B S</Link>). We deliver end-to-end <strong>custom software development services in Trivandrum, Kochi, and across Kerala</strong> — including SaaS platforms, Odoo ERP, industry CRMs, and healthcare/EdTech portals starting from <strong>₹15,000</strong>.
+            If your team re-enters the same data across spreadsheets and messages, start with one workflow to fix. Our Trivandrum-based team scopes custom CRM, ERP integrations, portals and web apps around your staff roles, current tools and the data you need to keep.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link
-              href="/contact"
+              href="/contact?service=software#enquiry"
               className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg"
             >
-              Start Your Project
+              Discuss Your Software Brief
             </Link>
 
             <Link
@@ -151,8 +150,9 @@ export default function SoftwareDevelopmentPage() {
               { icon: "🏨", name: "Hotels & Resorts", desc: "Booking engines, PMS integrations, guest portals", link: "/website-development-for-hotels-resorts-kerala" },
               { icon: "🏫", name: "Schools & Education", desc: "School management systems, LMS, admission portals", link: "/school-education-management-software-kerala" },
               { icon: "🏭", name: "Manufacturing (ERP/Odoo)", desc: "Odoo ERP, inventory, production & accounting", link: "/odoo-erp-development-kerala" },
-              { icon: "🍽️", name: "Restaurants", desc: "Online ordering, QR menus, POS systems", link: "/restaurant-website-online-ordering-kerala" },
-              { icon: "🏗️", name: "Real Estate & Builders", desc: "Property listings, CRM, site visit management", link: "/real-estate-builder-website-development-kerala" },
+              { icon: "🍽️", name: "Retail & Restaurant POS", desc: "Counter billing, stock and kitchen order tickets", link: "/pos-billing-software-kerala" },
+              { icon: "🏗️", name: "Real Estate & Builders", desc: "Property enquiries, agent follow-up and site visits", link: "/real-estate-crm-lead-management-kerala" },
+              { icon: "🚗", name: "Car Showrooms", desc: "Showroom enquiries, test drives and quotes", link: "/car-dealer-crm-kerala" },
             ].map((ind, i) => (
               <Link key={i} href={ind.link} className="bg-white border border-gray-200 p-6 rounded-2xl hover:border-blue-400 hover:shadow-md transition group">
                 <div className="text-3xl mb-3">{ind.icon}</div>
@@ -205,8 +205,8 @@ export default function SoftwareDevelopmentPage() {
             {[
               { q: "What software development services do you offer in Kerala?", a: "We develop custom web applications, SaaS platforms, ERP systems (including Odoo customization), admin dashboards, CRM integrations, and specialized booking systems for businesses in Kerala." },
               { q: "How much does custom software development cost in Kerala?", a: "Our custom software development starts at ₹15,000 for simple web portals or custom databases. Full-scale SaaS or ERP implementation starts at ₹75,000, depending on scope and complexity." },
-              { q: "Do you provide software maintenance and support?", a: "Yes. Every custom software project includes 3 to 6 months of free maintenance, security updates, and bug fixes, with optional ongoing support plans." },
-              { q: "Can you integrate custom software with my existing tools?", a: "Yes. We regularly connect custom business databases and portals to third-party tools like WhatsApp API, SMS gateways, payment channels (Razorpay), and Tally." }
+              { q: "Do you provide software maintenance and support?", a: "We agree the support period and responsibilities before development. Ask what is included for bug fixes, hosting, dependency updates and changes after handover." },
+              { q: "Can you integrate custom software with my existing tools?", a: "Share your existing tools and the data you need to exchange. We check API or export access, ownership and fees before including any integration in the estimate." }
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
                 <h3 className="font-semibold text-gray-900 mb-2">{item.q}</h3>
@@ -231,7 +231,7 @@ export default function SoftwareDevelopmentPage() {
           </p>
 
           <Link
-            href="/contact"
+            href="/contact?service=software#enquiry"
             className="
     inline-flex items-center justify-center text-center
     

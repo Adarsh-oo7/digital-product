@@ -93,7 +93,7 @@ const Footer: React.FC = () => {
                 SEO & Growth
               </h3>
               <ul className="space-y-2">
-                <li><Link href="/seo-services" className="hover:text-blue-600 transition font-medium">Best SEO Company in Kerala</Link></li>
+                <li><Link href="/seo-services" className="hover:text-blue-600 transition font-medium">Technical and Local SEO</Link></li>
                 <li><Link href="/local-seo-kerala" className="hover:text-blue-600 transition">Local Google Maps SEO</Link></li>
                 <li><Link href="/google-ads-management-kerala" className="hover:text-blue-600 transition">Google Ads Agency Trivandrum</Link></li>
                 <li><Link href="/digital-marketing-trivandrum" className="hover:text-blue-600 transition">Digital Marketing Trivandrum</Link></li>

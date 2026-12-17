@@ -6,28 +6,48 @@ export default function WinterSnowDrift() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    if (typeof window === "undefined") return;
+    if (typeof window === "undefined" || window.self !== window.top) return;
     const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
     if (reduced) return;
 
     let mounted = true;
-    import("@wojcieh/snow-drift")
-      .then(() => {
-        if (mounted) setReady(true);
-      })
-      .catch(() => {
-        // Non-blocking decorative enhancement
-      });
+    let idleId: number | undefined;
+    let timerId: number | undefined;
+
+    function loadDecoration() {
+      if (!mounted || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      void import("@wojcieh/snow-drift")
+        .then(() => {
+          if (mounted && document.documentElement?.isConnected) setReady(true);
+        })
+        .catch(() => {
+          // Decoration must not affect navigation or enquiries.
+        });
+    }
+
+    function scheduleDecoration() {
+      if (typeof window.requestIdleCallback === "function") {
+        idleId = window.requestIdleCallback(loadDecoration, { timeout: 3000 });
+      } else {
+        timerId = window.setTimeout(loadDecoration, 800);
+      }
+    }
+
+    if (document.readyState === "complete") scheduleDecoration();
+    else window.addEventListener("load", scheduleDecoration, { once: true });
 
     return () => {
       mounted = false;
+      window.removeEventListener("load", scheduleDecoration);
+      if (idleId !== undefined) window.cancelIdleCallback(idleId);
+      if (timerId !== undefined) window.clearTimeout(timerId);
     };
   }, []);
 
   if (!ready) return null;
 
   return (
-    <div suppressHydrationWarning>
+    <div aria-hidden="true" suppressHydrationWarning>
       <style>{`
         snow-drift::part(dock),
         snow-drift::part(toggle),

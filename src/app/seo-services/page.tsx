@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "SEO, AI SEO & AI Visibility Agency Kerala | Technical SEO",
+  title: "SEO Company in Kerala | Technical & Local SEO | DPS",
   description:
-    "Best SEO, AI SEO & AI visibility agency in Kerala (Trivandrum & Kochi). Audits, Google Maps 3-Pack, Technical SEO & E-Commerce SEO from ₹5,000/month.",
+    "SEO services for Kerala businesses: technical audits, local search, e-commerce SEO and reporting on qualified enquiries. Request an audit from our Trivandrum team.",
   path: "/seo-services",
   absoluteTitle: true,
   keywords: [
@@ -143,7 +143,7 @@ export default function SEOServicesPage() {
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            SEO Services in <span className="text-green-600">Kerala</span>
+            SEO Services for <span className="text-green-600">Kerala Businesses</span>
           </h1>
 
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
@@ -154,10 +154,10 @@ export default function SEOServicesPage() {
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link
-              href="/contact"
+              href="/contact?service=seo#enquiry"
               className="bg-green-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-700 transition shadow-lg"
             >
-              Request a Free SEO Consultation
+              Request an SEO Audit
             </Link>
 
             <Link
@@ -183,7 +183,7 @@ export default function SEOServicesPage() {
               </ol>
               <p className="mt-5 text-sm text-gray-700">Not sure what to fix first? Share one page URL, the customers you want to reach and your main goal. No login details needed for the initial conversation.</p>
               <div className="mt-4 flex flex-wrap items-center gap-4">
-                <Link href="/contact" className="rounded-full bg-green-700 px-5 py-3 font-semibold text-white hover:bg-green-800">Discuss Your Website Audit</Link>
+                <Link href="/contact?service=seo#enquiry" className="rounded-full bg-green-700 px-5 py-3 font-semibold text-white hover:bg-green-800">Request an SEO Audit</Link>
                 <Link href="#seo-projects" className="font-semibold text-green-800 underline underline-offset-4">See real projects</Link>
               </div>
             </div>
@@ -244,7 +244,7 @@ export default function SEOServicesPage() {
         <div className="grid md:grid-cols-2 gap-10 mb-20">
           <div className="bg-white p-10 rounded-3xl shadow-lg hover:shadow-2xl transition duration-500 border border-gray-100">
             <h2 className="text-2xl font-bold mb-6 text-gray-800">
-              AI Visibility, AI SEO &amp; E-Commerce SEO Services
+              Technical, Local and E-Commerce SEO Deliverables
             </h2>
 
             <ul className="space-y-4 text-gray-600">
@@ -252,10 +252,9 @@ export default function SEOServicesPage() {
                 <span className="text-green-600 font-bold">✔</span>
                 <div>
                   <strong>
-                    AI Visibility Agency &amp; AI SEO Expert in Kerala (GEO):
+                    Content and structured data:
                   </strong>{" "}
-                  Structured JSON-LD entity graphs, llms.txt, and clean semantic service pages built
-                  for Google Search, Google AI Overviews, ChatGPT, and Perplexity discovery.
+                  Clarify service pages, connect them to relevant work, and add accurate structured data where supported. No placement in AI answers is promised.
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -271,25 +270,19 @@ export default function SEOServicesPage() {
               <li className="flex items-start gap-3">
                 <span className="text-green-600 font-bold">✔</span>
                 <div>
-                  <strong>Technical SEO:</strong> Sitemap and canonical checks, crawl and
-                  indexing diagnostics, and fixes for broken links and soft 404s.
+                  <strong>Technical SEO:</strong> Review indexing and canonical URLs, audit sitemaps and internal links, and prioritize broken links, soft 404s and slow mobile pages. We agree which fixes are included before work begins.
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-green-600 font-bold">✔</span>
                 <div>
-                  <strong>Local SEO &amp; Google Maps 3-Pack:</strong> Google
-                  Business Profile (GBP) optimization, hyper-local district
-                  landing pages (Trivandrum, Kochi, Kollam, Kozhikode, Kannur,
-                  Kottayam), and NAP citation authority.
+                  <strong>Local search:</strong> Check your Google Business Profile and business information across key directories. See our <Link href="/local-seo-kerala" className="font-semibold text-green-800 underline">local SEO and Maps service</Link>.
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-green-600 font-bold">✔</span>
                 <div>
-                  <strong>Search and enquiry reporting:</strong> Monthly search clicks,
-                  impressions and query positions, with form enquiries and bookings reported
-                  separately from call or WhatsApp button clicks.
+                  <strong>Search and enquiry reporting:</strong> Agree a baseline and compare complete reporting periods. Track clicks and indexing in Search Console, and report accepted forms or confirmed bookings separately from call and WhatsApp button taps.
                 </div>
               </li>
             </ul>
@@ -499,15 +492,14 @@ export default function SEOServicesPage() {
           </h2>
 
           <p className="mb-8 text-green-100 text-lg">
-            Technical SEO, AI Search Optimization (GEO), E-Commerce SEO, and
-            Google Business Profile growth backed by real Search Console data.
+            Send your website and the service you want more enquiries for. We’ll discuss what to check first, what we can measure, and which fixes belong in the scope.
           </p>
 
           <Link
-            href="/contact"
+            href="/contact?service=seo#enquiry"
             className="inline-flex items-center justify-center text-center w-full sm:w-auto px-6 sm:px-8 lg:px-10 py-3 sm:py-3.5 lg:py-4 text-sm sm:text-base lg:text-lg font-semibold rounded-full bg-white text-blue-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300"
           >
-            Request a Free SEO Consultation
+            Request an SEO Audit
           </Link>
         </div>
       </div>

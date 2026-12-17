@@ -41,10 +41,7 @@ export const metadata: Metadata = {
     "Digital Product Solutions",
     "Freelance Software Developer Kerala",
   ],
-  alternates: {
-    canonical: SITE_URL,
-    languages: { "en-IN": SITE_URL, "x-default": SITE_URL },
-  },
+  alternates: { canonical: SITE_URL },
   robots: {
     index: true,
     follow: true,
@@ -133,7 +130,7 @@ const rootSchema = {
         availableLanguage: ["English", "Malayalam", "Hindi"],
       },
       potentialAction: {
-        "@type": "ReserveAction",
+        "@type": "CommunicateAction",
         target: {
           "@type": "EntryPoint",
           urlTemplate: `${SITE_URL}/book`,
@@ -143,10 +140,7 @@ const rootSchema = {
             "http://schema.org/MobileWebPlatform",
           ],
         },
-        result: {
-          "@type": "Reservation",
-          name: "Book Consultation Appointment",
-        },
+        name: "Request a consultation",
       },
       areaServed: [
         "Thiruvananthapuram",
@@ -256,7 +250,7 @@ export default function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "if(location.protocol==='http:')location.replace('https://'+location.host+location.pathname+location.search+location.hash);",
+              "if(location.protocol==='http:'&&(location.hostname==='www.digitalproductsolutions.in'||location.hostname==='digitalproductsolutions.in'))location.replace('https://'+location.host+location.pathname+location.search+location.hash);",
           }}
         />
         <meta charSet="UTF-8" />

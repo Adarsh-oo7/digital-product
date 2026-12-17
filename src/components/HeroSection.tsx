@@ -98,7 +98,7 @@ export default function WhiteHero() {
                text-sm sm:text-base md:text-lg lg:text-lg
                max-w-3xl mx-auto leading-relaxed px-2 sm:px-0"
                 >
-                    We are your end-to-end technology partner. From custom web and mobile apps to technical SEO, WhatsApp bots, and AI automation, <strong>Digital Product Solutions</strong> builds the exact tools your Kerala business needs to eliminate manual work and generate sales. Based in Trivandrum, with <strong>70+ completed client projects</strong>. Live in 7 days.
+                    We are your end-to-end technology partner. From custom web and mobile apps to technical SEO, WhatsApp bots, and AI automation, <strong>Digital Product Solutions</strong> builds the exact tools your Kerala business needs to eliminate manual work and generate sales. Based in Trivandrum, with <strong>70+ completed client projects</strong>. Get a written scope and timeline before we start.
                 </p>
 
                 {/* CTA */}

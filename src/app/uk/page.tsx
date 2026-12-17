@@ -1,35 +1,29 @@
+import Link from "next/link";
 import LandingPage from "@/components/seo/LandingPage";
-import InternationalCompetitorMatrix from "@/components/seo/InternationalCompetitorMatrix";
-import OverseasCaseStudiesShowcase from "@/components/seo/OverseasCaseStudiesShowcase";
-import { ukLanding } from "@/content/landings";
+import { uk as content, internationalContact } from "@/content/internationalRoutes";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: ukLanding.metaTitle,
-  description: ukLanding.metaDescription,
-  path: ukLanding.path,
+  title: content.metaTitle,
+  description: content.metaDescription,
+  path: content.path,
   absoluteTitle: true,
-  languages: {},
   locale: "en_GB",
-  keywords: [
-    "outsource software development to India UK",
-    "offshore software development UK",
-    "Odoo implementation partner UK",
-    "Flutter developer UK hire",
-    "Next.js developer UK",
-    "hire dedicated software developers India",
-    "WhatsApp business API integration UK",
-    "LLM integration services UK",
-    "best software development companies India for UK",
-  ],
 });
 
 export default function Page() {
   return (
-    <LandingPage content={ukLanding}>
-      <OverseasCaseStudiesShowcase regionLabel="London, Manchester & UK Clients" />
-      <InternationalCompetitorMatrix region="uk" />
+    <LandingPage content={content}>
+      <section aria-labelledby="uk-estimate" className="mb-10 rounded-2xl border border-blue-100 bg-blue-50 p-5 sm:p-8">
+        <h2 id="uk-estimate" className="text-xl font-bold text-slate-900">Send an agency partnership brief</h2>
+        <p className="mt-2 leading-relaxed text-slate-700">Include the client project type, assets you already have, stack, launch date and who will own the repository. Share a non-confidential summary first.</p>
+        <Link href={internationalContact.uk} className="mt-4 inline-block rounded-lg bg-blue-700 px-4 py-3 font-semibold !text-white hover:bg-blue-800">Request an agency partnership estimate</Link>
+      </section>
+      <section aria-labelledby="uk-website-proof" className="mb-10 rounded-xl border border-gray-200 p-5 sm:p-6">
+        <h2 id="uk-website-proof" className="text-xl font-bold text-gray-900">Relevant UK work</h2>
+        <p className="mt-2 leading-relaxed text-gray-600">We built recruitment websites for NOVORA Global Health, including a UK site. See an example of delivering separate websites to a shared brand and a consistent enquiry path across markets.</p>
+        <Link href="/work/novora-global-health" className="mt-4 inline-block font-semibold text-blue-700 hover:underline">Read the NOVORA Global Health case study</Link>
+      </section>
     </LandingPage>
   );
 }
-

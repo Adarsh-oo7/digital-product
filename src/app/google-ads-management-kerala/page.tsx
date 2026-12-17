@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Google Ads & PPC Agency in Trivandrum & Kerala | DPS",
+  title: "Google Ads Management in Kerala | Search & PPC | DPS",
   description:
-    "ROI-tracked Google Ads & PPC agency in Trivandrum & Kerala. Direct Google Ads expert managing Search, Performance Max & YouTube campaigns from ₹5,000/mo.",
+    "Google Ads management for Kerala businesses: Search campaigns, landing-page checks and enquiry reporting. Management fees and Google ad spend are separate.",
   path: "/google-ads-management-kerala",
   absoluteTitle: true,
   keywords: [
@@ -27,35 +27,20 @@ export const metadata = pageMetadata({
 });
 
 export default function GoogleAdsManagementKeralaPage() {
+  const faqs = [
+    { q: "How much does Google Ads management cost in Kerala?", a: "Starter Search management is ₹5,000 per month. The management fee is separate from ad spend, which is paid to Google through your own Google Ads account. Before approving a campaign, check what is included, taxes, and any landing-page or setup costs." },
+    { q: "What do you measure as a lead?", a: "We agree what a qualified enquiry looks like. Reports distinguish accepted forms and eligible tracked calls from clicks on call or WhatsApp buttons. Your team can confirm which enquiries were relevant; we do not send sensitive enquiry details to ad platforms." },
+    { q: "Can you guarantee leads or a cost per lead?", a: "No. Search demand, location, budget, landing-page performance and how quickly your team responds all matter. We agree a test budget and review what the first results support before recommending expansion." },
+    { q: "Who owns the Google Ads account?", a: "You keep ownership and control of your account and billing. We agree access, spending limits, reporting and next steps with you before launch." },
+  ];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "How much does Google Ads management cost in Kerala and Trivandrum?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Our Google Ads management fee in Kerala and Trivandrum starts at ₹5,000/month for starter Search campaigns and ₹10,000/month for multi-campaign Search, Performance Max, and YouTube lead generation (ad spend is paid directly to your own Google Ads account with 100% transparency).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Why choose Digital Product Solutions as your Google Ads agency in Trivandrum & Kerala?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Unlike agencies that send paid clicks to slow homepage brochures, our engineering team builds sub-second Next.js landing pages with server-side conversion tracking (GA4 + GTM + WhatsApp click events) so every rupee of Google advertisement spend in Kerala is tracked to a real phone call or WhatsApp lead.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you provide Google Ads management services in Ernakulam (Kochi), Kollam, and Kozhikode?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes — from our Trivandrum headquarters, we manage geo-fenced and pin-code targeted Google Ads campaigns across Ernakulam (Kochi), Trivandrum, Kollam, Kozhikode, Thrissur, Kannur, Kottayam, and international markets (Australia, UAE, UK).",
-        },
-      },
-    ],
+    mainEntity: faqs.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
   };
 
   const serviceSchema = {
@@ -78,7 +63,7 @@ export default function GoogleAdsManagementKeralaPage() {
       "Kerala",
     ],
     description:
-      "ROI-tracked Google Search Ads, Performance Max, Display, and YouTube ad management in Trivandrum, Kochi (Ernakulam), and across Kerala.",
+      "Google Ads planning, Search campaign management, landing-page checks and enquiry reporting in Kerala.",
     offers: {
       "@type": "Offer",
       price: "5000",
@@ -125,31 +110,17 @@ export default function GoogleAdsManagementKeralaPage() {
             Google Ads Agency in Trivandrum, Kochi &amp; Kerala · Direct PPC Consultant
           </span>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Google Ads Agency in{" "}
-            <span className="text-blue-600">Kerala &amp; Trivandrum</span> —{" "}
-            ROI-Tracked PPC Campaigns
+            Google Ads Management in <span className="text-blue-600">Kerala</span>
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Work directly with an experienced{" "}
-            <strong>Google Ads expert and consultant in Kerala</strong> (
-            <Link href="/adarsh-b-s" className="text-blue-700 underline">
-              Adarsh B S
-            </Link>
-            ). We engineer high-converting{" "}
-            <strong>Google advertisement campaigns in Kerala</strong> — combining
-            exact/phrase-match Search intent, negative-keyword hygiene, fast
-            Next.js landing pages, and WhatsApp conversion tracking across{" "}
-            <strong>
-              Trivandrum, Kochi (Ernakulam), Kollam, Kozhikode &amp; Thrissur
-            </strong>{" "}
-            starting from <strong>₹5,000/month</strong>.
+            For businesses in Trivandrum and across Kerala that need relevant calls and enquiries, not just traffic. Discuss your service, locations, test budget and lead tracking with <Link href="/adarsh-b-s" className="text-blue-700 underline">Adarsh B S</Link>. Starter management is <strong>₹5,000/month</strong>, separate from the ad budget you pay to Google.
           </p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link
-              href="/contact"
+              href="/contact?service=digital-marketing#enquiry"
               className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg"
             >
-              Get Free Google Ads Audit
+              Request a Google Ads Review
             </Link>
             <Link
               href="https://wa.me/919400355185?text=Hi%20Adarsh%2C%20I%20need%20a%20Google%20Ads%20campaign%20for%20my%20business"
@@ -169,13 +140,13 @@ export default function GoogleAdsManagementKeralaPage() {
             </h2>
             <ul className="space-y-4 text-gray-600">
               {[
-                "High-Intent Google Search Ads (Call-Only, WhatsApp & Lead Form Extensions)",
-                "Geo-Fenced Local Campaigns in Trivandrum, Ernakulam (Kochi), Kollam & Kozhikode",
+                "Search campaigns grouped by service and buying intent, with call or lead form assets where supported",
+                "Location targeting matched to the areas your business can actually serve",
                 "Performance Max & E-Commerce Google Shopping Feed Optimization",
-                "Dedicated Sub-Second Next.js Landing Pages (Higher Quality Score & Lower CPC)",
-                "GA4 + Google Tag Manager + Enhanced Conversions & WhatsApp Event Tracking",
-                "Weekly Negative Keyword Pruning to Eliminate Wasted Click Spend",
-                "100% Ad-Account Ownership — You Pay Google Directly, Zero Markup on Ad Spend",
+                "Landing-page checks: offer, mobile contact options and matching search intent",
+                "Verify consent-aware measurement and separate enquiry outcomes from button clicks",
+                "Review search terms and add negatives to reduce irrelevant clicks",
+                "You own the Ads account and pay Google directly; the DPS fee is separate",
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-blue-600 font-bold">✔</span>
@@ -199,9 +170,7 @@ export default function GoogleAdsManagementKeralaPage() {
                   </span>
                 </div>
                 <p className="text-xs text-gray-600">
-                  1–2 Search/Call campaigns for clinics, local services, or
-                  retail in Trivandrum/Kochi. Includes keyword setup, call/WhatsApp
-                  tracking &amp; negative keyword cleanup.
+                  Search campaign setup for eligible local businesses. Includes keyword planning, location targeting, basic tracking checks and negative keyword review.
                 </p>
               </div>
               <div className="p-4 rounded-2xl bg-blue-50 border border-blue-200">
@@ -214,9 +183,7 @@ export default function GoogleAdsManagementKeralaPage() {
                   </span>
                 </div>
                 <p className="text-xs text-gray-600">
-                  Multi-campaign Search + Performance Max/Remarketing, custom
-                  high-converting landing page, GTM conversion events, and
-                  bi-weekly ROAS optimization.
+                  Multiple campaigns, a scoped landing page and conversion checks. Additional campaign formats depend on eligibility, budget and reliable outcome data.
                 </p>
               </div>
               <div className="p-4 rounded-2xl bg-gray-50 border border-gray-200">
@@ -229,14 +196,18 @@ export default function GoogleAdsManagementKeralaPage() {
                   </span>
                 </div>
                 <p className="text-xs text-gray-600">
-                  Google Merchant Center feeds, multi-region bidding (India,
-                  Australia, UAE, UK), YouTube video action ads, and CRM/WhatsApp
-                  API lead routing.
+                  Merchant Center feed work and market-specific campaign planning where eligible. Confirm regions, integration work and reporting scope in the quote.
                 </p>
               </div>
             </div>
           </div>
         </div>
+
+        <section className="mb-20 rounded-3xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
+          <h2 className="mb-3 text-3xl font-bold text-gray-900">What a First Search Campaign Looks Like</h2>
+          <p className="mb-4 text-gray-600">For example, a Trivandrum service business can start with one service and a realistic coverage area, using a page that explains what is available and how to book. We check accepted form submissions and trackable calls, review search terms, and agree what the evidence justifies before expanding.</p>
+          <p className="text-sm text-gray-600">See how we structured the contact path in our <Link href="/work/care-n-cure-australia" className="font-semibold text-blue-700 underline underline-offset-4">Care N Cure website project</Link>. This is an example of landing-page work, not an advertising results claim.</p>
+        </section>
 
         {/* FAQ */}
         <div className="mb-20">
@@ -244,20 +215,7 @@ export default function GoogleAdsManagementKeralaPage() {
             Frequently Asked Questions — Google Ads in Kerala
           </h2>
           <div className="space-y-6 max-w-3xl mx-auto">
-            {[
-              {
-                q: "How much does Google Ads management cost in Kerala and Trivandrum?",
-                a: "Our Google Ads management fee in Kerala and Trivandrum starts at ₹5,000/month for starter Search campaigns and ₹10,000/month for multi-campaign Search, Performance Max, and YouTube lead generation (ad spend is paid directly to your own Google Ads account with 100% transparency).",
-              },
-              {
-                q: "Why choose Digital Product Solutions as your Google Ads agency in Trivandrum & Kerala?",
-                a: "Unlike agencies that send paid clicks to slow homepage brochures, our engineering team builds sub-second Next.js landing pages with server-side conversion tracking (GA4 + GTM + WhatsApp click events) so every rupee of Google advertisement spend in Kerala is tracked to a real phone call or WhatsApp lead.",
-              },
-              {
-                q: "Do you provide Google Ads management services in Ernakulam (Kochi), Kollam, and Kozhikode?",
-                a: "Yes — from our Trivandrum headquarters, we manage geo-fenced and pin-code targeted Google Ads campaigns across Ernakulam (Kochi), Trivandrum, Kollam, Kozhikode, Thrissur, Kannur, Kottayam, and international markets (Australia, UAE, UK).",
-              },
-            ].map((item, i) => (
+            {faqs.map((item, i) => (
               <div
                 key={i}
                 className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6"
@@ -280,14 +238,14 @@ export default function GoogleAdsManagementKeralaPage() {
               {
                 href: "/seo-services",
                 icon: "🔍",
-                title: "Best SEO Company in Kerala",
-                desc: "Rank on Google organically from ₹5,000/mo",
+                title: "SEO Services for Kerala Businesses",
+                desc: "Technical audits and organic search improvements",
               },
               {
                 href: "/ai-chatbot-development-kerala",
                 icon: "🤖",
                 title: "AI Chatbot Development",
-                desc: "Qualify Google Ads leads 24/7 on WhatsApp",
+                desc: "Route enquiries to the right team when appropriate",
               },
               {
                 href: "/digital-marketing-trivandrum",
@@ -326,14 +284,13 @@ export default function GoogleAdsManagementKeralaPage() {
             Starting at &#8377;5,000/month
           </h2>
           <p className="mb-8 text-blue-100 text-lg">
-            Based in Trivandrum · Serving Kochi (Ernakulam), Kollam &amp; all of
-            Kerala · Reply within 2 hours
+            Send your website, target locations and budget. We’ll discuss what is realistic to test and what would count as a qualified enquiry.
           </p>
           <Link
-            href="/contact"
+            href="/contact?service=digital-marketing#enquiry"
             className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-blue-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300"
           >
-            Get Free Google Ads Audit
+            Request a Google Ads Review
           </Link>
         </div>
       </div>

@@ -3,8 +3,8 @@ import Link from "next/link";
 import CtaBand from "@/components/seo/CtaBand";
 
 export const metadata = pageMetadata({
-  title: "WhatsApp Automation for Kerala Businesses",
-  description: "WhatsApp Business automation for Kerala SMEs — auto-replies, order confirmations, appointment reminders & lead follow-ups. Based in Trivandrum. Starting ₹10,000.",
+  title: "WhatsApp Business Automation Kerala | Leads & Booking",
+  description: "Plan WhatsApp Business automation for your Kerala business: capture enquiries, assign a human follow-up, and send approved booking or order updates.",
   path: "/whatsapp-automation-kerala",
   keywords: "WhatsApp automation Kerala, WhatsApp bot Trivandrum, WhatsApp business automation, WhatsApp automation for restaurants Kerala, WhatsApp auto-reply business",
 });
@@ -17,7 +17,7 @@ export default function WhatsAppAutomationKerala() {
       {
         "@type": "Question",
         "name": "What is WhatsApp Business automation?",
-        "acceptedAnswer": { "@type": "Answer", "text": "WhatsApp Business automation means setting up automated replies, order confirmations, appointment reminders and follow-up messages so your business responds to customers 24/7 without manual effort." }
+        "acceptedAnswer": { "@type": "Answer", "text": "WhatsApp Business automation means setting up automated replies, order confirmations, appointment reminders and follow-up messages with clear rules for when a staff member needs to take over." }
       },
       {
         "@type": "Question",
@@ -27,12 +27,12 @@ export default function WhatsAppAutomationKerala() {
       {
         "@type": "Question",
         "name": "Can WhatsApp automation work for my restaurant in Kerala?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes — WhatsApp automation is perfect for restaurants. It can handle table bookings, share the digital menu, confirm orders and send delivery updates automatically." }
+        "acceptedAnswer": { "@type": "Answer", "text": "A restaurant can start with menu links, a booking request or an order confirmation. Decide when staff confirm availability and who handles exceptions." }
       },
       {
         "@type": "Question",
-        "name": "Is WhatsApp automation legal in India?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes, WhatsApp Business API automation is fully legal in India when using official Meta-approved channels. We help businesses set up WhatsApp Cloud API or verified BSP integrations." }
+        "name": "What should I check before sending automated messages?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Use an official WhatsApp Business Platform setup where needed. Confirm opt-in, template approvals, sending fees and the route to a member of staff before launch." }
       }
     ]
   };
@@ -50,16 +50,15 @@ export default function WhatsAppAutomationKerala() {
 
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
             WhatsApp Automation for <span className="text-green-600">Kerala Businesses</span>
-            <br /> Reply Instantly. Sell More. Save Time.
           </h1>
 
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Automate your <strong>WhatsApp Business</strong> messages — auto-replies, order confirmations, appointment reminders and lead follow-ups. Used by restaurants, clinics, shops and hotels across <strong>Trivandrum, Kochi, Kollam</strong> and Kerala.
+            Start with one workflow: a new enquiry, a booking or an order update. Map what WhatsApp can answer, when staff take over and how you know the customer was helped.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
-            <Link href="/contact" className="bg-green-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-700 transition shadow-lg">
-              Automate My WhatsApp
+            <Link href="/contact?service=whatsapp#enquiry" className="bg-green-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-700 transition shadow-lg">
+              Discuss Your WhatsApp Workflow
             </Link>
             <Link href="https://wa.me/919400355185?text=Hi%20Adarsh%2C%20I%20want%20WhatsApp%20automation%20for%20my%20business" target="_blank" rel="noopener noreferrer" className="border border-gray-300 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
               Chat on WhatsApp
@@ -98,7 +97,7 @@ export default function WhatsAppAutomationKerala() {
                 { icon: "🏥", text: "Hospitals, Clinics & Ayurveda Centers", link: "/website-development-for-hospitals-clinics-kerala" },
                 { icon: "🏨", text: "Hotels, Resorts & Homestays", link: "/website-development-for-hotels-resorts-kerala" },
                 { icon: "🛒", text: "Retail Shops & E-commerce", link: "/ecommerce-website-development-kerala" },
-                { icon: "🏗️", text: "Real Estate & Builders", link: "/real-estate-builder-website-development-kerala" },
+                { icon: "🏗️", text: "Real Estate & Builders", link: "/real-estate-crm-lead-management-kerala" },
                 { icon: "💇", text: "Salons, Spas & Wellness Centers", link: "/contact" },
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
@@ -128,10 +127,10 @@ export default function WhatsAppAutomationKerala() {
           <h2 className="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
           <div className="space-y-6 max-w-3xl mx-auto">
             {[
-              { q: "What is WhatsApp Business automation?", a: "WhatsApp Business automation means setting up automated replies, order confirmations, appointment reminders and follow-up messages so your business responds to customers 24/7 without manual effort." },
+              { q: "What is WhatsApp Business automation?", a: "WhatsApp Business automation means setting up automated replies, order confirmations, appointment reminders and follow-up messages with clear rules for when a staff member needs to take over." },
               { q: "How much does WhatsApp automation cost in Kerala?", a: "WhatsApp automation services in Kerala start at ₹10,000 for a basic setup. More complex multi-flow automation with CRM integration starts from ₹25,000." },
-              { q: "Can WhatsApp automation work for my restaurant in Kerala?", a: "Yes — WhatsApp automation is perfect for restaurants. It can handle table bookings, share the digital menu, confirm orders and send delivery updates automatically." },
-              { q: "Is WhatsApp automation legal in India?", a: "Yes, WhatsApp Business API automation is fully legal in India when using official Meta-approved channels. We help businesses set up WhatsApp Cloud API or verified BSP integrations." },
+              { q: "Can WhatsApp automation work for my restaurant in Kerala?", a: "A restaurant can start with menu links, a booking request or an order confirmation. Decide when staff confirm availability and who handles exceptions." },
+              { q: "What should I check before sending automated messages?", a: "Use an official WhatsApp Business Platform setup where needed. Confirm opt-in, template approvals, sending fees and the route to a member of staff before launch." },
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
                 <h3 className="font-semibold text-gray-900 mb-2">{item.q}</h3>
@@ -157,9 +156,9 @@ export default function WhatsAppAutomationKerala() {
               <span className="text-purple-600 font-bold text-lg">🧠</span>
               <div><div className="font-semibold text-gray-800 group-hover:text-green-600">AI-Powered Solutions</div><div className="text-sm text-gray-500">Full AI solutions stack for Kerala businesses</div></div>
             </Link>
-            <Link href="/contact" className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 hover:border-green-400 transition group">
+            <Link href="/contact?service=whatsapp#enquiry" className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 hover:border-green-400 transition group">
               <span className="text-green-600 font-bold text-lg">📞</span>
-              <div><div className="font-semibold text-gray-800 group-hover:text-green-600">Free Consultation</div><div className="text-sm text-gray-500">Talk to Adarsh — reply within 2 hours</div></div>
+              <div><div className="font-semibold text-gray-800 group-hover:text-green-600">Free Consultation</div><div className="text-sm text-gray-500">Talk to Adarsh — bring an example enquiry</div></div>
             </Link>
           </div>
         </div>
@@ -170,9 +169,9 @@ export default function WhatsAppAutomationKerala() {
           <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-green-400 rounded-full opacity-20"></div>
           <h2 className="text-4xl font-bold mb-4">Starting at ₹10,000</h2>
           <p className="mb-8 text-green-100 text-lg">
-            Stop missing customer messages. Automate your WhatsApp and let your business reply 24/7.
+            Bring a sample enquiry and your current CRM or order tool. We’ll scope routing, staff handoff, template approvals and any platform fees before quoting.
           </p>
-          <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-green-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">
+          <Link href="/contact?service=whatsapp#enquiry" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-green-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">
             Get a Project Estimate
           </Link>
         </div>

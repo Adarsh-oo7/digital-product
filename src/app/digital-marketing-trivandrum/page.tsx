@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Digital Marketing Agency Trivandrum | SEO, Ads & Bots",
+  title: "Digital Marketing Agency in Trivandrum | SEO & Ads | DPS",
   description:
-    "Digital marketing for Trivandrum & Attingal businesses: local SEO, Google & Meta Ads, WhatsApp automation from ₹3,000/mo. Request a free audit.",
+    "A Trivandrum digital marketing agency for local SEO, Google and Meta Ads, social media and lead tracking. Discuss your goals, budget and reporting.",
   path: "/digital-marketing-trivandrum",
   absoluteTitle: true,
   keywords: [
@@ -88,12 +88,11 @@ export default function DigitalMarketingTrivandrum() {
         {/* H1 HERO SECTION */}
         <div className="text-center mb-20">
           <span className="inline-block bg-blue-100 text-blue-700 text-sm px-4 py-1 rounded-full mb-4 font-semibold uppercase tracking-wider">
-            Smarter, Faster, More Transparent Digital Marketing
+            Thiruvananthapuram · Local SEO, Paid Search and Social Media
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            <span className="text-blue-600">Digital Marketing in Trivandrum</span>
-            <br /> Get Found and Turn Visits into Enquiries
+            Digital Marketing Agency in <span className="text-blue-600">Trivandrum</span>
           </h1>
 
           <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed">
@@ -101,8 +100,8 @@ export default function DigitalMarketingTrivandrum() {
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
-            <Link href="/contact" className="bg-blue-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl">
-              Get Free Marketing Audit
+            <Link href="/contact?service=digital-marketing#enquiry" className="bg-blue-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg hover:shadow-xl">
+              Book a Marketing Consultation
             </Link>
             <Link href="https://wa.me/919400355185?text=Hi%2C%20I%20need%20digital%20marketing%20in%20Trivandrum" target="_blank" rel="noopener noreferrer" className="border border-gray-300 bg-white text-gray-700 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition">
               Consult with our Marketing Lead
@@ -131,15 +130,15 @@ export default function DigitalMarketingTrivandrum() {
         <div className="mb-20">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Our Core Marketing Services</h2>
           <p className="text-center text-gray-500 mb-12 max-w-xl mx-auto">
-            Data-driven execution built to optimize search console queries, map packs, and social channels.
+            If people see your business but don’t get in touch, we check the offer, the landing page and the next step before recommending more traffic.
           </p>
           <div className="grid md:grid-cols-2 gap-10">
             <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-md transition">
               <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-                <span className="p-2 bg-blue-100 text-blue-600 rounded-lg text-sm">🔍</span> Local SEO & Google Ranking
+                <span className="p-2 bg-blue-100 text-blue-600 rounded-lg text-sm">🔍</span> Local SEO &amp; Google Business Profile
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                We optimize your Google Business Profile (GBP) and local citations to rank your brand in the local "Map Pack" of Trivandrum, Kochi, and other major cities. This allows Kerala customers to find your address, telephone number, and reviews instantly.
+                We help people find accurate hours, service areas and enquiry options. See how our <Link href="/local-seo-kerala" className="font-semibold text-blue-700 underline">Google Business Profile and local SEO work</Link> handles listings, local pages and reviews.
               </p>
               <ul className="text-xs text-gray-500 space-y-2">
                 <li>✔ Precise Local Schema Markup (LocalBusiness, GeoCoordinates)</li>
@@ -153,12 +152,12 @@ export default function DigitalMarketingTrivandrum() {
                 <span className="p-2 bg-purple-100 text-purple-600 rounded-lg text-sm">📈</span> Paid Ads (Google & Meta)
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                We manage ROI-tracked Search and Display Ads campaigns. We design landing pages focused on conversions, place Google and Meta tracking pixels correctly, and target high-intent local searchers.
+                We plan Google Search or Meta campaigns around your services and budget. Our <Link href="/google-ads-management-kerala" className="font-semibold text-blue-700 underline">Google Ads management service</Link> explains ownership, media spend and what goes into a report.
               </p>
               <ul className="text-xs text-gray-500 space-y-2">
                 <li>✔ Google Search, Display, and YouTube campaigns</li>
                 <li>✔ Meta Ads (Facebook & Instagram) demographic setups</li>
-                <li>✔ Landing page copy optimized for high quality score</li>
+                <li>✔ Landing-page and tracking checks before launch</li>
               </ul>
             </div>
 
@@ -167,7 +166,7 @@ export default function DigitalMarketingTrivandrum() {
                 <span className="p-2 bg-green-100 text-green-600 rounded-lg text-sm">💬</span> WhatsApp Cloud API Automation
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                We integrate WhatsApp marketing triggers to convert site clicks immediately. When a user queries, the system automatically captures their contact and starts a chat thread, delivering catalog files or answers in real time.
+                A WhatsApp click opens a conversation path, not a confirmed lead. With approved workflows, people can ask about availability, request a catalogue or reach the right team member.
               </p>
               <ul className="text-xs text-gray-500 space-y-2">
                 <li>✔ WhatsApp order button captures</li>
@@ -196,7 +195,7 @@ export default function DigitalMarketingTrivandrum() {
         <div className="mb-20">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Flat, Transparent Pricing</h2>
           <p className="text-center text-gray-500 mb-12 max-w-xl mx-auto">
-            Choose the package that matches your business reach. No hidden setup charges, no long contract binds.
+            The figures below are service fees, not ad spend. Confirm setup, media budget and ongoing scope before launch.
           </p>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white border border-gray-100 p-8 rounded-3xl shadow-sm">
@@ -210,7 +209,7 @@ export default function DigitalMarketingTrivandrum() {
                 <li>✔ Automated WhatsApp Link</li>
                 <li>✔ Monthly transparent progress report</li>
               </ul>
-              <Link href="/contact" className="block text-center bg-gray-900 text-white py-3 rounded-full font-semibold hover:bg-black transition text-sm">
+              <Link href="/contact?service=digital-marketing#enquiry" className="block text-center bg-gray-900 text-white py-3 rounded-full font-semibold hover:bg-black transition text-sm">
                 Get Started
               </Link>
             </div>
@@ -227,7 +226,7 @@ export default function DigitalMarketingTrivandrum() {
                 <li>✔ WhatsApp automated capture setup</li>
                 <li>✔ Monthly organic conversions report</li>
               </ul>
-              <Link href="/contact" className="block text-center bg-blue-600 text-white py-3 rounded-full font-semibold hover:bg-blue-700 transition text-sm">
+              <Link href="/contact?service=digital-marketing#enquiry" className="block text-center bg-blue-600 text-white py-3 rounded-full font-semibold hover:bg-blue-700 transition text-sm">
                 Get Started
               </Link>
             </div>
@@ -243,7 +242,7 @@ export default function DigitalMarketingTrivandrum() {
                 <li>✔ Content marketing & copywriting</li>
                 <li>✔ Direct engineer access & priority support</li>
               </ul>
-              <Link href="/contact" className="block text-center bg-gray-900 text-white py-3 rounded-full font-semibold hover:bg-black transition text-sm">
+              <Link href="/contact?service=digital-marketing#enquiry" className="block text-center bg-gray-900 text-white py-3 rounded-full font-semibold hover:bg-black transition text-sm">
                 Get Quote
               </Link>
             </div>
@@ -258,7 +257,7 @@ export default function DigitalMarketingTrivandrum() {
                 Integrated Automation & Conversational AI
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6 text-sm">
-                Standard agencies just drive clicks and deliver spreadsheet charts. We build conversions.
+                We report Search Console visibility and campaign spend separately from accepted forms, calls where measured and qualified enquiries your team confirms. WhatsApp clicks are shown as intent, not leads.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6 text-sm">
                 Where it fits your workflow, we can connect <Link href="/whatsapp-automation-kerala" className="font-semibold text-blue-700 underline underline-offset-4">WhatsApp automation</Link> and conversational AI to answer common questions or route appointment requests to your team.
@@ -285,13 +284,13 @@ export default function DigitalMarketingTrivandrum() {
         <div className="mb-20 bg-blue-50 border border-blue-100 rounded-3xl p-8 md:p-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Kerala Businesses Choose Digital Product Solutions</h2>
           <p className="text-gray-600 leading-relaxed mb-8 text-sm max-w-3xl">
-            Because we are based directly in Trivandrum, we understand the local business landscape better than distant agencies. We don't write generic international copies — our content targets local intents and business needs:
+            From Thiruvananthapuram, we plan around the service a customer is looking for and what they need to know before contacting you.
           </p>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-2xl border border-gray-100">
               <span className="font-bold text-gray-900 block mb-2">🏨 Hotels in Kovalam</span>
               <p className="text-xs text-gray-500 leading-relaxed">
-                Rank your resort for searches like 'boutique resort Kovalam' or 'backwater resort Alleppey' to get direct, commission-free bookings rather than paying heavy commissions to OTAs.
+                Show packages, availability and a direct enquiry option to travellers considering a stay in Kovalam.
               </p>
             </div>
             <div className="bg-white p-5 rounded-2xl border border-gray-100">
@@ -331,8 +330,8 @@ export default function DigitalMarketingTrivandrum() {
             Share your website, service area and the enquiries you want more of. We’ll review your search visibility, website and contact options, then suggest what to fix first.
           </p>
           <div className="flex justify-center flex-wrap gap-4">
-            <Link href="/contact" className="px-8 py-4 font-semibold rounded-full bg-white text-blue-600 shadow-md hover:bg-gray-100 transition duration-300">
-              Get Free Marketing Audit
+            <Link href="/contact?service=digital-marketing#enquiry" className="px-8 py-4 font-semibold rounded-full bg-white text-blue-600 shadow-md hover:bg-gray-100 transition duration-300">
+              Book a Marketing Consultation
             </Link>
             <Link href="https://wa.me/919400355185?text=Hi%2C%20I%20need%20a%20free%20marketing%20audit" className="px-8 py-4 font-semibold rounded-full bg-blue-500 text-white border border-white/20 hover:bg-blue-400 transition duration-300">
               Message Us on WhatsApp

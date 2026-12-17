@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata = pageMetadata({
-  title: "Local SEO Services Kerala | Google Ranking Kochi & TVM",
+  title: "Local SEO Services in Kerala | Google Maps & GBP | DPS",
   description:
-    "Local SEO services in Kerala & Google ranking services in Kochi, Trivandrum, Kollam & Kozhikode. Google Business Profile & Maps optimization from ₹5,000/mo.",
+    "Improve how Kerala customers find you on Google Maps. Get a Business Profile audit, directory checks, review guidance and local enquiry reporting.",
   path: "/local-seo-kerala",
   absoluteTitle: true,
   keywords: [
@@ -21,31 +21,20 @@ export const metadata = pageMetadata({
 });
 
 export default function LocalSEOKerala() {
+  const faqs = [
+    { q: "What does local SEO cover?", a: "We check your Google Business Profile, local service pages and key directory listings for accurate business information. This is different from a full technical audit of your website." },
+    { q: "What do you need to review my Google Business Profile?", a: "Start by sharing the public Maps link, your website and the places you actually serve. If we agree on changes, you retain profile ownership and grant the access needed. Verification can require the business owner to act." },
+    { q: "Can you promise a place in the Google Maps results?", a: "No. Visibility depends on factors such as relevance, distance and prominence. We report what we changed and compare profile interactions over time, without calling every tap a lead." },
+    { q: "How much does local SEO cost in Kerala?", a: "Retainers start at ₹5,000 per month. The number of locations, access, listing corrections and reporting scope affect the quote." },
+  ];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Do you provide Google ranking services in Kochi and Ernakulam?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes — we provide dedicated Google ranking services in Kochi (Ernakulam), Trivandrum, Kollam, Kozhikode, and across Kerala. This includes Google Business Profile (GBP) optimization, hyper-local Kochi landing pages, JSON-LD LocalBusiness schema, and Search Console query optimization starting at ₹5,000/month." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is local SEO and why does my Kerala business need it?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Local SEO is the work on your Google Business Profile, city pages and citations so Google can understand where you serve. It helps your business show up for near-me and city-specific searches across Kerala." }
-      },
-      {
-        "@type": "Question",
-        "name": "How much does local SEO cost in Kerala?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Local SEO services in Kerala start at ₹5,000/month. This includes Google Business Profile optimization, local citation building and review management." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you optimize Google Business Profile (GBP) for Kerala businesses?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes — Google Business Profile optimization is a core part of our local SEO service. This includes setting up and verifying the GBP, optimizing categories, services, photos, Q&A and managing weekly posts." }
-      }
-    ]
+    mainEntity: faqs.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
   };
 
   return (
@@ -64,21 +53,20 @@ export default function LocalSEOKerala() {
         {/* HERO */}
         <div className="text-center mb-20">
           <span className="inline-block bg-emerald-100 text-emerald-700 text-sm px-4 py-1 rounded-full mb-4 font-semibold">
-            Local SEO Kerala · Google Ranking Services Kochi &amp; Trivandrum
+            Maps and Business Profile · Kerala
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
             Local SEO Services in <span className="text-emerald-600">Kerala</span>
-            <br /> &amp; Google Ranking Services in Kochi &amp; Trivandrum
           </h1>
 
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Google Business Profile optimization, local district pages, and <strong>Google ranking services in Kochi (Ernakulam), Trivandrum, Kollam, Kozhikode, Kannur, Kottayam and Palakkad</strong> — backed by 189,800+ verified Google Search Console impressions across our client portfolio. Starting at ₹5,000/month.
+            For shops, clinics and service-area businesses in Kerala. We check your Google Business Profile, location information and enquiry options so nearby customers can find accurate details and contact you. Retainers start at ₹5,000/month.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
-            <Link href="/contact" className="bg-emerald-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-emerald-700 transition shadow-lg">
-              Get Free Local SEO Audit
+            <Link href="/contact?service=seo#enquiry" className="bg-emerald-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-emerald-700 transition shadow-lg">
+              Request a Google Maps Audit
             </Link>
             <Link href="/seo-services" className="border border-gray-300 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
               View All SEO Services
@@ -92,14 +80,14 @@ export default function LocalSEOKerala() {
             <h2 className="text-2xl font-bold mb-6 text-gray-800">What&apos;s Included in Local SEO</h2>
             <ul className="space-y-4 text-gray-600">
               {[
-                "Google Business Profile (GBP) Setup & Optimization",
-                "NAP Consistency Across All Directories",
-                "Local Citation Building (JustDial, Sulekha, etc.)",
-                "Review Management & Response Strategy",
+                "Eligibility, ownership, categories, services, opening hours, photos and verification support",
+                "Check business name, address and phone across key directories",
+                "Fix inconsistent or duplicate directory listings where access allows",
+                "A plan for requesting honest reviews and responding to them",
                 "Local Keyword Research & On-Page Optimization",
                 "Location Page Creation & Optimization",
                 "Weekly GBP Posts & Photo Updates",
-                "Monthly Local Ranking Reports",
+                "Monthly reporting: profile call-button taps, website visits and direction requests shown separately from confirmed leads",
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <span className="text-emerald-600 font-bold">✔</span>
@@ -132,7 +120,7 @@ export default function LocalSEOKerala() {
 
         {/* WHY LOCAL SEO */}
         <div className="mb-20 bg-emerald-50 border border-emerald-100 rounded-3xl p-10">
-          <h2 className="text-3xl font-bold text-center mb-8 text-gray-900">Why Kerala Businesses Need Local SEO Now</h2>
+          <h2 className="text-3xl font-bold text-center mb-8 text-gray-900">What We Check, Fix and Measure</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { stat: "₹5,000", label: "Monthly SEO start", desc: "Published retainer on this site. The estimate still depends on scope." },
@@ -148,16 +136,17 @@ export default function LocalSEOKerala() {
           </div>
         </div>
 
+        <section className="mb-20 rounded-3xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
+          <h2 className="mb-3 text-3xl font-bold text-gray-900">Example: Give Visitors the Information They Need</h2>
+          <p className="mb-4 text-gray-600">For Mangrove Moments in Kerala, we built pages that let guests check activities and pricing and contact the venue directly. That illustrates how a website can support local discovery; it is not a claim about Google Maps rankings.</p>
+          <Link href="/work/mangrove-moments" className="font-semibold text-emerald-700 underline underline-offset-4">Read the Mangrove Moments case study</Link>
+        </section>
+
         {/* FAQ */}
         <div className="mb-20">
           <h2 className="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
           <div className="space-y-6 max-w-3xl mx-auto">
-            {[
-              { q: "What is local SEO and why does my Kerala business need it?", a: "Local SEO is the work on your Google Business Profile, city pages and citations so Google can understand where you serve. It does not guarantee a map-pack position." },
-              { q: "How much does local SEO cost in Kerala?", a: "Local SEO services in Kerala start at ₹5,000/month. This includes Google Business Profile optimization, local citation building and review management." },
-              { q: "How quickly can my business rank on Google Maps in Kerala?", a: "There is no reliable week count. Google recrawls on its own schedule. We do not promise a map-pack position for Trivandrum, Kochi or any other Kerala city." },
-              { q: "Do you optimize Google Business Profile for Kerala businesses?", a: "Yes — GBP optimization is a core part of our local SEO service. This includes setup, verification, categories, services, photos, Q&A and weekly posts." },
-            ].map((item, i) => (
+            {faqs.map((item, i) => (
               <div key={i} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
                 <h3 className="font-semibold text-gray-900 mb-2">{item.q}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{item.a}</p>
@@ -172,10 +161,10 @@ export default function LocalSEOKerala() {
           <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-emerald-400 rounded-full opacity-20"></div>
           <h2 className="text-4xl font-bold mb-4">Starting at ₹5,000 / Month</h2>
           <p className="mb-8 text-emerald-100 text-lg">
-            SEO retainers start at ₹5,000 a month. Ask for an audit of your Google Business Profile.
+            Share your Maps link and website. We can check for wrong hours, duplicate listings, missing service areas or a phone number that no longer reaches your team.
           </p>
-          <Link href="/contact" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-emerald-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">
-            Get Free Local SEO Audit
+          <Link href="/contact?service=seo#enquiry" className="inline-flex items-center justify-center px-8 py-4 font-semibold rounded-full bg-white text-emerald-600 shadow-md hover:shadow-lg hover:bg-gray-100 transition-all duration-300">
+            Request a Google Maps Audit
           </Link>
         </div>
 

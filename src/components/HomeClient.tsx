@@ -22,6 +22,7 @@ import HeroSectionV2 from "@/components/HeroSection";
 import ImageCompare from "@/components/ImageCompare";
 import Brands from "@/components/Brands";
 import { track } from "@/lib/analytics";
+import { business } from "@/lib/business";
 
 
 const faqSchema = {
@@ -41,7 +42,7 @@ const faqSchema = {
       "name": "How long does it take to deploy a website or custom app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most professional business websites go live within 7 days. Mobile app development and custom business platforms typically take 15 to 45 days depending on the specific requirements, databases, and third-party integrations."
+        "text": "A small website can often launch sooner than an app or custom platform. We agree a timeline after reviewing page count, content, integrations and when you can review the work."
       }
     },
     {
@@ -201,7 +202,7 @@ export default function Home() {
               { icon: Smartphone, title: "App Development", desc: "Android and iOS mobile apps for Kerala businesses — restaurants, shops, clinics and delivery services.", price: "From ₹25,000", link: "/app-development-kerala" },
               { icon: TrendingUp, title: "SEO Services", desc: "Technical SEO, local pages and Google Business Profile support for Kerala businesses. No ranking guarantee.", price: "From ₹5,000/month", link: "/seo-services" },
               { icon: Instagram, title: "Social Media Management", desc: "Instagram, Facebook and WhatsApp marketing handled for you. Daily posts and audience growth.", price: "From ₹3,000/month", link: "/social-media-management" },
-              { icon: Settings, title: "Business Automation", desc: "Automate WhatsApp replies, order tracking and invoice generation. Set once — runs forever.", price: "From ₹10,000", link: "/business-automation" },
+              { icon: Settings, title: "Business Automation", desc: "Automate WhatsApp replies, order tracking and invoice generation, with support agreed in your scope.", price: "From ₹10,000", link: "/business-automation" },
               { icon: Bot, title: "AI-Powered Solutions", desc: "AI chatbots, smart recommendations and automation systems for Kerala businesses.", price: "From ₹12,000", link: "/ai-powered-solutions" },
             ].map((service, index) => {
               const Icon = service.icon;
@@ -379,7 +380,7 @@ export default function Home() {
                 {[
                   { title: "Talk Directly to the Developer", desc: "No account managers or sales reps. You WhatsApp Adarsh directly to get updates and answers immediately.", icon: MessageCircle },
                   { title: "Built for Kerala Businesses", desc: "Based in Trivandrum. We understand Kerala customers, local markets, and what actually drives growth here.", icon: MapPin },
-                  { title: "Fast Delivery – 7 Days", desc: "Most websites go live in 7 days. Custom apps in 30 days. No long months of waiting.", icon: Zap },
+                  { title: "Clear Delivery Timeline", desc: "Agree the first release, review dates and what you need before we start.", icon: Zap },
                   { title: "All Services in One Place", desc: "Software, apps, SEO, social media, automation and AI — all in one team.", icon: Layers },
                   { title: "Build Kerala Sellers", desc: "We build our own marketplace products. We know real execution.", icon: Rocket },
                   { title: "Transparent Pricing", desc: "No hidden fees. Clear pricing. Starting from ₹3,000/month.", icon: BadgeDollarSign },
@@ -436,7 +437,7 @@ export default function Home() {
                 ))}
               </div>
               <div className="mt-10 flex flex-col sm:flex-row gap-4">
-                <Link href="/book" className="inline-flex items-center bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-2xl">
+                <Link href="/work" className="inline-flex items-center bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-2xl">
                   View Case Studies
                   <BarChart3 className="ml-3 h-5 w-5" />
                 </Link>
@@ -449,11 +450,10 @@ export default function Home() {
 
             <div className="relative">
               <Image src="/img/AiH.png" alt="Digital business work from Digital Product Solutions" width={600} height={400} className="rounded-2xl shadow-2xl" loading="lazy" />
-              <div className="absolute -bottom-6 -right-6 bg-gradient-to-r from-green-600 to-blue-600 text-white p-6 rounded-xl shadow-xl">
-                <div className="text-sm font-medium">Google reviews</div>
-                <div className="text-3xl font-bold">5.0</div>
-                <div className="text-sm opacity-90">from 25 reviews</div>
-              </div>
+              <a href={business.mapsUrl} className="absolute -bottom-6 -right-6 bg-gradient-to-r from-green-600 to-blue-600 text-white p-6 rounded-xl shadow-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">
+                <div className="text-sm font-medium">Client reviews</div>
+                <div className="text-lg font-bold">View on Google</div>
+              </a>
               <div className="absolute -top-6 -left-6 bg-gradient-to-r from-purple-600 to-pink-600 text-white p-4 rounded-xl shadow-xl">
                 <div className="text-sm font-medium">Projects Delivered</div>
                 <div className="text-2xl font-bold">70+</div>
@@ -551,7 +551,7 @@ export default function Home() {
               },
               {
                 q: "How long does it take to deploy a website or custom app?",
-                a: "Our professional business websites go live within 7 days. Mobile app development and custom business platforms typically take 15 to 45 days depending on the specific databases, features, and third-party integrations required."
+                a: "A small website can often launch sooner than an app or custom platform. We agree a timeline after reviewing page count, content, integrations and when you can review the work."
               },
               {
                 q: "Why are your software and SEO pricing packages so affordable?",
@@ -642,7 +642,7 @@ export default function Home() {
               <h2 className="text-lg font-bold text-gray-800 mb-3">Specialised Services in Kerala</h2>
               <ul className="space-y-2">
                 {[
-                  { text: "Best SEO & AI SEO Company in Kerala", link: "/seo-services" },
+                  { text: "SEO Services for Kerala Businesses", link: "/seo-services" },
                   { text: "Local SEO & Google Maps Ranking Kerala", link: "/local-seo-kerala" },
                   { text: "Digital Marketing Agency in Trivandrum", link: "/digital-marketing-trivandrum" },
                   { text: "Website Development Services Kerala", link: "/website-development-kerala" },
@@ -698,7 +698,7 @@ export default function Home() {
             {/* Badge */}
             <div className="inline-flex items-center border border-blue-500 px-5 py-2.5 bg-blue-50 text-blue-700 rounded-full mb-8 text-sm sm:text-base font-medium shadow-sm">
               <Clock className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
-              Limited Client Slots Available
+              Talk to Our Kerala Team
             </div>
 
             {/* Heading */}

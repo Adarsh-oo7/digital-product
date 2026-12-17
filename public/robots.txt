@@ -30,7 +30,6 @@ Disallow: /api
 Disallow: /private
 Disallow: /certificate-verified
 
-# LLM Directives & Sitemaps
+# Canonical sitemap
 Sitemap: https://www.digitalproductsolutions.in/sitemap.xml
-Host: https://www.digitalproductsolutions.in
 

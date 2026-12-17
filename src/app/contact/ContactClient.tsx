@@ -1,11 +1,12 @@
 "use client"
 
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { motion } from "framer-motion";
 import { Send, Plus } from "lucide-react"
 import Image from "next/image"
 import { track } from "@/lib/analytics"
-import { business } from "@/lib/business"
+import { business, whatsappUrl } from "@/lib/business"
+import { confirmEnquiry, enquiryPrefill, enquiryServiceLabel, enquiryServices } from "@/lib/enquiry"
 
 
 
@@ -19,6 +20,28 @@ export default function ContactClient() {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState("")
   const submitting = useRef(false)
+  const [service, setService] = useState("")
+  const [market, setMarket] = useState("")
+  const [audience, setAudience] = useState("")
+  useEffect(() => {
+    const prefill = () => {
+      const value = enquiryPrefill(window.location.search)
+      setService(value.service)
+      setMarket(value.market)
+      setAudience(value.audience)
+    }
+    prefill()
+    window.addEventListener("popstate", prefill)
+    return () => window.removeEventListener("popstate", prefill)
+  }, [])
+  const agencyEnquiry = audience === "agency"
+  const serviceLabel = enquiryServiceLabel(service)
+  const subject = agencyEnquiry ? "UK agency partnership enquiry" : serviceLabel ? `${serviceLabel} enquiry` : "Project enquiry"
+  const whatsappPrefill = agencyEnquiry
+    ? "Hello, I’d like to discuss a UK agency project with your Kerala team."
+    : serviceLabel
+      ? `Hello, I’d like to discuss ${serviceLabel.toLowerCase()}.`
+      : "Hello, I’d like to discuss a project."
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [formStarted, setFormStarted] = useState(false);
   const [mapTab, setMapTab] = useState<'google' | 'neighborhood' | 'locator'>('google');
@@ -60,22 +83,27 @@ export default function ContactClient() {
   const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     const form = e.currentTarget
-    if (submitting.current) return
+    if (submitting.current || !form.reportValidity()) return
+    const fields = new FormData(form)
+    for (const key of ["name", "email", "message"]) {
+      const value = String(fields.get(key) ?? "").trim()
+      if (!value) {
+        setSubmitError("Enter your name, email and a short project brief.")
+        return
+      }
+      fields.set(key, value)
+    }
+    if (fields.get("_honey")) return
 
     submitting.current = true
     setIsSubmitting(true)
     setSubmitError("")
     try {
-      const response = await fetch(form.action, {
-        method: "POST",
-        body: new FormData(form),
-      })
-      if (!response.ok) throw new Error("Contact form request was rejected")
+      await confirmEnquiry(form.action, fields)
       track("form_submit", { form: "contact" })
-      form.reset()
       setIsSubmitted(true)
     } catch {
-      setSubmitError("Your message could not be sent. Please try again.")
+      setSubmitError("We couldn’t confirm receipt. You can retry, or contact us by email or WhatsApp.")
     } finally {
       submitting.current = false
       setIsSubmitting(false)
@@ -124,16 +152,17 @@ export default function ContactClient() {
             Connect with our expert team in Korani, Thiruvananthapuram district, Kerala, to transform your business with innovative web development, AI-powered solutions, and reliable website maintenance. Serving clients across Trivandrum and Kerala, we offer personalized consultations to understand your goals and deliver tailored digital solutions. Fill out our contact form, email us, or call +91 9400355185 to start your project today and achieve a strong online presence.
           </motion.p>
           <motion.div
-            className="bg-white bg-opacity-10 backdrop-blur-md rounded-lg p-8 shadow-lg"
+            id="enquiry"
+            className="scroll-mt-28 bg-white bg-opacity-10 backdrop-blur-md rounded-lg p-8 shadow-lg"
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             {isSubmitted ? (
-              <div className="text-center text-white">
-                <h2 className="text-2xl font-bold mb-4">Thank You for Reaching Out!</h2>
+              <div role="status" className="text-center text-white">
+                <h2 className="text-2xl font-bold mb-4">Enquiry accepted</h2>
                 <p>
-                  Your message has been sent. The Kerala team replies within 24–48 hours on Monday to Saturday. Check the inbox you entered, including spam.
+                  Our form service accepted your enquiry. If you need to add details or you don’t hear back, email the team directly.
                 </p>
                 <p className="mt-4">
                   To write directly, email{" "}
@@ -151,10 +180,17 @@ export default function ContactClient() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
                 >
-                  Get in Touch with Our Kerala Team
+                  {agencyEnquiry ? "Discuss a UK agency project" : "Request a project estimate"}
                 </motion.h2>
+                {serviceLabel && <p className="mb-3 text-sm text-gray-200">Selected service: {serviceLabel}. You can change it below.</p>}
+                {agencyEnquiry && <p className="mb-3 text-sm text-gray-200">Send the scope, deadline and any white-label or handover requirements to our Kerala team.</p>}
+                <div className="mb-6 flex flex-wrap gap-3 text-sm font-semibold text-white">
+                  <a className="underline" href={`mailto:hello@digitalproductsolutions.in?subject=${encodeURIComponent(subject)}`}>Open email draft</a>
+                  <a className="underline" href={whatsappUrl(whatsappPrefill)}>Open WhatsApp chat</a>
+                </div>
+                <p className="mb-6 text-sm text-gray-200">Email and WhatsApp open a draft or chat. You send it yourself.</p>
                 <form
-                  action="https://formsubmit.co/digitalproductkerala@gmail.com"
+                  action={`https://formsubmit.co/ajax/${business.emailLeads}`}
                   method="POST"
                   onSubmit={handleFormSubmit}
                   onFocusCapture={markFormStart}
@@ -202,33 +238,30 @@ export default function ContactClient() {
                       id="service"
                       name="service"
                       className="w-full px-3 py-2 bg-white bg-opacity-10 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white"
-                      defaultValue=""
+                      value={service}
+                      onChange={(event) => setService(event.target.value)}
                     >
                       <option value="" className="text-gray-800">Select a service</option>
-                      <option value="website" className="text-gray-800">Website</option>
-                      <option value="ecommerce" className="text-gray-800">E-commerce</option>
-                      <option value="software" className="text-gray-800">Software</option>
-                      <option value="app" className="text-gray-800">Mobile app</option>
-                      <option value="seo" className="text-gray-800">SEO</option>
-                      <option value="automation" className="text-gray-800">WhatsApp / automation</option>
-                      <option value="other" className="text-gray-800">Something else</option>
+                      {Object.entries(enquiryServices).map(([value, label]) => (
+                        <option key={value} value={value} className="text-gray-800">{label}</option>
+                      ))}
                     </select>
                   </div>
                   <div>
                     <label htmlFor="location" className="block text-sm font-medium mb-2 text-white">
-                      Town / district
+                      Town, city or region
                     </label>
                     <input
                       type="text"
                       id="location"
                       name="location"
                       className="w-full px-3 py-2 bg-white bg-opacity-10 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white placeholder-gray-300"
-                      placeholder="e.g. Trivandrum, Kollam"
+                      placeholder={market === "uk" ? "e.g. London, Birmingham" : "e.g. Trivandrum, Kollam"}
                     />
                   </div>
                   <div>
                     <label htmlFor="budget" className="block text-sm font-medium mb-2 text-white">
-                      Budget range (optional)
+                      Budget range in INR (optional)
                     </label>
                     <select
                       id="budget"
@@ -262,7 +295,10 @@ export default function ContactClient() {
                   </div>
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="_template" value="table" />
-                  <input type="hidden" name="_honeypot" value="" />
+                  <input type="text" name="_honey" hidden tabIndex={-1} autoComplete="off" aria-hidden="true" />
+                  <input type="hidden" name="_subject" value={subject} />
+                  {market && <input type="hidden" name="market" value={market} />}
+                  {agencyEnquiry && <input type="hidden" name="enquiry_type" value="UK agency partnership" />}
                   {submitError && <p role="alert" className="text-sm font-semibold text-red-100">{submitError}</p>}
                   <button
                     type="submit"

@@ -1,14 +1,15 @@
 import DiasporaPage from "@/components/seo/DiasporaPage";
-import { diaspora } from "@/content/diaspora";
+import { diasporaMarket } from "@/content/marketDiaspora";
 import { pageMetadata } from "@/lib/seo";
 
-const content = diaspora("/gcc-malayali-business-digital-solutions");
+const content = diasporaMarket("gcc");
 
 export const metadata = pageMetadata({
   title: content.metaTitle,
   description: content.metaDescription,
   path: content.path,
   absoluteTitle: content.absoluteTitle,
+  locale: "en_SA",
 });
 
 export default function Page() {
