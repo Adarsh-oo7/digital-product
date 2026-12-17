@@ -27,6 +27,7 @@ type SnowDriftProps = React.DetailedHTMLProps<
     "santa-gifts"?: string;
     "santa-message"?: string;
     "santa-scale"?: string;
+    "storage-key"?: string;
   },
   HTMLElement
 >;

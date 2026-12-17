@@ -28,9 +28,19 @@ export default function WinterSnowDrift() {
 
   return (
     <div suppressHydrationWarning>
+      <style>{`
+        snow-drift::part(dock),
+        snow-drift::part(toggle),
+        snow-drift::part(wheel-trigger) {
+          display: none !important;
+          visibility: hidden !important;
+          pointer-events: none !important;
+        }
+      `}</style>
       <snow-drift
         mode="normal"
         controls="false"
+        storage-key="none"
         bury="off"
         max-floor-height="44px"
         surfaces="footer, .snow-surface"
