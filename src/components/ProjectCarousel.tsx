@@ -201,6 +201,22 @@ export default function ProjectGrid() {
           </div>
         </div>
 
+        <nav aria-label="Official in-house project websites and LinkedIn pages" className="mt-8">
+          <ul className="flex flex-wrap justify-center gap-x-8 gap-y-4 text-sm text-gray-700">
+            {[
+              { name: "Kerala Sellers", website: "https://www.keralasellers.in/", linkedin: "https://www.linkedin.com/showcase/kerala-sellers/" },
+              { name: "KPSC Master", website: "https://www.kpscmaster.in/", linkedin: "https://in.linkedin.com/showcase/kpsc-master/" },
+              { name: "DPS Gaming Hub", website: "https://gaming.digitalproductsolutions.in/", linkedin: "https://in.linkedin.com/showcase/dps-gaming-hub/" },
+            ].map(({ name, website, linkedin }) => (
+              <li key={name} className="text-center">
+                <a href={website} target="_blank" rel="noopener noreferrer" className="font-semibold text-gray-900 underline underline-offset-2 hover:text-blue-600">{name}</a>
+                <span className="mx-2" aria-hidden="true">·</span>
+                <a href={linkedin} target="_blank" rel="noopener noreferrer" aria-label={`${name} on LinkedIn`} className="underline underline-offset-2 hover:text-blue-600">LinkedIn</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
         {/* CTA */}
         <div className="text-center mt-12">
           <a
