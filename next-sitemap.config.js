@@ -38,6 +38,7 @@ const ALLOW = new Set([
   '/app-development',
   '/app-development-kerala',
   '/seo-services',
+  '/ai-search-seo-kerala',
   '/business-automation',
   '/ai-powered-solutions',
   '/ai-automation-for-businesses-kerala',

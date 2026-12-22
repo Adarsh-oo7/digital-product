@@ -254,7 +254,7 @@ export default function SEOServicesPage() {
                   <strong>
                     Content and structured data:
                   </strong>{" "}
-                  Clarify service pages, connect them to relevant work, and add accurate structured data where supported. No placement in AI answers is promised.
+                  Clarify service pages, connect them to relevant work, and add accurate structured data where supported. No placement in AI answers is promised. For a dedicated visibility baseline and audit, see <Link href="/ai-search-seo-kerala" className="font-semibold text-green-800 underline">AI search SEO and AEO/GEO services</Link>.
                 </div>
               </li>
               <li className="flex items-start gap-3">

@@ -74,7 +74,8 @@ export const htmlSitemapGroups: { heading: string; links: { href: string; label:
   {
     heading: "SEO & Digital Marketing",
     links: [
-      { href: "/seo-services", label: "Best SEO & AI SEO Company in Kerala" },
+      { href: "/seo-services", label: "Technical, Local & E-commerce SEO Kerala" },
+      { href: "/ai-search-seo-kerala", label: "AI Search Visibility Audit (AEO & GEO)" },
       { href: "/local-seo-kerala", label: "Local Google Maps SEO Kerala" },
       { href: "/google-ads-management-kerala", label: "Google Ads & PPC Management Kerala" },
       { href: "/digital-marketing-trivandrum", label: "Best Digital Marketing Company Trivandrum" },
