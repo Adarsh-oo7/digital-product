@@ -54,7 +54,7 @@ export default function WebDevelopmentThrissurPage() {
         name: "How much does website or software development cost in Thrissur?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Business websites in Thrissur start at ₹5,000–₹8,000 (3–5 days), corporate/multi-page sites at ₹10,000–₹18,000, and custom CRM, POS billing, or e-commerce platforms at ₹15,000–₹35,000+ with 100% source-code ownership.",
+          text: "Published indicative budgets start at ₹5,000 for business websites; multi-page corporate sites and custom CRM, POS billing or e-commerce are quoted according to pages, integrations and workflows. Agree delivery, code ownership, licence exclusions, renewals and support in writing.",
         },
       },
       {
@@ -62,7 +62,7 @@ export default function WebDevelopmentThrissurPage() {
         name: "Do you build specialized websites and CRM for Thrissur jewellery, textiles, and clinics?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. We build high-trust catalogue & e-commerce websites for Thrissur jewellery showrooms and textile brands, plus patient appointment websites and WhatsApp follow-up CRMs for clinics and hospitals.",
+          text: "We can scope catalogue or e-commerce websites for jewellery and textiles, and appointment enquiry and follow-up systems for clinics. We confirm requirements, pricing, security and payment eligibility before building.",
         },
       },
     ],
@@ -94,9 +94,9 @@ export default function WebDevelopmentThrissurPage() {
             <span className="text-amber-600">Thrissur</span>
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Built for Thrissur&apos;s highest-growth sectors — <strong>jewellery showrooms, textile
-            brands, hospitals, coaching centres, and NRI-funded enterprises</strong>. Get fast Next.js
-            websites, custom CRM/ERP software, and local SEO starting at <strong>₹5,000</strong>.
+            For businesses in Thrissur and nearby towns — <strong>jewellery showrooms, textile
+            brands, hospitals, coaching centres, and NRI-funded enterprises</strong>. Work with our team in Korani on Next.js
+            websites, custom CRM/ERP software and local SEO. Published website packages start at <strong>₹5,000</strong>.
           </p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link
@@ -111,7 +111,7 @@ export default function WebDevelopmentThrissurPage() {
               rel="noopener noreferrer"
               className="border border-gray-300 bg-white px-8 py-3.5 rounded-full font-semibold hover:bg-gray-100 transition"
             >
-              WhatsApp Senior Engineer
+              WhatsApp a Developer
             </a>
           </div>
         </div>
@@ -119,7 +119,7 @@ export default function WebDevelopmentThrissurPage() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
           {[
             { title: "Jewellery & Textile Stores", href: "/jewellery-website-kerala", desc: "Gold-rate display, WhatsApp catalogue enquiries & Razorpay e-commerce." },
-            { title: "Hospitals & Clinics", href: "/clinic-website-development-kerala", desc: "Doctor schedules, online booking & Google Maps #1 healthcare SEO." },
+            { title: "Hospitals & Clinics", href: "/clinic-website-development-kerala", desc: "Doctor schedules, appointment enquiries and accurate healthcare service pages." },
             { title: "POS & GST Billing Software", href: "/pos-billing-software-kerala", desc: "Multi-branch retail, supermarket & hotel billing with inventory." },
             { title: "Coaching & LMS Portals", href: "/lms-development-company-kerala", desc: "Mock tests, student admission CRM & video course platforms." },
           ].map((item) => (
@@ -143,7 +143,7 @@ export default function WebDevelopmentThrissurPage() {
             Whether you need an <strong>e-commerce website in Thrissur</strong> for gold, textiles,
             or Ayurvedic products, or a <strong>web &amp; software development company in Chalakudy
             or Irinjalakuda</strong> for clinics, wholesalers, and NRI businesses, we deliver
-            Next.js + Razorpay/UPI platforms in 5–14 days with direct engineer WhatsApp support.
+            Next.js websites and scoped checkout integrations. Agree catalogue, payment-provider eligibility, launch milestones and developer support in writing before work starts.
           </p>
           <div className="flex flex-wrap gap-3 text-sm">
             <Link href="/ecommerce-website-development-kerala" className="px-4 py-2 bg-white rounded-full border border-amber-200 text-amber-800 font-medium hover:bg-amber-100">

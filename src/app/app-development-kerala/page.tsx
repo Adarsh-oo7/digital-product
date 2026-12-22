@@ -34,7 +34,7 @@ export default function AppDevelopmentKeralaPage() {
         "name": "How much does custom app development in Kerala cost?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For small businesses and local startups, custom Android & iOS mobile apps start at a transparent rate of ₹25,000 for a Lite MVP catalog. Standard e-commerce or booking apps with backend admin dashboards cost around ₹50,000+, and complex enterprise solutions with custom database syncs start at ₹1,20,000+."
+          "text": "Published starting budgets are ₹25,000 for a Lite MVP catalog, ₹50,000 for a custom app and ₹1,20,000 for an enterprise platform. The proposal confirms platforms, features, hosting, store accounts and support before work starts."
         }
       },
       {
@@ -42,15 +42,15 @@ export default function AppDevelopmentKeralaPage() {
         "name": "Which platforms and frameworks do you use for app building?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We specialize in cross-platform framework development using Flutter and React Native. This allows us to write a single, clean codebase that runs natively on both Google Android and Apple iOS, cutting your design and maintenance costs in half."
+          "text": "We scope Flutter or React Native for shared Android and iOS development where suitable. Platform-specific features and device testing are agreed before the build."
         }
       },
       {
         "@type": "Question",
-        "name": "How do you compare to other app firms in Kerala like Noviindus?",
+        "name": "What should I compare when choosing an app development team?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Unlike traditional firms like Noviindus, we show our pricing tiers openly on our page. Additionally, we put clients in direct contact with engineers rather than non-technical account managers, deliver standard projects in 7 days, and bundle Google SEO setup as standard."
+          "text": "Compare the written scope, supported devices, acceptance tests, milestones, third-party costs, code handover and support plan. You can discuss technical requirements directly with our developers."
         }
       },
       {
@@ -58,7 +58,7 @@ export default function AppDevelopmentKeralaPage() {
         "name": "Do I own the full application source code?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, absolutely. Once final payments are processed, we transfer 100% intellectual property rights, database structures, and compiler assets directly to you. We do not charge recurring license fees to run your software."
+          "text": "We agree repository access, custom source-code ownership, third-party licence exclusions, hosting and data handover in the written proposal."
         }
       },
       {
@@ -66,7 +66,7 @@ export default function AppDevelopmentKeralaPage() {
         "name": "Will you upload my app to the Google Play Store & Apple App Store?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, our engineers handle the entire app deployment process. We compile release builds, prepare store listing graphics, configure developer accounts, and ensure compliance with Google and Apple submission guidelines."
+          "text": "We can prepare release builds and assist with developer accounts and store submission where scoped. Final approval depends on Google or Apple review and compliance requirements."
         }
       },
       {
@@ -74,7 +74,7 @@ export default function AppDevelopmentKeralaPage() {
         "name": "Do you provide offline functionality in your apps?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. We design apps with local caching databases (such as Hive or SQLite) so that critical features (like product listings or user records) function seamlessly even without active internet connections."
+          "text": "If your app needs offline features, we agree what can be cached, secured and synchronized when connectivity returns. Not every action can work offline."
         }
       }
     ]
@@ -135,9 +135,8 @@ export default function AppDevelopmentKeralaPage() {
           </h1>
 
           <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Scale your brand with high-performance mobile applications starting at just ₹25,000. We are a trusted 
-            <strong> mobile app development company in Kerala</strong> offering flat pricing, direct developer collaboration, 
-            and 7-day fast-track MVP deliveries.
+            Plan an Android or iOS app with our{" "}
+            <strong>mobile app development team in Kerala</strong>. Published starting budgets begin at ₹25,000. Agree your app features, device support, testing, timeline and handover directly with the developers.
           </p>
 
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
@@ -162,39 +161,39 @@ export default function AppDevelopmentKeralaPage() {
         <div className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100 mb-20">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl font-bold text-gray-900 mb-6 text-center">
-              The Problem with Typical App Development Agencies in Kerala
+              What to check before you choose an app development team
             </h2>
             <p className="text-gray-600 leading-relaxed mb-6">
-              When searching for developers, you will find major agencies like <strong>Noviindus</strong>. Although they have worked with many brands, typical local software firms have significant structural gaps that cause operational friction:
+              Before agreeing a project, use these four checks to compare proposals and avoid ambiguity.
             </p>
             <ul className="space-y-4 mb-8 text-gray-600">
               <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
+                <span className="text-green-600 font-bold text-lg">✔</span>
                 <div>
-                  <strong>Obscure Quotations:</strong> They refuse to state pricing publicly. You are forced to schedule multiple meetings just to obtain an initial quote, which is often inflated based on your company's revenue.
+                  <strong>Written scope and cost:</strong> Agree users, screens, integrations, third-party costs and milestones before paying for development.
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
+                <span className="text-green-600 font-bold text-lg">✔</span>
                 <div>
-                  <strong>Generic Code & Bloat:</strong> Many agencies rely on pre-existing generic templates that load slowly, causing users to uninstall.
+                  <strong>Device and performance tests:</strong> Test agreed Android and iOS devices, launch time, data use and the important customer journey in staging.
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
+                <span className="text-green-600 font-bold text-lg">✔</span>
                 <div>
-                  <strong>Account Manager Middleware:</strong> Technical details are filtered through non-technical account managers, causing delays, miscommunications, and missed launch targets.
+                  <strong>Developer communication:</strong> Identify who handles technical decisions, reviews, defects and launch acceptance.
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <span className="text-red-500 font-bold text-lg">❌</span>
+                <span className="text-green-600 font-bold text-lg">✔</span>
                 <div>
-                  <strong>No Local SEO Integration:</strong> They deliver an app but leave you to figure out how to rank it on Google or attract installs.
+                  <strong>Launch and discovery:</strong> Agree app-store submissions, website discovery and analytics separately where needed. No ranking or download guarantee.
                 </div>
               </li>
             </ul>
             <p className="text-gray-600 leading-relaxed text-center font-medium bg-purple-50 p-6 rounded-2xl border border-purple-100">
-              💡 <strong>The Digital Product Solutions Difference:</strong> We provide flat pricing, put you in direct contact with the developers, compile Release builds in 7 days, and bundle Local SEO setups to kickstart your growth.
+              💡 <strong>The Digital Product Solutions Difference:</strong> We discuss the project directly with you, confirm a written estimate and milestones, and test the agreed release before handover.
             </p>
           </div>
         </div>
@@ -211,7 +210,7 @@ export default function AppDevelopmentKeralaPage() {
                 <span className="p-2 bg-purple-100 text-purple-600 rounded-lg text-sm">📱</span> Cross-Platform (Flutter / React Native)
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                We build high-performance applications using Flutter and React Native. This enables a single shared codebase to run natively on both Google Android and Apple iOS platforms, cutting your initial investment and maintenance costs by 40%.
+                We build high-performance applications using Flutter and React Native. A shared codebase can reduce duplicate development work; native modules, device tests and support needs vary by project.
               </p>
               <ul className="text-xs text-gray-500 space-y-2">
                 <li>✔ Shared React Native / Flutter components</li>
@@ -225,11 +224,11 @@ export default function AppDevelopmentKeralaPage() {
                 <span className="p-2 bg-green-100 text-green-600 rounded-lg text-sm">🔒</span> Secure Backend & Payments
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                Our team integrates secure databases, user authentication modules (OAuth/OTP), and local payment channels (Razorpay, UPI, PayU) compliant with strict Reserve Bank of India standards.
+                We scope authentication, database access and payment gateway integrations. Merchant eligibility, gateway rules, security requirements and test access are checked before integration.
               </p>
               <ul className="text-xs text-gray-500 space-y-2">
                 <li>✔ Secure PostgreSQL / Firebase database setups</li>
-                <li>✔ Payment gateway integrations with low transaction fees</li>
+                <li>✔ Payment gateway integrations subject to eligibility and provider fees</li>
                 <li>✔ Session tokens and data encryption</li>
               </ul>
             </div>
@@ -253,12 +252,12 @@ export default function AppDevelopmentKeralaPage() {
                 <span className="p-2 bg-orange-100 text-orange-600 rounded-lg text-sm">🚀</span> Store Submission & Support
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                We manage the entire submission process, compile release bundles, prepare promotional store graphics, and handle compliance audits until the app is successfully live. Every plan includes 3 months of free post-launch support.
+                We can prepare release bundles, store assets and submission support as agreed. Google and Apple decide approval; ongoing maintenance and third-party costs are confirmed in the proposal.
               </p>
               <ul className="text-xs text-gray-500 space-y-2">
                 <li>✔ Google Play Console deployment</li>
                 <li>✔ Apple App Store Connect configuration</li>
-                <li>✔ 3 Months free debugging & crash support</li>
+                <li>✔ Scoped debugging and crash support</li>
               </ul>
             </div>
           </div>
@@ -268,19 +267,19 @@ export default function AppDevelopmentKeralaPage() {
         <div className="mb-20">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Transparent App Packages</h2>
           <p className="text-center text-gray-500 mb-12 max-w-xl mx-auto">
-            Choose the scope that matches your business model. Flat rates, 100% code ownership.
+            Published starting budgets for planning only. Confirm features, ownership, licences, review dates and support in a written estimate.
           </p>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white border border-gray-100 p-8 rounded-3xl shadow-sm">
               <h3 className="font-bold text-gray-900 text-xl mb-2">Lite MVP</h3>
               <p className="text-gray-500 text-xs mb-6">Ideal for product catalogs, basic listings, and startup concepts.</p>
-              <div className="text-3xl font-bold text-gray-900 mb-6">₹25,000</div>
+              <div className="text-3xl font-bold text-gray-900 mb-6">From ₹25,000</div>
               <ul className="space-y-3 text-sm text-gray-600 mb-8 border-t border-gray-100 pt-6">
                 <li>✔ Hybrid Android & iOS Build</li>
                 <li>✔ Basic Content Dashboard</li>
                 <li>✔ WhatsApp order button</li>
-                <li>✔ 7-Day Fast-Track Delivery</li>
-                <li>✔ 100% Source Code Ownership</li>
+                <li>✔ Agreed milestones and delivery plan</li>
+                <li>✔ Agreed source-code handover</li>
               </ul>
               <Link href="/contact" className="block text-center bg-gray-900 text-white py-3 rounded-full font-semibold hover:bg-black transition text-sm">
                 Get Started
@@ -291,13 +290,13 @@ export default function AppDevelopmentKeralaPage() {
               <span className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-purple-500 text-white text-xs px-3 py-1 rounded-full font-bold uppercase">Popular</span>
               <h3 className="font-bold text-gray-900 text-xl mb-2">Custom App</h3>
               <p className="text-gray-500 text-xs mb-6">Ideal for retail shops, delivery apps, and clinic scheduling systems.</p>
-              <div className="text-3xl font-bold text-gray-900 mb-6">₹50,000</div>
+              <div className="text-3xl font-bold text-gray-900 mb-6">From ₹50,000</div>
               <ul className="space-y-3 text-sm text-gray-600 mb-8 border-t border-gray-100 pt-6">
                 <li>✔ Native-feel Android & iOS compilations</li>
                 <li>✔ Custom Admin Control Panel</li>
                 <li>✔ Razorpay / UPI Integration</li>
                 <li>✔ Google Maps integration</li>
-                <li>✔ 3 Months Free Maintenance Support</li>
+                <li>✔ Scoped maintenance support</li>
               </ul>
               <Link href="/contact" className="block text-center bg-purple-600 text-white py-3 rounded-full font-semibold hover:bg-purple-700 transition text-sm">
                 Get Started
@@ -313,7 +312,7 @@ export default function AppDevelopmentKeralaPage() {
                 <li>✔ Advanced offline data caching</li>
                 <li>✔ Real-time updates & notifications</li>
                 <li>✔ Integration with ERP systems (like Odoo)</li>
-                <li>✔ Direct engineer access & priority SLA</li>
+                <li>✔ Direct engineer access and agreed support terms</li>
               </ul>
               <Link href="/contact" className="block text-center bg-gray-900 text-white py-3 rounded-full font-semibold hover:bg-black transition text-sm">
                 Get Quote
@@ -330,10 +329,10 @@ export default function AppDevelopmentKeralaPage() {
                 Smarter Apps Powered by AI & WhatsApp
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6 text-sm">
-                A stand-alone mobile application is useless without automated engagement. We build intelligence directly into your app.
+                Automation can support the app when it solves a clear user or business need.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6 text-sm">
-                Our integrations include **automated WhatsApp invoice delivery, OTP logins, and conversational AI booking assistants** as core features, not expensive add-ons. When a customer orders or schedules via your app, they immediately receive a beautiful receipt and follow-up alerts directly on WhatsApp, keeping retention rates high.
+                Optional automation can include approved WhatsApp receipts and reminders, OTP logins or AI booking requests. We agree integrations, privacy, provider fees, template approvals and human handoff before including them in the estimate.
               </p>
             </div>
             <div className="space-y-4">
@@ -346,7 +345,7 @@ export default function AppDevelopmentKeralaPage() {
               <div className="p-4 bg-green-50 border border-green-100 rounded-xl">
                 <span className="font-bold text-green-700 block text-sm mb-1">🤖 In-App AI Chatbot Assistants</span>
                 <p className="text-xs text-gray-600 leading-relaxed">
-                  Reduce support costs with an in-app AI bot that solves customer questions, files tickets, and records booking requests.
+                  Scope an in-app assistant for approved answers, support requests and handoff to staff.
                 </p>
               </div>
             </div>
@@ -355,9 +354,9 @@ export default function AppDevelopmentKeralaPage() {
 
         {/* SECTION: WHY TRIVANDRUM & KERALA BUSINESSES CHOOSE US */}
         <div className="mb-20 bg-purple-50 border border-purple-100 rounded-3xl p-8 md:p-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Kerala Businesses Choose Digital Product Solutions</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Example app workflows for Kerala businesses</h2>
           <p className="text-gray-600 leading-relaxed mb-8 text-sm max-w-3xl">
-            Based in Trivandrum, we design applications with a deep understanding of local business patterns and demographics:
+            Based in Trivandrum, our team can scope workflows like these. They are illustrative ideas, not claims of completed client apps:
           </p>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
             <div className="bg-white p-5 rounded-2xl border border-gray-100">
@@ -385,17 +384,10 @@ export default function AppDevelopmentKeralaPage() {
         <div className="mb-20">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
           <div className="space-y-6 max-w-3xl mx-auto">
-            {[
-              { q: "How much does custom app development in Kerala cost?", a: "For small businesses, custom Android & iOS mobile apps start at a transparent rate of ₹25,000 for a Lite MVP catalog. Standard e-commerce or booking apps with dashboards cost around ₹50,000+, and complex enterprise solutions start at ₹1,20,000+." },
-              { q: "Which platforms and frameworks do you use for app building?", a: "We specialize in cross-platform framework development using Flutter and React Native, compiling a single codebase that runs natively on both Android and iOS." },
-              { q: "How do you compare to other app firms in Kerala like Noviindus?", a: "Unlike traditional firms, we show our pricing tiers openly on our page. We put clients in direct contact with engineers, deliver standard packages in 7 days, and bundle Google SEO setup." },
-              { q: "Do I own the full application source code?", a: "Yes, absolutely. Once final payments are processed, we transfer 100% intellectual property rights and database structures directly to you." },
-              { q: "Will you upload my app to the Google Play Store & Apple App Store?", a: "Yes, our engineers handle the entire app deployment process. We compile release builds, configure developer accounts, and ensure compliance with submission guidelines." },
-              { q: "Do you provide offline functionality in your apps?", a: "Yes. We design apps with local caching databases (such as Hive or SQLite) so that critical features function seamlessly even without active internet connections." }
-            ].map((item, idx) => (
+            {faqSchema.mainEntity.map((item, idx) => (
               <div key={idx} className="bg-white rounded-2xl border border-gray-100 p-6">
-                <h3 className="font-semibold text-gray-900 mb-2">{item.q}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.a}</p>
+                <h3 className="font-semibold text-gray-900 mb-2">{item.name}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{item.acceptedAnswer.text}</p>
               </div>
             ))}
           </div>
@@ -407,14 +399,14 @@ export default function AppDevelopmentKeralaPage() {
           <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-purple-400 rounded-full opacity-20"></div>
           <h2 className="text-4xl font-bold mb-4">Build Your Custom Mobile App</h2>
           <p className="mb-8 text-purple-100 max-w-xl mx-auto text-base">
-            Discuss your application idea directly with our engineers. We provide free UI wireframes and a detailed timeline breakdown.
+            Tell us your first user journey, platforms, integrations and target launch date. We can discuss the project and scope the design and timeline.
           </p>
           <div className="flex justify-center flex-wrap gap-4">
             <Link href="/contact" className="px-8 py-4 font-semibold rounded-full bg-white text-purple-600 shadow-md hover:bg-gray-100 transition duration-300">
               Request Free Consultation
             </Link>
-            <Link href="https://wa.me/919400355185?text=Hi%2C%20I%20need%20a%20free%20mobile%20app%20wireframe" className="px-8 py-4 font-semibold rounded-full bg-purple-700 text-white border border-white/20 hover:bg-purple-800 transition duration-300">
-              💬 WhatsApp Us (Reply in 10 Min)
+            <Link href="https://wa.me/919400355185?text=Hi%2C%20I%20want%20to%20scope%20a%20mobile%20app%20project" className="px-8 py-4 font-semibold rounded-full bg-purple-700 text-white border border-white/20 hover:bg-purple-800 transition duration-300">
+              💬 WhatsApp a Developer
             </Link>
           </div>
         </div>

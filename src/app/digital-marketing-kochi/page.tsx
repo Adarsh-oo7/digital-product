@@ -3,9 +3,9 @@ import { pageMetadata } from "@/lib/seo";
 import { business, SITE_URL } from "@/lib/business";
 
 export const metadata = pageMetadata({
-  title: "Digital Marketing, SEO Cochin & AI SEO Agency | ₹3,000/mo",
+  title: "Digital Marketing Agency Kochi | Local SEO & Google Ads",
   description:
-    "ROI-focused digital marketing, SEO Cochin & Google Ads agency in Kochi (Kakkanad, Edappally & Ernakulam). Local Maps 3-Pack & AI SEO from ₹3,000/mo.",
+    "Local SEO, Google Ads and WhatsApp lead automation for Kochi and Ernakulam businesses. Work directly with our Kerala team. Request a scoped marketing audit.",
   path: "/digital-marketing-kochi",
   absoluteTitle: true,
   keywords: [
@@ -26,7 +26,7 @@ export default function DigitalMarketingKochiPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Digital Marketing & AI SEO Agency in Kochi",
+    name: "Digital Marketing, Local SEO and Google Ads for Kochi Businesses",
     provider: {
       "@type": "LocalBusiness",
       "@id": `${SITE_URL}/#organization`,
@@ -54,15 +54,15 @@ export default function DigitalMarketingKochiPage() {
         name: "How much do digital marketing services cost in Kochi?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Our digital marketing plans for Kochi businesses start at ₹3,000/month for Social Media & Local Presence, ₹5,000/month for Technical & Local Google Maps SEO, and ₹10,000/month for managed Google Search Ads, Meta Ads & WhatsApp lead capture.",
+          text: "Published starting rates are ₹3,000/month for social media and local presence, ₹5,000/month for technical and local SEO, and ₹10,000/month for managed advertising and lead workflows. Confirm deliverables, advertising spend, platform fees and the monthly estimate in writing.",
         },
       },
       {
         "@type": "Question",
-        name: "Can you rank my Kochi business in Google Maps 3-Pack and ChatGPT / AI Overviews?",
+        name: "Can you improve my Kochi business visibility in Google Maps and AI search?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. We optimize your Google Business Profile, local Ernakulam citations, LocalBusiness/FAQPage JSON-LD schema, and llms.txt entity signals — backed by 189,800+ verified Google Search Console impressions across our active portfolio.",
+          text: "We review service information, your Google Business Profile, relevant citations, page relevance and structured data. Search and Maps positions depend on multiple factors; placement in Google Maps or AI answers is not guaranteed.",
         },
       },
       {
@@ -70,7 +70,7 @@ export default function DigitalMarketingKochiPage() {
         name: "Do you handle Google Ads and WhatsApp lead automation for Kochi clinics and real estate?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. We build high-converting landing pages paired with Google Search Ads and instant WhatsApp Cloud API auto-responders so every Kochi enquiry is qualified in seconds.",
+          text: "We can scope landing pages, ad campaigns and approved WhatsApp workflows. For clinics, the workflow should avoid unnecessary sensitive patient information and pass clinical questions to qualified staff.",
         },
       },
     ],
@@ -95,17 +95,15 @@ export default function DigitalMarketingKochiPage() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
           <span className="inline-block bg-emerald-100 text-emerald-700 text-sm px-4 py-1.5 rounded-full mb-4 font-semibold">
-            Kochi &amp; Ernakulam Growth Agency · Verified 189,800+ GSC Impressions
+            Serving Kochi &amp; Ernakulam from our Korani office
           </span>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
             Digital Marketing,{" "}
-            <span className="text-emerald-600">SEO Cochin &amp; AI SEO Agency</span>
+            <span className="text-emerald-600">SEO &amp; Google Ads for Kochi Businesses</span>
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Stop paying Kochi marketing agencies for vanity likes. Digital Product Solutions pairs{" "}
-            <strong>Technical &amp; AI SEO, Google Maps 3-Pack domination, Google Search Ads, and
-            WhatsApp lead automation</strong> starting at <strong>₹3,000/month</strong> — engineered
-            for real enquiries across Kochi, Kakkanad, Edappally, Aluva, and Vyttila.
+            Get found by customers looking for your services in Kochi, Kakkanad, Edappally, Aluva and Vyttila. Our Kerala team combines{" "}
+            <strong>technical SEO, Google Business Profile support, Search Ads and WhatsApp lead workflows</strong> where they fit your business. Published plans start at <strong>₹3,000/month</strong>; we agree the scope and separate advertising spend before work starts.
           </p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link
@@ -128,19 +126,19 @@ export default function DigitalMarketingKochiPage() {
         <div className="grid md:grid-cols-3 gap-6 mb-16">
           {[
             {
-              title: "AI SEO & Google Maps 3-Pack",
+              title: "Technical SEO & Google Maps",
               price: "From ₹5,000 / month",
-              desc: "Rank for 'near me' & Kochi city keywords across Google Search, Google Maps, ChatGPT & Perplexity with schema + Core Web Vitals.",
+              desc: "Review service pages, Google Business Profile, site performance and relevant business citations. Improve discoverability without promising rankings or AI placements.",
             },
             {
               title: "Google Ads & Meta Lead Gen",
               price: "From ₹10,000 / month",
-              desc: "High-intent Search & Instagram campaigns with dedicated landing pages and GA4 WhatsApp/call conversion tracking.",
+              desc: "Plan campaign intent, landing pages and lead tracking. Separate advertisement spend from management fees, and distinguish button clicks from actual enquiries.",
             },
             {
               title: "WhatsApp Automation & CRM",
               price: "From ₹10,000 one-time",
-              desc: "24/7 AI WhatsApp bots that qualify Kochi prospects, send brochures/pricing, and book appointments automatically.",
+              desc: "Scope approved WhatsApp replies, brochure requests and appointment handoffs. Connect booking systems only when eligible access and required approvals are available.",
             },
           ].map((item) => (
             <div key={item.title} className="bg-white p-8 rounded-3xl shadow-md border border-gray-100">
@@ -153,20 +151,23 @@ export default function DigitalMarketingKochiPage() {
 
         <div className="bg-emerald-50 border border-emerald-100 rounded-3xl p-8 md:p-10 mb-12">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Kochi Industries We Help Rank #1
+            Digital marketing workflows for Kochi businesses
           </h2>
           <p className="text-gray-700 text-sm leading-relaxed mb-6">
-            We build high-intent search &amp; ad funnels for <strong>dental &amp; fertility clinics
+            We scope search and advertising workflows for <strong>dental &amp; fertility clinics
             in Panampilly Nagar</strong>, <strong>builders &amp; interior designers in Kakkanad &amp;
             Vyttila</strong>, <strong>hotels &amp; resorts in Fort Kochi</strong>, and{" "}
             <strong>B2B exporters &amp; retail brands in Aluva &amp; Edappally</strong>.
+          </p>
+          <p className="text-gray-700 text-sm leading-relaxed mb-6">
+            See how our team built dedicated service pages and enquiry routes for <Link href="/work" className="font-medium underline">our Care N Cure case study in the project portfolio</Link>. It is an overseas healthcare website project, not a Kochi ranking guarantee.
           </p>
           <div className="flex flex-wrap gap-3 text-sm">
             <Link href="/web-development-kochi" className="px-4 py-2 bg-white rounded-full border border-emerald-200 text-emerald-700 font-medium hover:bg-emerald-100">
               Web Development Company in Kochi →
             </Link>
             <Link href="/seo-services" className="px-4 py-2 bg-white rounded-full border border-emerald-200 text-emerald-700 font-medium hover:bg-emerald-100">
-              Best SEO &amp; AI SEO Company Kerala →
+              Technical and local SEO services →
             </Link>
             <Link href="/google-ads-management-kerala" className="px-4 py-2 bg-white rounded-full border border-emerald-200 text-emerald-700 font-medium hover:bg-emerald-100">
               Google Ads Management Kerala →

@@ -31,8 +31,8 @@ export default function AIPoweredSolutionsPage() {
     "mainEntity": [
       { "@type": "Question", "name": "What AI solutions do you build for businesses in Kerala?", "acceptedAnswer": { "@type": "Answer", "text": "We build custom AI chatbots (for WhatsApp and websites), intelligent lead qualification systems, predictive analysis tools, and AI agents/RAG solutions configured for your business data." } },
       { "@type": "Question", "name": "How much does AI chatbot development cost in Kerala?", "acceptedAnswer": { "@type": "Answer", "text": "AI chatbot development starts at ₹12,000 for standard customer support and FAQs. More advanced integrations with databases or custom booking engines typically range from ₹30,000 to ₹1,00,000." } },
-      { "@type": "Question", "name": "Can an AI chatbot integrate with my WhatsApp Business account?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We specialize in connecting AI chatbots (built with OpenAI, Claude, or custom LLMs) to your WhatsApp Business API, enabling 24/7 automated customer service and booking." } },
-      { "@type": "Question", "name": "How long does it take to deploy an AI system?", "acceptedAnswer": { "@type": "Answer", "text": "A custom chatbot can be built and deployed in 1 to 2 weeks. More complex AI enterprise agent integrations might take 3 to 6 weeks." } }
+      { "@type": "Question", "name": "Can an AI chatbot integrate with my WhatsApp Business account?", "acceptedAnswer": { "@type": "Answer", "text": "We can scope AI chatbots with an eligible WhatsApp Business account. Confirm approved templates, tools, consent and human handoff; bookings require compatible availability and confirmation workflows." } },
+      { "@type": "Question", "name": "How long does it take to deploy an AI system?", "acceptedAnswer": { "@type": "Answer", "text": "A delivery timeline depends on approved source material, integrations, account access and test requirements. We agree scope and acceptance milestones before the build." } }
     ]
   };
 
@@ -285,8 +285,8 @@ export default function AIPoweredSolutionsPage() {
             {[
               { q: "What AI solutions do you build for businesses in Kerala?", a: "We build custom AI chatbots (for WhatsApp and websites), intelligent lead qualification systems, predictive analysis tools, and AI agents/RAG solutions configured for your business data." },
               { q: "How much does AI chatbot development cost in Kerala?", a: "AI chatbot development starts at ₹12,000 for standard customer support and FAQs. More advanced integrations with databases or custom booking engines typically range from ₹30,000 to ₹1,00,000." },
-              { q: "Can an AI chatbot integrate with my WhatsApp Business account?", a: "Yes. We specialize in connecting AI chatbots (built with OpenAI, Claude, or custom LLMs) to your WhatsApp Business API, enabling 24/7 automated customer service and booking." },
-              { q: "How long does it take to deploy an AI system?", a: "A custom chatbot can be built and deployed in 1 to 2 weeks. More complex AI enterprise agent integrations might take 3 to 6 weeks." }
+              { q: "Can an AI chatbot integrate with my WhatsApp Business account?", a: "We can scope AI chatbots with an eligible WhatsApp Business account. Confirm approved templates, tools, consent and human handoff; bookings require compatible availability and confirmation workflows." },
+              { q: "How long does it take to deploy an AI system?", a: "A delivery timeline depends on approved source material, integrations, account access and test requirements. We agree scope and acceptance milestones before the build." }
             ].map((item, i) => (
               <div key={i} className="bg-gray-900 border border-gray-800 rounded-2xl shadow-sm p-6">
                 <h3 className="font-semibold text-white mb-2">{item.q}</h3>
