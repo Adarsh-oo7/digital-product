@@ -134,11 +134,16 @@ export const NavItems = ({ items, className, onItemClick }: NavItemsProps) => {
                         if (item.children) setDropdown(idx);
                     }}
                 >
-                    {/* Main Nav Item */}
+                    {/* Careers uses a clean document so third-party scripts cannot follow applicant data. */}
+                    {item.link === "/careers" ? (
+                        <a href={item.link} onClick={() => onItemClick?.(item)} className="relative px-3 xl:px-4 py-2 block">
+                            <span className="relative z-20 text-white hover:underline">{item.name}</span>
+                        </a>
+                    ) : (
                     <Link
                         href={item.link}
                         onClick={() => onItemClick?.(item)}
-                        className="relative px-4 py-2 block"
+                        className="relative px-3 xl:px-4 py-2 block"
                     >
                         {hovered === idx && (
                             <motion.div
@@ -156,6 +161,7 @@ export const NavItems = ({ items, className, onItemClick }: NavItemsProps) => {
                             {item.name}
                         </span>
                     </Link>
+                    )}
 
                     {/* 🔽 DROPDOWN */}
                     {item.children && dropdown === idx && (

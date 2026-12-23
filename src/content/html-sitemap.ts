@@ -12,6 +12,7 @@ export const htmlSitemapGroups: { heading: string; links: { href: string; label:
       { href: "/services", label: "All Services Overview" },
       { href: "/pricing", label: "Transparent Pricing Plans" },
       { href: "/contact", label: "Contact Us (Direct Developer Access)" },
+      { href: "/careers", label: "Careers — Full-Stack Development Internship" },
       { href: "/book", label: "Book a Consultation" },
       { href: "/certificate-verified", label: "MSME & Registered Verification" },
       { href: "/all-pages", label: "All Pages Directory" },

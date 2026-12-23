@@ -18,6 +18,7 @@ const ALLOW = new Set([
   '/work/kerala-sellers',
   '/digital-product-solutions-reviews',
   '/contact',
+  '/careers',
   '/book',
   '/adarsh-b-s',
   '/au',

@@ -2,10 +2,7 @@ import "./globals.css";
 import { Inter } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import Script from "next/script";
-import ChatbotAndSocialButtons from "@/components/ChatbotAndSocialButtons";
-import ClientCursor from "@/components/ClientCursor";
-import WinterSnowDrift from "@/components/WinterSnowDrift";
+import MarketingTools, { SiteDecorations } from "@/components/MarketingTools";
 import { business, postalAddressSchema, geoSchema, SITE_URL } from "@/lib/business";
 import type { Metadata, Viewport } from "next";
 
@@ -257,21 +254,6 @@ export default function RootLayout({
         <meta name="author" content="Adarsh B S" />
         <link rel="manifest" href="/site.webmanifest" />
 
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-W95558LF2R"
-          strategy="afterInteractive"
-        />
-
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-W95558LF2R');
-      `}
-        </Script>
-
         <link rel="icon" href="/img/logo.png" sizes="any" />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM facts for Digital Product Solutions" />
 
@@ -286,13 +268,12 @@ export default function RootLayout({
         className={`${inter.className}  text-black flex flex-col min-h-screen`}
       >
         <Navbar />
-        <ClientCursor />
-        <WinterSnowDrift />
+        <SiteDecorations />
 
         <main className="flex-grow">{children}</main>
         <Footer />
 
-        <ChatbotAndSocialButtons />
+        <MarketingTools />
       </body>
     </html>
   );

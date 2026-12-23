@@ -42,12 +42,13 @@ export default function AllPages() {
                       {link.label}
                     </span>
                     <div className="pt-2 border-t border-gray-200/50 flex items-center justify-between">
-                      <Link
-                        href={link.href}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-800 transition"
-                      >
-                        Know More <span>→</span>
-                      </Link>
+                      {link.href === "/careers" ? (
+                        <a href={link.href} className="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-800 transition">Know More <span>→</span></a>
+                      ) : (
+                        <Link href={link.href} className="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-800 transition">
+                          Know More <span>→</span>
+                        </Link>
+                      )}
                     </div>
                   </div>
                 ))}

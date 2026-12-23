@@ -27,7 +27,7 @@ export const metadata = pageMetadata({
 });
 
 export default function PrivacyPolicyPage() {
-  const lastUpdated = "September 16, 2026";
+  const lastUpdated = "December 23, 2026";
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-[#f8f9ff] via-[#f3f4fd] to-[#edeefa] text-gray-900">
@@ -111,6 +111,9 @@ export default function PrivacyPolicyPage() {
             <a href="#section-2" className="hover:text-blue-600 transition flex items-center gap-2">
               <span className="text-blue-500 font-semibold">2.</span> Information We Collect
             </a>
+            <a href="#recruitment" className="hover:text-blue-600 transition flex items-center gap-2">
+              <span className="text-blue-500 font-semibold">2A.</span> Careers & Recruitment
+            </a>
             <a href="#section-3" className="hover:text-blue-600 transition flex items-center gap-2">
               <span className="text-blue-500 font-semibold">3.</span> Meta Platform & WhatsApp Data
             </a>
@@ -188,6 +191,26 @@ export default function PrivacyPolicyPage() {
               <li><strong>Cookies & Analytics:</strong> We use aggregated web analytics (Google Analytics <code className="text-xs bg-gray-100 px-1.5 py-0.5 rounded font-mono">G-W95558LF2R</code>) and local session storage strictly to measure site speed, visitor trends, and performance.</li>
               <li><strong>Support Chat Logs:</strong> Queries submitted through our live chat widget (powered by fastbots.ai) to answer customer questions about our development capabilities.</li>
             </ul>
+          </section>
+
+          <section id="recruitment" className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-sm scroll-mt-24">
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 flex items-center gap-3">
+              <FileText className="w-6 h-6 text-blue-600 shrink-0" />
+              2A. Careers & Recruitment
+            </h2>
+            <p className="mb-4">
+              If you apply for an opportunity at Digital Product Solutions, we receive the name, email address, optional phone number, education or current study details, preferred work mode and earliest available start date, skills or project information, optional portfolio link, and CV that you choose to submit, together with your application consent.
+            </p>
+            <p className="mb-4">
+              We use application information solely to review the application, contact you about the opportunity, and manage recruitment. The CV and recruitment records are accessible to authorised recruitment staff, not published or used for marketing.
+            </p>
+            <p className="mb-4">
+              Please submit only information relevant to recruitment. Do not include government ID numbers, bank details, medical information, or other unnecessary sensitive information in your CV or application.
+            </p>
+            <p className="mb-4">
+              We retain recruitment records only as needed to manage recruitment and applicable legal obligations. You may contact our <a href="#section-10" className="font-semibold text-blue-700 underline">privacy contact</a> to request access, correction, deletion or withdrawal of your application consent.
+            </p>
+            <p className="text-gray-700">See the <a href="/careers" className="font-semibold text-blue-700 underline">careers page</a> to submit an application directly.</p>
           </section>
 
           {/* Section 3 - Meta & WhatsApp Business API */}
