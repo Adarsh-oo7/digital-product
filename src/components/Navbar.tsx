@@ -33,7 +33,7 @@ const navItems = [
   { name: "Work", link: "/work" },
   { name: "Pricing", link: "/pricing" },
   { name: "Blog", link: "/blog" },
-  { name: "Careers", link: "/careers" },
+  { name: "Internship Opening", link: "/careers" },
   { name: "Contact", link: "/contact" },
 ];
 
@@ -78,7 +78,7 @@ export default function NavbarWrapper() {
             }
             if (item.link === "/careers") {
               return (
-                <a key={item.name} href={item.link} className="text-black dark:text-white hover:text-blue-600 transition text-base font-bold" onClick={() => setIsMobileOpen(false)}>
+                <a key={item.name} href={item.link} className="text-indigo-800 dark:text-amber-200 hover:underline underline-offset-4 transition text-base font-bold" onClick={() => setIsMobileOpen(false)}>
                   {item.name}
                 </a>
               );

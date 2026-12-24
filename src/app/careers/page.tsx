@@ -6,8 +6,8 @@ import CareerApplicationForm from "./CareerApplicationForm";
 
 const path = "/careers";
 export const metadata = pageMetadata({
-  title: "Full-Stack Development Internship in Kerala | DPS Careers",
-  description: "Apply for the three-month Full-Stack Development Internship at Digital Product Solutions. Hybrid or remote software testing, QA and development support.",
+  title: "Full-Stack Development Internship in Thiruvananthapuram | DPS Careers",
+  description: "Apply for the three-month Full-Stack Development Internship at Digital Product Solutions in Korani, Thiruvananthapuram. Hybrid or remote software testing, QA and development support.",
   path,
   absoluteTitle: true,
 });
@@ -39,9 +39,9 @@ export default function CareersPage() {
         <section className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#142249] via-[#1d3270] to-[#4635a1] p-6 text-white shadow-lg sm:p-10 md:grid md:grid-cols-[1.4fr_1fr] md:gap-8 md:items-center">
           <div>
             <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white">
-              <span className="h-2 w-2 rounded-full bg-emerald-300" aria-hidden="true" /> Careers at DPS
+              <span className="h-2 w-2 rounded-full bg-emerald-300" aria-hidden="true" /> Internship Opening at DPS
             </p>
-            <h1 className="mb-4 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Start your full-stack development journey.</h1>
+            <h1 className="mb-4 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Full-Stack Development Internship</h1>
             <p className="mb-6 max-w-2xl text-base leading-relaxed text-indigo-100 sm:text-lg">Learn through hands-on software testing, frontend and backend development support, and practical engineering tasks with Digital Product Solutions.</p>
             <a href="#apply" className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 font-semibold !text-indigo-900 shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white hover:bg-indigo-50">
               Apply for the internship <ArrowRight aria-hidden="true" className="h-5 w-5" />
@@ -54,7 +54,7 @@ export default function CareersPage() {
               <div className="flex justify-between gap-4 border-b border-white/15 pb-3"><dt>Duration</dt><dd className="font-semibold text-white">3 months</dd></div>
               <div className="flex justify-between gap-4 border-b border-white/15 pb-3"><dt>Work mode</dt><dd className="text-right font-semibold text-white">Hybrid or remote</dd></div>
               <div className="flex justify-between gap-4 border-b border-white/15 pb-3"><dt>Compensation</dt><dd className="text-right font-semibold text-white">₹0–₹3,000/month*</dd></div>
-              <div className="flex justify-between gap-4"><dt>Company base</dt><dd className="text-right font-semibold text-white">Korani, Kerala</dd></div>
+              <div className="flex justify-between gap-4"><dt>Location</dt><dd className="text-right font-semibold text-white">Korani, Thiruvananthapuram</dd></div>
             </dl>
             <p className="mt-4 text-xs leading-relaxed text-indigo-100">*Project-dependent stipend, not guaranteed. Details agreed before starting.</p>
           </aside>

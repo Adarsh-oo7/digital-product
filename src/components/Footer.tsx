@@ -157,7 +157,7 @@ const Footer: React.FC = () => {
               <Link href="/digital-product-solutions-reviews" className="hover:text-blue-600 transition">Reviews</Link>
               <Link href="/pricing" className="hover:text-blue-600 transition">Pricing</Link>
               <Link href="/blog" className="hover:text-blue-600 transition">Blog</Link>
-              <a href="/careers" className="hover:text-blue-600 transition">Careers</a>
+              <a href="/careers" className="font-semibold text-blue-800 hover:underline underline-offset-2 transition">Internship Opening</a>
               <Link href="/contact" className="hover:text-blue-600 transition">Contact</Link>
               <Link href="/all-pages" className="hover:text-blue-600 transition font-semibold text-blue-700">All Pages Index</Link>
             </nav>
