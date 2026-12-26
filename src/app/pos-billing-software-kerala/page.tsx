@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/seo";
 const content: typeof posBillingSoftwareKerala = {
   ...posBillingSoftwareKerala,
   metaTitle: "Billing Software Kerala & GST POS | Retail & Restaurants",
-  metaDescription: "GST billing software for retail shops, supermarkets and restaurants in Kerala. See sample bills, setup scope, barcode scanners and book a demo.",
+  metaDescription: "Compare GST billing software in Kerala for retail, supermarkets and restaurants. Review receipts, stock, printer compatibility and a scoped POS demo.",
   h1: "Billing Software & GST POS in Kerala",
   lede: "Plan GST billing software for retail shops, supermarkets or restaurants around your counters, stock and equipment. Share your sample bill format, barcode scanner and printer model so we can show a working walkthrough and setup scope before quoting.",
   audience: "Retail shops and supermarkets comparing GST billing software in Kerala, and restaurants that need kitchen order tickets (KOT) and table-wise billing.",
@@ -23,8 +23,10 @@ const content: typeof posBillingSoftwareKerala = {
     { title: "3. Confirm rollout", text: "Agree which counters and printers are included, who updates the catalogue, and what training and support are in scope." },
   ],
   ownership: "Confirm data exports, backups and responsibility for the system before approving the build.",
-  proof: "Ask for a walkthrough with sample data. It illustrates the proposed workflow, not a promise that every integration is already live.",
+  proof: "Our in-house Kerala Sellers platform demonstrates how we build product catalogue, stock, order and payment workflows. For your own billing setup, ask for a walkthrough with sample data. Confirm GST, counter, printer and restaurant-specific needs before quoting.",
   related: [
+    { href: "/work/kerala-sellers", label: "Kerala Sellers product and inventory case study" },
+    { href: "/web-development-thrissur", label: "Retail web and software development for Thrissur and Chalakudy" },
     { href: "/book?service=software", label: "Book a POS & Billing Demo" },
     { href: "/contact?service=software#enquiry", label: "Request a Scoped Billing Estimate" },
     { href: "/restaurant-website-online-ordering-kerala", label: "Restaurant menus and online ordering" },

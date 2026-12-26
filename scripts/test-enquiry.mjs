@@ -26,6 +26,13 @@ test("UK agency context is explicit and allowlisted, with compatibility aliases"
   assert.deepEqual(enquiryPrefill("?service=WORDPRESS&country=uk"), {service:"wordpress",market:"uk",audience:""});
   assert.equal(enquiryPrefill("?service=maintenance").service, "website-maintenance");
 });
+test("UAE and GCC enquiries retain the market and distinguish agency delivery; AU stays business-only", () => {
+  assert.deepEqual(enquiryPrefill("?service=website&market=uae"), {service:"website",market:"uae",audience:""});
+  assert.deepEqual(enquiryPrefill("?service=crm&market=gcc"), {service:"crm",market:"gcc",audience:""});
+  assert.deepEqual(enquiryPrefill("?service=web-development&market=uae&audience=agency"), {service:"web-development",market:"uae",audience:"agency"});
+  assert.deepEqual(enquiryPrefill("?service=website&market=au&audience=agency"), {service:"website",market:"au",audience:""});
+  assert.deepEqual(enquiryPrefill("?service=website&market=unknown&audience=agency"), {service:"website",market:"",audience:""});
+});
 const data = new FormData();
 data.set("message","Synthetic test only");
 const url = "https://example.invalid/form";

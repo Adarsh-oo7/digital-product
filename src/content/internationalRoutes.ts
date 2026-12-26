@@ -37,6 +37,7 @@ export const uae: LandingContent = {
     { href: "/ecommerce-website-development-kerala", label: "E-commerce catalogue and checkout development" },
     { href: "/work/kerala-sellers", label: "Kerala Sellers marketplace platform (real build)" },
     { href: "/gcc", label: "Plan a website or CRM across GCC markets" },
+    { href: "/contact?service=web-development&market=uae&audience=agency#enquiry", label: "UAE agency delivery project brief" },
     { href: uaeContact, label: "Send a UAE website or chatbot brief" },
   ],
   faqs: [
@@ -77,6 +78,7 @@ export const gcc: LandingContent = {
     { href: "/work/kerala-sellers", label: "Kerala Sellers marketplace & commerce build" },
     { href: "/crm-software-kerala", label: "Custom CRM workflows and follow-up" },
     { href: "/whatsapp-automation-kerala", label: "WhatsApp enquiry routing and staff handoff" },
+    { href: "/contact?service=web-development&market=gcc&audience=agency#enquiry", label: "Gulf agency delivery project brief" },
     { href: gulfContact, label: "Send a GCC project brief" },
   ],
   faqs: [

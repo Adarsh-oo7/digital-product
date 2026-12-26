@@ -88,7 +88,7 @@ export function diasporaMarket(market: Market) {
       d.hub,
       { href: "/malayali-business-solutions-worldwide", label: "Explore solutions for Malayali businesses worldwide" },
       { href: "/international-business-pricing", label: "Review published starting prices and exclusions" },
-      { href: "/contact?service=website#enquiry", label: "Send a website brief" },
+      { href: `/contact?service=website&market=${market}#enquiry`, label: "Send a website brief" },
     ],
   };
 }

@@ -38,9 +38,14 @@ export default function GulfProjectBrief({ region }: { region: "uae" | "gcc" }) 
           <a href={whatsappUrl(message)} onClick={() => track("whatsapp_click", { page: `/${region}`, location: "gulf_project_brief" })} className="rounded-lg bg-blue-700 px-4 py-3 font-semibold !text-white hover:bg-blue-800">
             Open a WhatsApp project brief
           </a>
-          <Link href="/contact" onClick={() => track("estimate_start", { page: `/${region}`, location: "gulf_project_brief" })} className="rounded-lg border border-blue-300 bg-white px-4 py-3 font-semibold text-blue-800 hover:bg-blue-100">
-            Use the enquiry form
+          <Link href={`/contact?service=website&market=${region}#enquiry`} onClick={() => track("estimate_start", { page: `/${region}`, location: "gulf_project_brief" })} className="rounded-lg border border-blue-300 bg-white px-4 py-3 font-semibold text-blue-800 hover:bg-blue-100">
+            Use the prefilled enquiry form
           </Link>
+        </div>
+        <div className="mt-6 border-t border-blue-200 pt-5">
+          <h3 className="text-base font-semibold text-slate-900">For digital and creative agencies in {uae ? "the UAE" : "the Gulf"}</h3>
+          <p className="mt-2 text-sm text-slate-700">If you already manage the client relationship, send one pilot build brief. Agree the design handoff, staging checks, client communication, confidentiality and repository handover before work begins. We provide remote delivery from Kerala, not an overseas office.</p>
+          <Link href={`/contact?service=web-development&market=${region}&audience=agency#enquiry`} onClick={() => track("estimate_start", { page: `/${region}`, location: "gulf_agency_brief" })} className="mt-3 inline-block font-semibold text-blue-800 hover:underline">Discuss an agency delivery project →</Link>
         </div>
       </section>
       <section aria-labelledby="gulf-project-examples" className="mb-10">

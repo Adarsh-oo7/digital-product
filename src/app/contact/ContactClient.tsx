@@ -36,11 +36,13 @@ export default function ContactClient() {
   }, [])
   const agencyEnquiry = audience === "agency"
   const serviceLabel = enquiryServiceLabel(service)
-  const subject = agencyEnquiry ? "UK agency partnership enquiry" : serviceLabel ? `${serviceLabel} enquiry` : "Project enquiry"
+  const marketLabel = ({ uk: "UK", uae: "UAE", gcc: "GCC", au: "Australia" } as Record<string, string>)[market] ?? ""
+  const locationExample = ({ uk: "e.g. London, Birmingham", uae: "e.g. Dubai, Abu Dhabi", gcc: "e.g. Riyadh, Doha", au: "e.g. Perth, Sydney" } as Record<string, string>)[market] ?? "e.g. Trivandrum, Kollam"
+  const subject = agencyEnquiry ? `${marketLabel} agency partnership enquiry` : serviceLabel ? `${marketLabel ? marketLabel + " " : ""}${serviceLabel} enquiry` : "Project enquiry"
   const whatsappPrefill = agencyEnquiry
-    ? "Hello, I’d like to discuss a UK agency project with your Kerala team."
+    ? `Hello, I’d like to discuss a ${marketLabel} agency project with your Kerala team.`
     : serviceLabel
-      ? `Hello, I’d like to discuss ${serviceLabel.toLowerCase()}.`
+      ? `Hello, I’d like to discuss ${serviceLabel.toLowerCase()}${marketLabel ? " for " + marketLabel : ""}.`
       : "Hello, I’d like to discuss a project."
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [formStarted, setFormStarted] = useState(false);
@@ -180,7 +182,7 @@ export default function ContactClient() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
                 >
-                  {agencyEnquiry ? "Discuss a UK agency project" : "Request a project estimate"}
+                  {agencyEnquiry ? `Discuss a ${marketLabel} agency project` : marketLabel ? `Request a ${marketLabel} project estimate` : "Request a project estimate"}
                 </motion.h2>
                 {serviceLabel && <p className="mb-3 text-sm text-gray-200">Selected service: {serviceLabel}. You can change it below.</p>}
                 {agencyEnquiry && <p className="mb-3 text-sm text-gray-200">Send the scope, deadline and any white-label or handover requirements to our Kerala team.</p>}
@@ -256,7 +258,7 @@ export default function ContactClient() {
                       id="location"
                       name="location"
                       className="w-full px-3 py-2 bg-white bg-opacity-10 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white placeholder-gray-300"
-                      placeholder={market === "uk" ? "e.g. London, Birmingham" : "e.g. Trivandrum, Kollam"}
+                      placeholder={locationExample}
                     />
                   </div>
                   <div>
@@ -298,7 +300,7 @@ export default function ContactClient() {
                   <input type="text" name="_honey" hidden tabIndex={-1} autoComplete="off" aria-hidden="true" />
                   <input type="hidden" name="_subject" value={subject} />
                   {market && <input type="hidden" name="market" value={market} />}
-                  {agencyEnquiry && <input type="hidden" name="enquiry_type" value="UK agency partnership" />}
+                  {agencyEnquiry && <input type="hidden" name="enquiry_type" value={`${marketLabel} agency partnership`} />}
                   {submitError && <p role="alert" className="text-sm font-semibold text-red-100">{submitError}</p>}
                   <button
                     type="submit"

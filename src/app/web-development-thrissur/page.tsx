@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { business, SITE_URL } from "@/lib/business";
+import WorkStoriesBand from "@/components/seo/WorkStoriesBand";
 
 export const metadata = pageMetadata({
-  title: "Web, E-Commerce & Software Company Thrissur & Chalakudy",
+  title: "Web & E-commerce Development Thrissur, Chalakudy | DPS",
   description:
-    "Web design, e-commerce & software company in Thrissur & Chalakudy. Websites, Razorpay stores, jewellery & clinic CRM, and POS billing from ₹5,000.",
+    "Need a website or online store in Chalakudy or Thrissur? Kerala developers scope catalogue, checkout, billing and handover. See real work and request a quote.",
   path: "/web-development-thrissur",
   absoluteTitle: true,
   keywords: [
@@ -13,11 +14,9 @@ export const metadata = pageMetadata({
     "web development company in chalakudy",
     "ecommerce web development company in thrissur",
     "ecommerce website development thrissur",
-    "best web design company in thrissur",
     "website development company in thrissur",
     "software development company in thrissur",
     "it company in thrissur",
-    "best software company in thrissur",
     "jewellery website development thrissur",
   ],
 });
@@ -26,7 +25,7 @@ export default function WebDevelopmentThrissurPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Web & Software Development Company in Thrissur",
+    name: "Web and E-commerce Development for Thrissur and Chalakudy",
     provider: {
       "@type": "LocalBusiness",
       "@id": `${SITE_URL}/#organization`,
@@ -37,12 +36,7 @@ export default function WebDevelopmentThrissurPage() {
     },
     areaServed: ["Thrissur", "Chalakudy", "Guruvayur", "Irinjalakuda", "Kunnamkulam", "Kodungallur", "Kerala"],
     description:
-      "Custom websites, jewellery & retail e-commerce, clinic/hospital portals, and GST billing/CRM software for Thrissur businesses from ₹5,000.",
-    offers: {
-      "@type": "Offer",
-      price: "5000",
-      priceCurrency: "INR",
-    },
+      "Websites, e-commerce stores and scoped software for Thrissur and Chalakudy businesses, delivered from our office in Korani.",
   };
 
   const faqSchema = {
@@ -55,6 +49,22 @@ export default function WebDevelopmentThrissurPage() {
         acceptedAnswer: {
           "@type": "Answer",
           text: "Published indicative budgets start at ₹5,000 for business websites; multi-page corporate sites and custom CRM, POS billing or e-commerce are quoted according to pages, integrations and workflows. Agree delivery, code ownership, licence exclusions, renewals and support in writing.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Are you a web development company based in Chalakudy or Thrissur?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Our delivery office is in Korani, Thiruvananthapuram district. We serve businesses in Chalakudy, Thrissur and elsewhere in Kerala remotely with an agreed project brief, staging review and handover.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What is included when you develop an e-commerce website for a Thrissur retailer?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "We scope catalogue and variants, mobile browsing, account eligibility for payment processing, shipping or pickup, returns, order handling and stock updates before quoting. Share your current sales workflow so we can choose the right store setup.",
         },
       },
       {
@@ -90,20 +100,18 @@ export default function WebDevelopmentThrissurPage() {
             Thrissur · Swaraj Round, Guruvayur, Irinjalakuda &amp; Chalakudy
           </span>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Web &amp; Software Development Company in{" "}
-            <span className="text-amber-600">Thrissur</span>
+            Website &amp; E-commerce Development in{" "}
+            <span className="text-amber-600">Thrissur &amp; Chalakudy</span>
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            For businesses in Thrissur and nearby towns — <strong>jewellery showrooms, textile
-            brands, hospitals, coaching centres, and NRI-funded enterprises</strong>. Work with our team in Korani on Next.js
-            websites, custom CRM/ERP software and local SEO. Published website packages start at <strong>₹5,000</strong>.
+            For shop owners, service businesses and growing brands in Thrissur, Chalakudy and nearby towns. Our developers work remotely from Korani, Thiruvananthapuram: from business websites with enquiry forms to online stores with a scoped catalogue, checkout and stock workflow. View published package ranges or request a written estimate for your project.
           </p>
           <div className="mt-8 flex justify-center gap-4 flex-wrap">
             <Link
-              href="/contact"
+              href="/contact?service=website#enquiry"
               className="bg-amber-600 text-white px-8 py-3.5 rounded-full font-semibold hover:bg-amber-700 transition shadow-lg"
             >
-              Get Free Thrissur Estimate
+              Request Website Estimate
             </Link>
             <a
               href="https://wa.me/919400355185?text=Hi%20Adarsh%2C%20I%20need%20a%20website%20or%20software%20in%20Thrissur"
@@ -136,16 +144,12 @@ export default function WebDevelopmentThrissurPage() {
         </div>
 
         <div className="bg-amber-50 border border-amber-100 rounded-3xl p-8 md:p-10 mb-14">
-          <h2 className="text-2xl font-bold text-gray-900 mb-3">
-            E-Commerce &amp; Custom Software in Thrissur, Chalakudy, Irinjalakuda &amp; Guruvayur
-          </h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-3">Online store development for Thrissur retailers</h2>
           <p className="text-gray-700 text-sm leading-relaxed mb-6">
-            Whether you need an <strong>e-commerce website in Thrissur</strong> for gold, textiles,
-            or Ayurvedic products, or a <strong>web &amp; software development company in Chalakudy
-            or Irinjalakuda</strong> for clinics, wholesalers, and NRI businesses, we deliver
-            Next.js websites and scoped checkout integrations. Agree catalogue, payment-provider eligibility, launch milestones and developer support in writing before work starts.
+            If you sell jewellery, clothing or other products, choose a catalogue with WhatsApp enquiries or a full online store with checkout. We agree product variants, payment-provider eligibility, inventory updates, returns, delivery areas, launch milestones and ongoing costs in writing before work starts.
           </p>
           <div className="flex flex-wrap gap-3 text-sm">
+            <Link href="/contact?service=ecommerce#enquiry" className="px-4 py-2 bg-amber-700 rounded-full text-white font-medium hover:bg-amber-800">Request Store Estimate →</Link>
             <Link href="/ecommerce-website-development-kerala" className="px-4 py-2 bg-white rounded-full border border-amber-200 text-amber-800 font-medium hover:bg-amber-100">
               E-Commerce Website Development →
             </Link>
@@ -157,6 +161,14 @@ export default function WebDevelopmentThrissurPage() {
             </Link>
           </div>
         </div>
+
+        <div className="bg-white border border-gray-100 rounded-2xl p-8 mb-14">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Looking for a web development company serving Chalakudy?</h2>
+          <p className="text-gray-700 mb-4">For a local contractor, clinic, consultancy or showroom, a good first release needs clear services, actual areas served, a mobile enquiry path and a way for your team to update the content. If you already have a website, we review existing URLs and contact paths before proposing migration.</p>
+          <p className="text-gray-700 mb-4">Share your business type, existing website if any, the services or products you need listed, and whether the visitor should contact your team or order online. We will use that to separate website, store and custom software requirements.</p>
+          <Link href="/website-development-kerala" className="text-amber-700 font-semibold hover:underline">Compare website scope and project handover →</Link>
+        </div>
+        <WorkStoriesBand slugs={["kerala-sellers", "buildwellz", "mangrove-moments"]} heading="Examples of websites and store software built in Kerala" />
 
         <div className="space-y-4">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>

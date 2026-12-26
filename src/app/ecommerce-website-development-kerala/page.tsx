@@ -5,7 +5,7 @@ import WorkStoriesBand from "@/components/seo/WorkStoriesBand";
 
 export const metadata = pageMetadata({
   title: "E-commerce Website Development Kerala | Online Stores",
-  description: "Plan an online store for your Kerala business. Scope catalogue size, checkout, payments, delivery, stock updates and store handover before getting a quote.",
+  description: "Build an online store for your Kerala business, from catalogue and checkout to payments, delivery and inventory. See a real seller platform and request a quote.",
   path: "/ecommerce-website-development-kerala",
   keywords: "ecommerce website development Kerala, online store Kerala, e-commerce Trivandrum, shopping website Kerala, sell online Kerala",
 });
@@ -57,6 +57,7 @@ export default function Page() {
             {[
               { href: "/ecommerce-website-cost-kerala", icon: "₹", title: "E-commerce cost in Kerala", desc: "One-time, gateway and running costs" },
               { href: "/affordable-ecommerce-website-kerala", icon: "🛒", title: "Affordable online stores", desc: "What a smaller catalogue build includes" },
+              { href: "/web-development-thrissur", icon: "📍", title: "Thrissur & Chalakudy e-commerce websites", desc: "Store development and web projects for nearby retailers" },
               { href: "/restaurant-website-online-ordering-kerala", icon: "🍽️", title: "Restaurant websites", desc: "Menus, WhatsApp orders, locations" },
               { href: "/contact?service=ecommerce#enquiry", icon: "📞", title: "Get a project estimate", desc: "Bring your catalogue size, sales regions and payment needs" },
             ].map((item, i) => (
@@ -75,8 +76,13 @@ export default function Page() {
             Get a Project Estimate
           </Link>
         </div>
+        <div className="mb-10 mt-10 bg-white p-8 rounded-2xl border border-gray-200">
+          <h2 className="text-2xl font-bold mb-3">Need a small shop online, or a custom e-commerce site?</h2>
+          <p className="text-gray-600 mb-4">If you need a standard seller storefront with stock and billing tools, compare our in-house Kerala Sellers platform. If you need your own branded checkout, integrations or a bespoke workflow, request a custom development estimate instead. They are different offerings with different costs and ownership terms.</p>
+          <Link href="/work/kerala-sellers" className="text-orange-700 font-semibold hover:underline">See how we built the Kerala Sellers platform →</Link>
+        </div>
         <WorkStoriesBand
-          slugs={["squeeze-berriez", "kerala-sellers"]}
+          slugs={["kerala-sellers"]}
           heading="Kerala e-commerce project examples"
         />
         <CtaBand whatsappText="Hi, I want an estimate for an online store" />

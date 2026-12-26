@@ -867,63 +867,49 @@ export const webDevelopmentKerala: LandingContent = {
 
 export const websiteDevelopmentKerala: LandingContent = {
   path: "/website-development-kerala",
-  metaTitle: "Website Development Services Kerala | Next.js & E-Commerce",
-  metaDescription:
-    "Custom website development services in Kerala (Trivandrum & Kochi). Fast Next.js business websites, e-commerce stores & SEO-ready portals from ₹5,000.",
-  h1: "Website Development Services in Kerala (Trivandrum, Kochi & Statewide)",
-  lede: "Need a conversion-ready corporate website, booking portal, or online store? Digital Product Solutions engineers high-speed Next.js and WordPress websites for businesses across Trivandrum (Technopark), Kochi (Infopark), Kozhikode, Kollam, and Thrissur — with published pricing and 100% source-code ownership.",
-  audience:
-    "SMEs, clinics, hospitals, resorts, real estate builders, and growing D2C brands across Kerala upgrading from slow template sites to fast, SEO-engineered web platforms.",
-  problem:
-    "Most Kerala web agencies deliver bloated WordPress themes scoring under 50 on mobile PageSpeed, causing Google to bury your site on page 5 while paid ad clicks bounce before loading.",
+  metaTitle: "Website Development Services in Kerala | DPS",
+  metaDescription: "Business websites, online stores and booking portals from Kerala developers. Compare scope, mobile performance, search visibility and handover; get an estimate.",
+  h1: "Website development services in Kerala",
+  lede: "Build a website around what your customers need to do: request a quote, book a service, browse products or order online. Digital Product Solutions works from Korani, Thiruvananthapuram, delivering websites for businesses across Kerala, with scope, review stages and costs agreed in writing.",
+  audience: "Small businesses, professional services, builders, hospitality operators and retailers planning a first website, redesign or online store.",
+  problem: "A customer should find the relevant service, see evidence of your work, and know how to contact you. A website that hides critical information or has an unreliable contact form can lose enquiries even if it looks attractive.",
   deliverables: [
-    "Custom Next.js / React or headless WordPress architecture (95+ Core Web Vitals)",
-    "Mobile-first UI/UX tailored for high-intent Kerala & NRI customers",
-    "Google Business Profile, LocalBusiness JSON-LD & Technical SEO pre-configured",
-    "Official WhatsApp lead capture, instant quote forms & Google Analytics 4 events",
-    "Razorpay, Cashfree, UPI & multi-currency (INR / AED / AUD / GBP) checkout",
-    "Direct WhatsApp access to senior engineers — zero account-manager delays",
+    "Responsive pages for the services, products and genuine areas you cover, with clear mobile navigation and an accessible contact route.",
+    "A staging preview and checks for the enquiry or ordering journey, supported devices, titles, canonicals, crawlability and page performance.",
+    "A content and migration plan for existing pages, including redirects only where a relevant equivalent exists.",
+    "Scoped checkout or booking integrations, confirmed against your account eligibility and required workflow.",
+    "Agreed analytics events, domain and hosting access, launch responsibilities and post-launch support terms.",
   ],
   costs: [
-    { title: "Starter Business Website", text: "₹5,000–₹8,000 (1–3 pages, 3–5 days). Ideal for clinics, consultants & local shops." },
-    { title: "Growth Corporate Website", text: "₹10,000–₹18,000 (5–7 pages, 7–10 days). Includes blog, portfolio, schema & speed tuning." },
-    { title: "Custom Web Portal / E-Commerce", text: "₹25,000–₹70,000+ for custom dashboards, booking engines & Razorpay/UPI stores." },
+    { title: "Published basic website range", text: "₹5,000–₹8,000; confirm pages and contact workflow before quoting." },
+    { title: "Published standard website range", text: "₹10,000–₹18,000; confirm page types, content, editing and integration needs." },
+    { title: "Custom portals or e-commerce", text: "Request a written estimate covering catalogue, checkout or booking, account fees and ongoing maintenance separately." },
   ],
   process: [
-    { title: "1. Architecture & Wireframe", text: "We map your target Kerala & regional keywords, conversion funnel, and page structure." },
-    { title: "2. High-Speed Engineering", text: "Built in Next.js or optimized WooCommerce with live preview links on WhatsApp." },
-    { title: "3. Core Web Vitals & Schema QA", text: "Tested for sub-second mobile load, structured data, and form/WhatsApp tracking." },
-    { title: "4. Launch & Full Handover", text: "Deployed with Search Console + IndexNow submission and 100% code ownership." },
+    { title: "1. Brief and content", text: "Share your business type, existing URLs, the services you offer and what customers should do next." },
+    { title: "2. Design and build", text: "Agree the technology, milestone reviews, content responsibilities and acceptance criteria before starting." },
+    { title: "3. Staging and QA", text: "Review a preview; test mobile layouts, forms or test checkout, search metadata and key links." },
+    { title: "4. Launch and handover", text: "Confirm domain and hosting ownership, redirects, backups, editing access and who provides ongoing support." },
   ],
-  ownership:
-    "Your domain, cloud hosting, Git repository, and database stay 100% in your company's name — zero vendor lock-in or recurring license traps.",
-  proof:
-    "Verified across 189,800+ Google Search Console impressions and live builds including Care N Cure Group (Perth), Kerala Sellers, KPSC Master, BuilDwellz, CrystalKnot Films, and Squeeze Berriez.",
+  ownership: "Agree domain, hosting, source or editor access, ongoing renewals, third-party licence terms and handover in writing before work starts.",
+  proof: "See real project case studies for BuilDwellz, Care N Cure in Perth and our in-house Kerala Sellers product. These illustrate delivered work, not guaranteed rankings or lead volumes.",
   related: [
-    { href: "/web-development-kerala", label: "Web development company Kerala" },
+    { href: "/web-development-thrissur", label: "Web development in Thrissur and Chalakudy" },
     { href: "/website-development-cost-kerala", label: "Website development cost in Kerala" },
-    { href: "/seo-services", label: "Best SEO & AI SEO company in Kerala" },
-    { href: "/ecommerce-website-development-kerala", label: "E-commerce website development Kerala" },
-    { href: "/wordpress-woocommerce-development-kerala", label: "WordPress & WooCommerce agency" },
-    { href: "/contact", label: "Request a free website estimate" },
+    { href: "/ecommerce-website-development-kerala", label: "E-commerce website development" },
+    { href: "/work/buildwellz", label: "Real website case study: BuilDwellz" },
+    { href: "/work/care-n-cure-australia", label: "Real service website case study: Care N Cure" },
+    { href: "/seo-services", label: "Technical and local SEO services" },
+    { href: "/contact?service=website#enquiry", label: "Request a website estimate" },
   ],
   faqs: [
-    {
-      q: "Why do Next.js websites built by Digital Product Solutions rank faster in Kerala?",
-      a: "Unlike heavy page-builder themes, Next.js static and server-rendered pages load in under 1 second on mobile 4G networks across Kerala and ship with built-in LocalBusiness, Service, and FAQPage JSON-LD schema.",
-    },
-    {
-      q: "Do you build websites for businesses in Kochi, Kozhikode, and Thrissur as well as Trivandrum?",
-      a: "Yes. While our engineering office is at NH 66, Korani in Thiruvananthapuram, we build and support websites for clients across Kochi (Ernakulam), Kollam, Kottayam, Thrissur, Kozhikode, Kannur, UAE, Australia, and the UK.",
-    },
-    {
-      q: "Can you redesign my existing slow WordPress or Wix site without losing Google rankings?",
-      a: "Yes. We map every existing URL, preserve metadata and canonical structure, upgrade Core Web Vitals, and resubmit your updated sitemap via Google Search Console and IndexNow.",
-    },
+    { q: "Do you serve Thrissur, Chalakudy and Kochi?", a: "Yes. Our development team works from Korani, Thiruvananthapuram, with remote project reviews for businesses across Kerala." },
+    { q: "Can you redesign my existing website without losing search visibility?", a: "We can scope a migration that preserves useful URLs and metadata, adds relevant redirects and checks search visibility after launch. No developer can guarantee rankings will remain unchanged." },
+    { q: "What should I send for a quote?", a: "Share the website URL if you have one, the key services or products, the intended audience, required contact or ordering workflow, and a target launch date." },
   ],
   serviceName: "Website Development Services Kerala",
-  areaServed: ["Thiruvananthapuram", "Kochi", "Kollam", "Kozhikode", "Thrissur", "Kottayam", "Kerala"],
-  whatsappText: "Hi, I am looking for website development services in Kerala",
+  areaServed: ["Thiruvananthapuram", "Kochi", "Kollam", "Kozhikode", "Thrissur", "Chalakudy", "Kottayam", "Kerala"],
+  whatsappText: "Hi DPS, I need a website estimate. Business type: __. Existing site: __. Pages or products: __. Preferred contact or ordering workflow: __.",
 };
 
 export const aiAutomationKerala: LandingContent = {

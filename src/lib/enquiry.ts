@@ -26,8 +26,9 @@ export function enquiryPrefill(search: string) {
   const params = new URLSearchParams(search);
   const token = (params.get("service") ?? "").trim().toLowerCase();
   const service = Object.hasOwn(enquiryServices, token) ? token : Object.hasOwn(aliases, token) ? aliases[token] : "";
-  const market = params.get("market") === "uk" || params.get("country") === "uk" ? "uk" : "";
-  const audience = market === "uk" && params.get("audience") === "agency" ? "agency" : "";
+  const selectedMarket = (params.get("market") ?? params.get("country") ?? "").toLowerCase();
+  const market = ["uk", "uae", "gcc", "au"].includes(selectedMarket) && (!token || service) ? selectedMarket : "";
+  const audience = ["uk", "uae", "gcc"].includes(market) && params.get("audience") === "agency" ? "agency" : "";
   return { service, market, audience };
 }
 
