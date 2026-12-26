@@ -217,7 +217,7 @@ export default function ClientBlog({ initialPosts }: { initialPosts: BlogPost[] 
                 Transform your business with custom AI tools for automation, analytics, and personalization.
               </p>
               <Link
-                href="/services/ai-solutions"
+                href="/ai-powered-solutions"
                 className="text-blue-600 hover:underline"
                 aria-label="Learn more about AI solutions"
               >
@@ -230,7 +230,7 @@ export default function ClientBlog({ initialPosts }: { initialPosts: BlogPost[] 
                 Build scalable online stores with tailored features to boost sales and customer loyalty.
               </p>
               <Link
-                href="/services/ecommerce-solutions"
+                href="/ecommerce-website-development-kerala"
                 className="text-blue-600 hover:underline"
                 aria-label="Learn more about e-commerce solutions"
               >
@@ -243,7 +243,7 @@ export default function ClientBlog({ initialPosts }: { initialPosts: BlogPost[] 
                 Create responsive, SEO-friendly websites that engage and convert clients.
               </p>
               <Link
-                href="/services/web-design"
+                href="/website-development"
                 className="text-blue-600 hover:underline"
                 aria-label="Learn more about web design"
               >
