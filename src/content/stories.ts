@@ -61,10 +61,10 @@ export const workStories: WorkStory[] = [
   {
     slug: "care-n-cure-australia",
     client: "Care N Cure Group (Perth, Western Australia)",
-    metaTitle: "Care N Cure Group Perth Case Study | Australian Healthcare Web & SEO (73.7K Impressions)",
+    metaTitle: "Care N Cure Perth Website Case Study | Healthcare Website & Local SEO",
     metaDescription:
-      "How Digital Product Solutions engineered and ranked Care N Cure Group (carencure.com.au) in Perth, Western Australia — 73,746+ verified Google Search Console impressions & #1.1 WA rankings.",
-    h1: "Care N Cure Group (Perth, WA): 73,746+ Australian Google Search Console Impressions & #1 Rankings",
+      "How DPS built Care N Cure’s Perth home-nursing website, including service pages, suburb information and clear phone and enquiry paths.",
+    h1: "Care N Cure Perth: website and local search architecture for home nursing",
     industry: "Healthcare & Clinical Home Care (Australia)",
     where: "Perth, Western Australia (30+ WA Suburbs)",
     timeline: "Multi-phase platform & SEO rollout",
@@ -74,15 +74,16 @@ export const workStories: WorkStory[] = [
     problem:
       "Australian aged-care and home-nursing providers compete against national healthcare directories in high-CPC Perth searches. Without dedicated clinical service architecture and suburb-level local SEO, families searching for private nurses or Support at Home packages cannot find local WA providers.",
     whatWeDid:
-      "We engineered and optimized Care N Cure Group's digital platform (carencure.com.au) with clinical care pathways (Private Nursing, Elderly Care, Wound Care, Post-Hospital Care, Support at Home, NDIS Nursing) and 30+ hyper-local Perth suburb hubs (South Perth, Rockingham, Joondalup, Claremont, Nedlands, Canning Vale, Applecross). In first-party Google Search Console analytics, the property has generated 73,746+ organic impressions (71,169 in Australia) and 303 clicks, ranking Position #1.1 for 'aged care agencies', #1.3 for 'home care services WA', and #1.5 for 'home care services'.",
+      "We engineered and optimized Care N Cure Group's digital platform (carencure.com.au) with clinical care pathways (Private Nursing, Elderly Care, Wound Care, Post-Hospital Care, Support at Home, NDIS Nursing) and 30+ hyper-local Perth suburb hubs (South Perth, Rockingham, Joondalup, Claremont, Nedlands, Canning Vale, Applecross). The project uses Search Console to measure discovery and identify which service and suburb pages need improvement. Search visibility is measured separately from enquiries; rankings vary by search, location and date.",
     shipped: [
       "Clinical service & Support at Home architecture (carencure.com.au)",
       "30+ Perth suburb local SEO landing pages (South Perth, Joondalup, Rockingham, Claremont, Nedlands)",
       "MedicalOrganization, Service & FAQPage JSON-LD structured data",
-      "73,746+ verified Google Search Console impressions & #1.1–#1.5 WA rankings",
+      "Search Console monitoring and page-level search visibility analysis",
     ],
     supplements: [
-      { href: "/au", label: "Australia Software, AI & Web Outsourcing (/au)" },
+      { href: "/au", label: "Website development for Perth businesses" },
+      { href: "/local-seo-kerala", label: "Local SEO planning and search visibility" },
       { href: "/website-development-for-hospitals-clinics-kerala", label: "Healthcare & Clinic Web Development" },
       { href: "/seo-services", label: "SEO services in Kerala" },
     ],
@@ -114,6 +115,7 @@ export const workStories: WorkStory[] = [
       { href: "/education-admission-crm-kerala", label: "Education & Admission CRM Kerala" },
       { href: "/school-education-management-software-kerala", label: "School & EdTech Software Development" },
       { href: "/software-development", label: "Custom Software & SaaS Development" },
+      { href: "/saas-development-company-kerala", label: "SaaS product development" },
     ],
   },
   {

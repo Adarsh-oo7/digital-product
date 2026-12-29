@@ -22,6 +22,7 @@ export const officialProfiles = [
   { label: "Google Business Profile", url: "https://www.google.com/maps?cid=990739385366027106" },
   { label: "Clutch", url: "https://clutch.co/profile/digital-product-solutions" },
   { label: "GoodFirms", url: "https://www.goodfirms.co/company/digital-product-solutions" },
+  { label: "TechBehemoths", url: "https://techbehemoths.com/company/digital-product-solutions" },
 ] as const;
 
 export const business = {
