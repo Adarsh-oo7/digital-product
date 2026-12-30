@@ -148,6 +148,7 @@ export default function WebDevelopmentThrissurPage() {
           <p className="text-gray-700 text-sm leading-relaxed mb-6">
             If you sell jewellery, clothing or other products, choose a catalogue with WhatsApp enquiries or a full online store with checkout. We agree product variants, payment-provider eligibility, inventory updates, returns, delivery areas, launch milestones and ongoing costs in writing before work starts.
           </p>
+          <p className="text-sm text-gray-700 leading-relaxed mb-6">To compare real implementations, see <Link href="/work/kerala-sellers" className="font-semibold text-amber-800 hover:underline">Kerala Sellers, our own marketplace with product and stock management</Link>, and <Link href="/work/squeeze-berriez" className="font-semibold text-amber-800 hover:underline">Squeeze Berriez, a Kerala beverage product catalogue and ordering website</Link>. Bring your current sales process to the enquiry; a branded custom checkout and a standard platform are different options.</p>
           <div className="flex flex-wrap gap-3 text-sm">
             <Link href="/contact?service=ecommerce#enquiry" className="px-4 py-2 bg-amber-700 rounded-full text-white font-medium hover:bg-amber-800">Request Store Estimate →</Link>
             <Link href="/ecommerce-website-development-kerala" className="px-4 py-2 bg-white rounded-full border border-amber-200 text-amber-800 font-medium hover:bg-amber-100">
@@ -166,9 +167,13 @@ export default function WebDevelopmentThrissurPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Looking for a web development company serving Chalakudy?</h2>
           <p className="text-gray-700 mb-4">For a local contractor, clinic, consultancy or showroom, a good first release needs clear services, actual areas served, a mobile enquiry path and a way for your team to update the content. If you already have a website, we review existing URLs and contact paths before proposing migration.</p>
           <p className="text-gray-700 mb-4">Share your business type, existing website if any, the services or products you need listed, and whether the visitor should contact your team or order online. We will use that to separate website, store and custom software requirements.</p>
-          <Link href="/website-development-kerala" className="text-amber-700 font-semibold hover:underline">Compare website scope and project handover →</Link>
+          <p className="text-gray-700 mb-4">See how the team built <Link href="/work/buildwellz" className="font-semibold text-amber-700 hover:underline">BuilDwellz’s Kerala construction website</Link> with a project gallery, service pages and a contact path. It is a Kerala project example, not a claim of a Chalakudy office or guaranteed leads.</p>
+          <div className="flex flex-wrap gap-3 items-center">
+            <Link href="/contact?service=website#enquiry" className="px-4 py-2 bg-amber-700 rounded-full text-white font-semibold text-sm hover:bg-amber-800">Request a Chalakudy website estimate →</Link>
+            <Link href="/website-development-kerala" className="text-amber-700 font-semibold hover:underline">Compare website scope and project handover →</Link>
+          </div>
         </div>
-        <WorkStoriesBand slugs={["kerala-sellers", "buildwellz", "mangrove-moments"]} heading="Examples of websites and store software built in Kerala" />
+        <WorkStoriesBand slugs={["kerala-sellers", "squeeze-berriez", "buildwellz"]} heading="Examples of websites and store software built in Kerala" />
 
         <div className="space-y-4">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>

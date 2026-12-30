@@ -60,7 +60,7 @@ export default function BlogPost() {
             { num: "02", title: "Set the Right Business Category", desc: "Choose the most specific primary category (e.g., 'Dental Clinic' not just 'Clinic'). Add up to 9 secondary categories." },
             { num: "03", title: "Add Complete NAP Information", desc: "Name, Address, Phone must match exactly on your website, GBP, JustDial, Sulekha and every directory listing." },
             { num: "04", title: "Upload 10+ Real Business Photos", desc: "Google ranks GBPs with more photos higher. Add interior, exterior, team, products/services and before-after photos." },
-            { num: "05", title: "Get 5+ Google Reviews This Month", desc: "Reviews are the #1 local ranking factor. WhatsApp your 5 most satisfied customers and ask for a Google review with a direct link." },
+            { num: "05", title: "Get 5+ Google Reviews This Month", desc: "Genuine reviews help customers assess a local business. Invite customers to share honest feedback using a direct review link, without incentives or filtering by sentiment." },
             { num: "06", title: "Post Weekly GBP Updates", desc: "Treat your GBP like a social media page. Post offers, events and new services weekly. Active profiles rank higher." },
             { num: "07", title: "Build Local Citations", desc: "List your business on JustDial, Sulekha, IndiaMart, Practo (for clinics), MakeMyTrip (for hotels) and Kerala-specific directories." },
             { num: "08", title: "Create Location-Specific Landing Pages", desc: "If you serve multiple cities (Trivandrum + Kollam + Kozhikode), create a dedicated page for each city." },

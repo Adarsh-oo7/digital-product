@@ -124,7 +124,7 @@ const REGION_DATA: Record<
       cost: "AUD $450 – $1,800 (Web) · AUD $1,800 – $5,500+ (Custom CRM/Odoo) · AUD $1,800/mo Dedicated Dev",
       overlap: "5–6 hours daily live overlap with Perth (AWST) & Sydney/Melbourne (AEST/AEDT)",
       cloud: "AWS Sydney (ap-southeast-2) · WCAG & Australian Privacy Principles (APP) ready",
-      proof: "Care N Cure Perth (carencure.com.au): 82,824+ Australian GSC impressions & #1.0 rankings",
+      proof: "Care N Cure Perth (carencure.com.au): live clinical service and suburb pages",
     },
     rows: [
       {

@@ -46,16 +46,16 @@ const projects = [
     testimonial: "Got more inquiries after launching the new website.",
   },
   {
-    title: "Kerala Sellers Website",
-    category: "Business Website",
+    title: "Kerala Sellers — In-house SaaS",
+    category: "E-commerce Development",
     description:
-      "Kerala Sellers is an all-in-one e-commerce solution designed for Kerala’s local businesses. With secure payment integration, smart product management, custom dashboard, advanced product filtering, and a clean, intuitive interface, the platform helps sellers connect with customers effortlessly and scale their business online—starting from Attingal to all of Kerala.",
+      "Digital Product Solutions’ own multi-vendor e-commerce SaaS for Kerala businesses, featuring seller storefronts, product listings, stock management, billing and order workflows. This is an in-house product, not a client sales testimonial.",
     image: "/img/keralasellers.jpg",
     technologies: ["Next.js"],
     features: ["Own Website", "Dashboard", "Stock Management", "Billing Software"],
     duration: "8 Months",
-    clientType: "E-Commerce",
-    testimonial: "Our Sales increased significantly after launching the new website.",
+    clientType: "In-house SaaS",
+    caseStudyHref: "/work/kerala-sellers",
   },
   {
     title: "Mangrove Moments Website",
@@ -133,7 +133,7 @@ const projects = [
 
 const stats = [
   { number: "70+", label: "Projects Completed" },
-  { number: "100%", label: "Client Satisfaction" },
+  { number: "60+", label: "Clients Served" },
   { number: "4+", label: "Years Experience" },
   { number: "24/7", label: "Support Available" },
 ]
@@ -150,7 +150,7 @@ export default function PortfolioClient() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Digital Product Solutions Portfolio",
-    "description": "Premium web development portfolio showcasing 50+ successful projects in Kerala, including e-commerce platforms, business websites, and maintenance services.",
+    "description": "Portfolio of client work and in-house digital products, including e-commerce platforms, business websites, and maintenance services in Kerala.",
     "url": `${BASE_URL}/portfolio`,
     "publisher": {
       "@type": "Organization",
@@ -288,7 +288,7 @@ export default function PortfolioClient() {
                   />
 
                   <div className="absolute top-3 left-3 md:top-4 md:left-4 bg-blue-600 text-white px-2 py-0.5 md:px-3 md:py-1 rounded-full text-[10px] md:text-xs font-medium shadow-md z-10">
-                    {project.category}
+                    {project.caseStudyHref ? "In-house SaaS" : project.category}
                   </div>
 
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" />
@@ -314,6 +314,9 @@ export default function PortfolioClient() {
                     </div>
 
                     <div className="border-t border-white/20 pt-2 md:pt-4">
+                      {project.caseStudyHref ? (
+                        <Link href={project.caseStudyHref} className="text-xs md:text-sm font-semibold text-blue-200 hover:underline">Read the in-house project case study →</Link>
+                      ) : <>
                       <p className="text-[10px] md:text-xs text-gray-300 italic line-clamp-2">
                         "{project.testimonial}"
                       </p>
@@ -327,6 +330,7 @@ export default function PortfolioClient() {
                         </div>
                         <span className="text-[10px] md:text-xs text-gray-400">Verified Client</span>
                       </div>
+                      </>}
                     </div>
                   </div>
                 </motion.div>
@@ -347,12 +351,12 @@ export default function PortfolioClient() {
                 Join our clients in Kerala and Trivandrum. Let's transform your digital presence with a custom solution tailored to your business needs.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="bg-yellow-500 hover:bg-yellow-400 text-black font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+                <Link href="/contact#enquiry" className="bg-yellow-500 hover:bg-yellow-400 text-black font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
                   Get Free Consultation
-                </button>
-                <button className="border-2 border-white text-white hover:bg-white hover:text-blue-900 font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105">
+                </Link>
+                <Link href="/services" className="border-2 border-white text-white hover:bg-white hover:text-blue-900 font-bold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105">
                   View Our Services
-                </button>
+                </Link>
               </div>
 
               <div className="mt-12 flex flex-wrap justify-center items-center gap-8 text-sm text-gray-300">
@@ -360,7 +364,7 @@ export default function PortfolioClient() {
                   <svg className="w-5 h-5 mr-2 text-green-400" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  100% Satisfaction Guarantee
+                  Clear project scope & handover
                 </div>
                 <div className="flex items-center">
                   <svg className="w-5 h-5 mr-2 text-green-400" fill="currentColor" viewBox="0 0 20 20">

@@ -1512,7 +1512,7 @@ export const saasDevelopmentKerala: LandingContent = {
     },
   ],
   ownership: "100% Intellectual Property (IP), GitHub source code, database, and cloud account ownership belongs to you from day one.",
-  proof: "Ranked #1.0 on Google for 'saas development company in thiruvananthapuram, india'. First-party SaaS platforms engineered and grown by our team include Kerala Sellers (multi-vendor e-commerce SaaS — 19,081+ GSC impressions & 1,239 clicks), KPSC Master (EdTech SaaS — 58,525+ GSC impressions & 4,362 clicks), and DealerCRM.",
+  proof: "Our team builds its own SaaS products, including Kerala Sellers (multi-vendor e-commerce) and KPSC Master (bilingual EdTech). Explore both live products and their case studies to understand what shipped, rather than assuming any permanent search ranking.",
   related: [
     { href: "/startup-mvp-development-kerala", label: "Startup MVP Development in 30 Days" },
     { href: "/dedicated-developer-team-kerala", label: "Hire Dedicated Developer Squad" },
@@ -1524,7 +1524,7 @@ export const saasDevelopmentKerala: LandingContent = {
   faqs: [
     {
       q: "What makes Digital Product Solutions a leading digital product development company and SaaS agency?",
-      a: "We don't just write code to spec — we build, launch, and rank our own commercial SaaS products (Kerala Sellers and KPSC Master, generating over 77,600+ combined Google Search Console impressions). Every client product benefits from the same high-concurrency Next.js architecture, AI automation, and growth SEO.",
+      a: "We build, launch and maintain our own commercial SaaS products, including Kerala Sellers and KPSC Master. Each client project has a different scope, architecture and search strategy; rankings vary and are not guaranteed.",
     },
     {
       q: "How fast can you build and launch a SaaS MVP in Trivandrum?",
@@ -1544,9 +1544,9 @@ export const wordpressWoocommerceKerala: LandingContent = {
   path: "/wordpress-woocommerce-development-kerala",
   metaTitle: "WordPress & WooCommerce Development Agency Trivandrum, Kerala",
   metaDescription:
-    "Ranked #1 WordPress & WooCommerce development agency in Trivandrum, Kerala. Custom WordPress websites, WooCommerce stores, speed optimization & Next.js migration from ₹5,000.",
+    "WordPress & WooCommerce development agency in Trivandrum, Kerala. Custom WordPress websites, WooCommerce stores, speed optimization & Next.js migration from ₹5,000.",
   h1: "WordPress, WooCommerce & Website Maintenance Agency in Trivandrum, Kerala",
-  lede: "Digital Product Solutions is Trivandrum's #1 ranked WordPress website development, WooCommerce online store, and website maintenance agency. Whether you need a fast, SEO-ready WordPress business site, a high-converting WooCommerce store with Razorpay/WhatsApp checkout, or a migration from a slow WordPress site to sub-second Next.js, our Korani, Trivandrum engineering team delivers with published pricing.",
+  lede: "Digital Product Solutions offers WordPress website development, WooCommerce online stores, and website maintenance in Trivandrum. Whether you need a fast, SEO-ready WordPress business site, a high-converting WooCommerce store with Razorpay/WhatsApp checkout, or a migration from a slow WordPress site to sub-second Next.js, our Korani, Trivandrum engineering team delivers with published pricing.",
   audience: "Small and medium businesses, e-commerce brands, news/media portals, travel agencies, clinics, and overseas agencies looking for reliable WordPress, WooCommerce, or Next.js development and maintenance in Kerala.",
   problem: "Most WordPress and WooCommerce sites in Kerala suffer from bloated themes, 6-second mobile load times, hacked plugins, and developers who disappear after launch. We build clean, security-hardened WordPress/WooCommerce sites (or headless Next.js + WordPress setups) backed by 90+ PageSpeed scores and structured monthly maintenance.",
   deliverables: [
@@ -1554,7 +1554,7 @@ export const wordpressWoocommerceKerala: LandingContent = {
     "Full WooCommerce online stores with Razorpay, PhonePe, Stripe, Cashfree & WhatsApp order notifications",
     "WordPress speed optimization (Core Web Vitals 90+, Cloudflare CDN, Redis/LiteSpeed caching & WebP compression)",
     "WordPress malware cleanup, security hardening, SSL setup & automated daily off-site backups",
-    "Seamless WordPress-to-Next.js migration preserving 100% of your existing URLs, SEO rankings, and Google Search Console authority",
+    "WordPress-to-Next.js migration with a URL inventory, redirect map, and Search Console monitoring; rankings can vary",
     "Dedicated monthly WordPress & travel/e-commerce website maintenance retainers from ₹1,500/month",
   ],
   costs: [
@@ -1590,7 +1590,7 @@ export const wordpressWoocommerceKerala: LandingContent = {
     },
   ],
   ownership: "100% admin, domain, and hosting ownership. We never lock your WordPress or WooCommerce store onto proprietary hosting.",
-  proof: "Ranked Position #1.0 in Google Search Console for 'wordpress website development agency in thiruvananthapuram, india', 'woocommerce development agency in thiruvananthapuram, india', 'online store development company in thiruvananthapuram, india', and 'wordpress maintenance company in thiruvananthapuram, india'.",
+  proof: "See our portfolio for live website and e-commerce examples. If you are comparing WordPress or WooCommerce approaches, ask for a scoped demonstration of your required workflow.",
   related: [
     { href: "/website-maintenance-kerala", label: "Website Maintenance Services Kerala" },
     { href: "/online-store-development-trivandrum", label: "Online Store Development Trivandrum" },

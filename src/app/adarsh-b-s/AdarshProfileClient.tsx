@@ -107,7 +107,7 @@ export default function AdarshProfileClient() {
     {
       title: "Care N Cure Group Perth",
       category: "Aged Care Platform & National SEO",
-      result: "73,746+ verified Google Search Console impressions across Australia (#1.1 rank).",
+      result: "Home-nursing service and suburb pages built for Perth, Western Australia.",
       link: "/work/care-n-cure-australia",
     },
     {

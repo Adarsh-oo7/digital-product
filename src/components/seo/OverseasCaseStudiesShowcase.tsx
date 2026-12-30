@@ -5,10 +5,10 @@ import { SITE_URL } from "@/lib/business";
 const FEATURED_CASE_STUDIES = [
   {
     name: "Care N Cure Group (Perth, Australia)",
-    badge: "International Healthcare · #1.0 Google Ranking",
-    metric: "82,824+ GSC Impressions · #1.0 in WA",
+    badge: "International Healthcare · Local SEO",
+    metric: "Healthcare services & suburb pages",
     summary:
-      "Full Next.js clinical platform & 30+ suburb local SEO architecture for an Australian aged-care and private-nursing provider (carencure.com.au). Ranks #1.0 for 'aged care agencies in wa' and #1.3 for 'home care services WA'.",
+      "Next.js clinical website and 30+ suburb pages for an Australian home-nursing provider (carencure.com.au). Search rankings vary by query, date and location.",
     stack: ["Next.js", "Technical SEO", "30+ Suburb Hubs", "MedicalOrganization Schema"],
     caseStudyHref: "/work/care-n-cure-australia",
     liveUrl: "https://carencure.com.au/",
@@ -25,7 +25,7 @@ const FEATURED_CASE_STUDIES = [
   },
   {
     name: "Kerala Sellers (Multi-Vendor E-Commerce & POS)",
-    badge: "E-Commerce Marketplace · Pos #4.4",
+    badge: "In-house E-Commerce SaaS",
     metric: "19,081+ GSC Impressions · 1,239+ Clicks",
     summary:
       "Full marketplace platform enabling local merchants to launch online storefronts with WhatsApp checkout, Razorpay/UPI, and Product/Offer JSON-LD schema.",
@@ -92,7 +92,7 @@ export default function OverseasCaseStudiesShowcase({
               Real Projects &amp; Case Studies Delivered by Our Kerala Engineering Team
             </h2>
             <p className="text-slate-300 text-sm mt-2 max-w-2xl">
-              From <strong>Care N Cure Group in Perth, Australia</strong> (#1.0 Google ranking) to
+              From <strong>Care N Cure Group in Perth, Australia</strong> to
               high-traffic SaaS, e-commerce, real estate, and hospitality platforms — see what{" "}
               {regionLabel} receive when hiring Digital Product Solutions.
             </p>

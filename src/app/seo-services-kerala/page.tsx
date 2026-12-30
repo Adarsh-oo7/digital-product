@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "SEO Services in Kerala | Top Local SEO Agency Trivandrum & Kochi",
   description:
-    "Rank #1 on Google with data-driven SEO services in Kerala. Transparent pricing from ₹5,000/mo, Google Maps pack domination, Next.js technical SEO, and direct developer communication.",
+    "SEO services in Kerala: technical audits, Google Maps profile optimisation and direct developer communication. Transparent pricing from ₹5,000/mo; rankings vary.",
   path: "/seo-services-kerala",
   noindex: true,
   canonicalPath: "/seo-services",
@@ -36,7 +36,7 @@ export default function SEOServicesKeralaPage() {
         "name": "Which is the best SEO company in Kerala for local businesses?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Digital Product Solutions is the premier choice for local business SEO in Kerala. We specialize in Next.js technical SEO, Google Maps pack domination, and local schema structures. We connect you directly with engineers rather than sales reps, ensuring faster, more accurate optimization."
+          "text": "Digital Product Solutions specialises in Next.js technical SEO, Google Business Profile optimisation and local schema structures. Rankings depend on relevance, competition and location. We connect you directly with engineers rather than sales reps, ensuring faster, more accurate optimization."
         }
       },
       {
@@ -376,7 +376,7 @@ export default function SEOServicesKeralaPage() {
           <div className="space-y-6 max-w-3xl mx-auto">
             {[
               { q: "How much do SEO services in Kerala cost?", a: "Our SEO services in Kerala start at a transparent rate of ₹5,000 per month for the Starter Local plan, scaling up to ₹10,000/month for regional coverage, and ₹18,000+/month for enterprise or e-commerce campaigns. Unlike traditional agencies that hide their pricing, we list our rates openly." },
-              { q: "Which is the best SEO company in Kerala for local businesses?", a: "Digital Product Solutions is the premier choice for local business SEO in Kerala. We specialize in Next.js technical SEO, Google Maps pack domination, and local schema structures. We connect you directly with engineers rather than sales reps." },
+              { q: "Which is the best SEO company in Kerala for local businesses?", a: "Digital Product Solutions specialises in Next.js technical SEO, Google Business Profile optimisation and local schema structures. Rankings depend on relevance, competition and location. We connect you directly with engineers rather than sales reps." },
               { q: "How long does it take to see organic rankings improve on Google?", a: "For local Kerala keywords targeting tier-2 hubs like Trivandrum, Kollam, or Kozhikode, initial search visibility improvements are visible in 4 to 8 weeks. Comprehensive state-wide keyword campaigns typically require 3 to 6 months." },
               { q: "How do you beat established agencies like Techpullers?", a: "We beat traditional competitors through technical superiority. We code ultra-fast websites in Next.js, implement precise schema automation, integrate WhatsApp lead captures as standard, and offer direct access to our developers." },
               { q: "Will I get regular reports on my SEO progress?", a: "Yes, we send transparent monthly reports detailing organic search impressions, Google clicks, average ranking positions, and specific conversion points (calls, form submissions, and WhatsApp leads) so you see your exact ROI." },

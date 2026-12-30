@@ -143,7 +143,7 @@ export default function WebsiteDevelopmentAttingalPage() {
             <h2 className="text-xl font-bold text-gray-900 mb-2">Attingal &amp; Kilimanoor Retail</h2>
             <p className="text-sm text-gray-600">
               Showrooms, jewellery, clinics, and supermarkets — fast websites, POS GST billing, and
-              Google Maps #1 local pack ranking.
+              Google Business Profile and local-search optimisation.
             </p>
           </div>
           <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">

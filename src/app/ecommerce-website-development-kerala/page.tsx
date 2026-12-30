@@ -79,10 +79,14 @@ export default function Page() {
         <div className="mb-10 mt-10 bg-white p-8 rounded-2xl border border-gray-200">
           <h2 className="text-2xl font-bold mb-3">Need a small shop online, or a custom e-commerce site?</h2>
           <p className="text-gray-600 mb-4">If you need a standard seller storefront with stock and billing tools, compare our in-house Kerala Sellers platform. If you need your own branded checkout, integrations or a bespoke workflow, request a custom development estimate instead. They are different offerings with different costs and ownership terms.</p>
-          <Link href="/work/kerala-sellers" className="text-orange-700 font-semibold hover:underline">See how we built the Kerala Sellers platform →</Link>
+          <div className="flex flex-wrap gap-4 items-center">
+            <Link href="/work/kerala-sellers" className="text-orange-700 font-semibold hover:underline">See our in-house Kerala Sellers platform →</Link>
+            <Link href="/work/squeeze-berriez" className="text-orange-700 font-semibold hover:underline">See a client product catalogue and ordering project →</Link>
+            <Link href="/contact?service=ecommerce#enquiry" className="rounded-full bg-orange-600 px-5 py-3 font-semibold text-white hover:bg-orange-700">Request a custom store estimate →</Link>
+          </div>
         </div>
         <WorkStoriesBand
-          slugs={["kerala-sellers"]}
+          slugs={["kerala-sellers", "squeeze-berriez"]}
           heading="Kerala e-commerce project examples"
         />
         <CtaBand whatsappText="Hi, I want an estimate for an online store" />

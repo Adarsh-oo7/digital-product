@@ -1,3 +1,4 @@
+import Link from "next/link";
 import LandingPage from "@/components/seo/LandingPage";
 import { posBillingSoftwareKerala } from "@/content/landings";
 import { pageMetadata } from "@/lib/seo";
@@ -60,6 +61,17 @@ export const metadata = pageMetadata({
 });
 
 export default function Page() {
-  return <LandingPage content={content} />;
+  return (
+    <LandingPage content={content}>
+      <section className="mb-10 rounded-2xl border border-blue-100 bg-blue-50 p-6 md:p-8">
+        <h2 className="mb-3 text-xl font-bold text-gray-900">See a billing and stock workflow before choosing software</h2>
+        <p className="mb-4 text-sm leading-relaxed text-gray-700">Our in-house Kerala Sellers marketplace is a real example of product listings, seller dashboards, stock management and order handling. It is not a promise that every POS integration or hardware model is already supported. Show us your sample GST bill, product list and existing printer or scanner, and we can scope the right retail or restaurant workflow.</p>
+        <div className="flex flex-wrap items-center gap-3 text-sm">
+          <Link href="/work/kerala-sellers" className="font-semibold text-blue-800 hover:underline">Read the Kerala Sellers case study →</Link>
+          <Link href="/contact?service=software#enquiry" className="rounded-full bg-blue-700 px-5 py-3 font-semibold text-white hover:bg-blue-800">Request a billing software demo or estimate →</Link>
+        </div>
+      </section>
+    </LandingPage>
+  );
 }
 

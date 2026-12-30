@@ -176,7 +176,7 @@ export default function OutsourceSoftwareIndiaPage() {
           {[
             {
               title: "Proven International Delivery",
-              desc: "Built & ranked Care N Cure Group in Perth, Australia (82,824+ Google Search Console impressions, #1.0 for aged care agencies in WA) plus 20+ live production deployments.",
+              desc: "Built Care N Cure Group’s Perth home-nursing site, with service and suburb pages; see the live case study and concrete delivery scope.",
             },
             {
               title: "Direct Engineer Access + NDA",
