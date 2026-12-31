@@ -117,6 +117,36 @@ export default function Home() {
 
       <HeroSectionV2 />
 
+
+      {/* Official, unmodified badge issued by the active Hostinger Agency Partner Program. */}
+      <section aria-labelledby="hosting-partnership-heading" className="px-6 py-8 sm:py-10">
+        <div className="mx-auto max-w-6xl rounded-2xl border border-gray-200 bg-white px-5 py-6 shadow-sm sm:px-8 md:flex md:items-center md:gap-10">
+          <div className="flex shrink-0 justify-center md:w-64">
+            <Image
+              src="/brands/hostinger-partner.svg"
+              alt="Hostinger Partner — verified partner badge"
+              width={240}
+              height={90}
+              className="h-auto w-56 sm:w-60 max-w-full"
+            />
+          </div>
+          <div className="mt-5 text-center md:mt-0 md:text-left">
+            <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-indigo-600">Technology partnership</p>
+            <h2 id="hosting-partnership-heading" className="text-xl sm:text-2xl font-bold text-gray-900">
+              Verified Hostinger Partner
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-gray-600 sm:text-base">
+              Digital Product Solutions is an active Hostinger Agency Partner. We help businesses in Kerala and beyond choose suitable web hosting, deploy websites and e-commerce stores, configure domains and SSL, and plan ongoing website maintenance.
+            </p>
+            <div className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm font-semibold md:justify-start">
+              <Link href="/website-development-kerala" className="text-indigo-700 hover:underline">Website development <span aria-hidden="true">→</span></Link>
+              <Link href="/website-maintenance-kerala" className="text-indigo-700 hover:underline">Website maintenance <span aria-hidden="true">→</span></Link>
+              <Link href="/contact" className="text-gray-900 hover:underline">Discuss your hosting needs <span aria-hidden="true">→</span></Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <div className="relative pointer-events-auto">
         <FunnelUI />
       </div>
