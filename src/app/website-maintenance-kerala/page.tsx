@@ -6,6 +6,7 @@ export const metadata = pageMetadata({
   title: websiteMaintenance.metaTitle,
   description: websiteMaintenance.metaDescription,
   path: websiteMaintenance.path,
+  absoluteTitle: true,
 });
 
 export default function Page() {

@@ -35,6 +35,8 @@ const ALLOW = new Set([
   '/web-development-kerala',
   '/website-development-kerala',
   '/website-maintenance-kerala',
+  '/website-migration-services-kerala',
+  '/inventory-management-software-kerala',
   '/software-development',
   '/app-development',
   '/app-development-kerala',

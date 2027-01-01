@@ -151,6 +151,7 @@ export default function SoftwareDevelopmentPage() {
               { icon: "🏫", name: "Schools & Education", desc: "School management systems, LMS, admission portals", link: "/school-education-management-software-kerala" },
               { icon: "🏭", name: "Manufacturing (ERP/Odoo)", desc: "Odoo ERP, inventory, production & accounting", link: "/odoo-erp-development-kerala" },
               { icon: "🍽️", name: "Retail & Restaurant POS", desc: "Counter billing, stock and kitchen order tickets", link: "/pos-billing-software-kerala" },
+              { icon: "📦", name: "Stock & Inventory", desc: "Purchases, stock movements and reconciliation", link: "/inventory-management-software-kerala" },
               { icon: "🏗️", name: "Real Estate & Builders", desc: "Property enquiries, agent follow-up and site visits", link: "/real-estate-crm-lead-management-kerala" },
               { icon: "🚗", name: "Car Showrooms", desc: "Showroom enquiries, test drives and quotes", link: "/car-dealer-crm-kerala" },
             ].map((ind, i) => (

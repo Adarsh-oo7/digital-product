@@ -295,7 +295,7 @@ export const workStories: WorkStory[] = [
     problem:
       "Many local sellers only had Instagram and WhatsApp — no shared catalogue, orders or payments in one place.",
     whatWeDid:
-      "This is our own product, not a two-week brochure site. We built listings, payments and a seller dashboard. Treat it as proof we ship software, not as a client testimonial with a fake revenue chart.",
+      "We developed our own platform with product listings, stock management, payments, order flow and a seller dashboard. It illustrates how our team approaches the everyday workflow of an online store.",
     shipped: ["Seller website and dashboard", "Stock and product management", "Payments", "Order flow"],
     quote: {
       name: "Aromal V VG",
@@ -304,6 +304,7 @@ export const workStories: WorkStory[] = [
     supplements: [
       { href: "/ecommerce-website-development-kerala", label: "E-commerce websites" },
       { href: "/kerala-sellers", label: "Kerala Sellers product page" },
+      { href: "/inventory-management-software-kerala", label: "Custom stock and inventory software" },
       { href: "/software-development", label: "Software development" },
     ],
   },

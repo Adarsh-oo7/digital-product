@@ -40,6 +40,8 @@ export const htmlSitemapGroups: { heading: string; links: { href: string; label:
       { href: "/wordpress-woocommerce-development-kerala", label: "WordPress & WooCommerce Development Agency Trivandrum" },
       { href: "/startup-mvp-development-kerala", label: "Startup MVP App & Web Development" },
       { href: "/website-maintenance-kerala", label: "Website Maintenance & Support Kerala" },
+      { href: "/website-migration-services-kerala", label: "Website Migration & Hosting Transfer Kerala" },
+      { href: "/inventory-management-software-kerala", label: "Stock & Inventory Management Software Kerala" },
       { href: "/website-redesign-trivandrum", label: "Website Redesign Trivandrum" },
       { href: "/website-development-cost-kerala", label: "Website Cost in Kerala (2026 Guide)" },
       { href: "/website-cost-calculator", label: "Interactive Website Cost Calculator" },

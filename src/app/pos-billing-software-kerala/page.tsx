@@ -32,6 +32,7 @@ const content: typeof posBillingSoftwareKerala = {
     { href: "/contact?service=software#enquiry", label: "Request a Scoped Billing Estimate" },
     { href: "/restaurant-website-online-ordering-kerala", label: "Restaurant menus and online ordering" },
     { href: "/odoo-erp-development-kerala", label: "Odoo ERP and inventory development" },
+    { href: "/inventory-management-software-kerala", label: "Inventory software for stock, suppliers and warehouses" },
     { href: "/ecommerce-website-development-kerala", label: "Online store development" },
   ],
   faqs: [
